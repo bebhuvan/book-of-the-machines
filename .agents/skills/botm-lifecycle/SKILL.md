@@ -7,11 +7,12 @@ description: >-
 
 # Lifecycle & Operations Runbook (`uv run machines ...`)
 
-## 1. Disk-Space Guardrail (Mandatory)
+## 1. Disk-Space & Parallel Swarm Guardrails (Mandatory)
 
-This machine operates with tight local disk headroom (~40 GB free). Every media worker MUST:
+This machine operates with tight local disk headroom (~40–100 GB free). Every media worker MUST:
 1. Check `assert_disk_headroom(min_free_gb=10.0)` before downloading any PDF, audio, or video file into `scratch/`.
 2. Process in bounded chunks (`10-min` WAV slices or `3–5 page` 180 DPI PNGs), persist extracted `Atom` JSON + small cropped primary figures/15s quote clips, and **delete temporary media immediately** in a `finally:` block.
+3. **Swarm / Multi-Worktree Safety:** Never write concurrently to binary `state/ledger.db` across parallel `workspace="share"` workers. Parallel chapter workers write strictly to disjoint chapter folders (`corpus/strata/chXX_<slug>/{atoms.jsonl,chapter_ast.json,figures/*.svg}`), and the single coordinator rebuilds `state/ledger.db` deterministically from `corpus/`. Run local headless renders (`rsvg-convert`, `chromium`, `ffmpeg`) lightly (`OMP_NUM_THREADS=2 nice -n 10`).
 
 ## 2. Bootstrap vs. Continuous Ticks
 
