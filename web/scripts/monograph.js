@@ -39,7 +39,15 @@
   }
 
   function initTheme() {
-    var saved = safeGetStorage(THEME_KEY) || document.documentElement.getAttribute("data-theme") || "light";
+    var qTheme = null;
+    try {
+      qTheme = new URLSearchParams(window.location.search).get("theme");
+    } catch (_err) {}
+    var saved =
+      (qTheme === "dark" || qTheme === "light" ? qTheme : null) ||
+      safeGetStorage(THEME_KEY) ||
+      document.documentElement.getAttribute("data-theme") ||
+      "light";
     applyTheme(saved);
     var buttons = document.querySelectorAll('[data-action="toggle-theme"]');
     for (var i = 0; i < buttons.length; i++) {

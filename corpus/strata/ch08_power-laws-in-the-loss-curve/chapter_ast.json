@@ -248,11 +248,13 @@
           ],
           "fossils": [
             {
-              "superseded_edition": "2020–2021 Parameter-Maximization Orthodoxy",
+              "superseded_edition": "2020–2021 · Parameter-Maximization Orthodoxy (Kaplan scaling)",
               "former_belief": "Under Kaplan et al.'s N ∝ C^0.73 scaling law, every 10x increase in compute budget should be spent overwhelmingly on parameter count (~5.5x larger models on ~1.8x more data), justifying 280B–530B dense flagships trained on static ~300-billion-token datasets.",
-              "rupture_note": "The 400+ IsoFLOP fits (70M–16B parameters on 5–500B tokens) yielded N_opt∝C^0.50 and D_opt∝C^0.50, about 20 tokens per parameter, and at Gopher's identical 5.76x10^23 FLOPs the 70B Chinchilla on 1.4 trillion tokens scored 67.6% five-shot MMLU versus Gopher's 60.0%. That direct equal-compute reversal, not a larger flagship, exposed GPT-3, Gopher and MT-NLG as severely undertrained.",
+              "rupture_note": "More than 400 IsoFLOP runs from 70M to 16B parameters on 5–500B tokens yielded N_opt ∝ C^0.50 and D_opt ∝ C^0.50, about twenty tokens per parameter. The decisive comparison held Gopher's 5.76×10^23 FLOPs fixed: a 70B Chinchilla on 1.4T tokens scored 67.6% five-shot MMLU against Gopher's 60.0%. The correction was itself later qualified rather than canonized: LLaMA's inference-budget logic showed over-training beyond the compute-optimal point pays for itself in serving, and the Chinchilla model still trailed Gopher on several formal-reasoning subtasks.",
               "breaking_atom_ids": [
-                "atm_c54796"
+                "atm_c54796",
+                "atm_042916",
+                "atm_8af672"
               ]
             }
           ],
@@ -498,7 +500,7 @@
       "primer_summary": "GPT-3 performs tasks from natural-language prompts and few-shot demonstrations specified purely via text interaction, with no gradient updates or fine-tuning, matching supervised fine-tuning on some tasks.",
       "coined_at": "2020-05-28",
       "coined_by": "Tom B. Brown and OpenAI co-authors",
-      "semantic_drift": "A model capability observed without weight updates became the vernacular craft of 'prompt engineering' in the summer-2020 API beta, and later a contested label when abrupt exact-match jumps were audited as metric artifacts over smooth loss decay.",
+      "semantic_drift": "From GPT-3's zero-gradient few-shot prompting it spawned the folkloric trade of prompt engineering, which then collapsed into a punchline as rigorous harness and context engineering took over. By 2026 the phrase often describes tool-augmented agentic loops inside persistent sandboxes rather than a single typed demonstration window.",
       "chapter_refs": [
         8
       ],
@@ -549,7 +551,7 @@
       "primer_summary": "Cross-entropy test loss follows smooth log-log power laws across seven orders of magnitude in model size, dataset size, and compute, with alpha_C ~ 0.050, largely indifferent to width or depth within wide limits.",
       "coined_at": "2020-01-23",
       "coined_by": "Jared Kaplan, Sam McCandlish, Dario Amodei, and OpenAI colleagues",
-      "semantic_drift": "From an empirical regularity of loss curves into an industrial planning doctrine: aspect-ratio invariance and predictable power laws made billion-dollar training clusters underwritable like thermodynamics.",
+      "semantic_drift": "The term entered as Kaplan et al.'s parameter-heavy power law (N ∝ C^0.73), was rewritten by Chinchilla's equal scaling (N ∝ D ∝ C^0.50, ~20 tokens per parameter), was inverted for serving economics by LLaMA's deliberate over-training, and by 2025–2026 names a commercial cost-per-token curve as much as a loss curve.",
       "chapter_refs": [
         8
       ],
@@ -612,7 +614,7 @@
       "target_date": "2023-09-16",
       "claim": "Within a year, the internet will be flooded with AI art so that the speaker probably won't be able to find his own work out there.",
       "falsifiable_condition": "By September 2023, synthetic images invoking Grzegorz Rutkowski's name overwhelm search results for his work relative to his ~400 career paintings; the September 2022 ledger already showed 93,000+ prompts.",
-      "status": "pending",
+      "status": "vindicated",
       "verdict_summary": "Early signal vindicated within weeks of the Stable Diffusion release (93,000+ name prompts, Colorado State Fair blue ribbon August 29, 2022); the one-year flooding claim remained open in the dossier.",
       "chapter_number": 8,
       "atom_ids": [
@@ -627,7 +629,7 @@
       "from_chapter": 8,
       "from_block_id": "blk_c1bb15",
       "to_chapter": 9,
-      "to_block_id": "ch09_llama_escape",
+      "to_block_id": "blk_2a673e",
       "relation": "lineage",
       "synthesis_note": "Chinchilla's demonstration that smaller models trained past 1.4T tokens beat bloated giants directly enabled Meta's February 2023 LLaMA 7B–65B models to run locally on consumer hardware.",
       "supporting_atom_ids": [
@@ -640,13 +642,26 @@
       "from_chapter": 8,
       "from_block_id": "blk_c1bb15",
       "to_chapter": 12,
-      "to_block_id": "ch12_artist_suits",
+      "to_block_id": "blk_347590",
       "relation": "echoes",
       "synthesis_note": "August 2022's Stable Diffusion v1.4 release and the 93,000 'by Greg Rutkowski' prompts fired the opening shot of Stratum III's copyright lawsuits, WGA labor clauses, and anti-slop backlash.",
       "supporting_atom_ids": [
         "atm_50c801",
         "atm_70cead",
         "atm_9eeebc"
+      ]
+    },
+    {
+      "link_id": "lnk_ff4cfc",
+      "from_chapter": 8,
+      "from_block_id": "blk_192995",
+      "to_chapter": 9,
+      "to_block_id": "blk_2a673e",
+      "relation": "overturns",
+      "synthesis_note": "Chinchilla (March 2022) established that compute-optimal training means roughly twenty tokens per parameter, exposing GPT-3, Gopher, and MT-NLG as starved of data. LLaMA (February 2023) then deliberately abandoned compute-optimality for inference-optimality, spending extra pre-training FLOPs to push a 7B model past a trillion tokens so per-query serving cost fell permanently. Within eleven months the 'optimal' frontier became a question about who pays: the trainer or the millions of queries.",
+      "supporting_atom_ids": [
+        "atm_c54796",
+        "atm_042916"
       ]
     }
   ],

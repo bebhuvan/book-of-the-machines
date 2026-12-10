@@ -7,7 +7,7 @@
   "span": "2022 – 2026",
   "title": "Gigawatts and Silicon Chokepoints",
   "subtitle": "EUV Lithography, Export Controls, Nuclear Restart Deals, and Compute Geopolitics",
-  "opening_anchor": "September 20, 2024: twenty-eight months after ChatGPT launched as a web app, Constellation Energy announces a twenty-year power agreement to restart Three Mile Island Unit 1—dedicated exclusively to feeding data-center compute.",
+  "opening_anchor": "September 20, 2024: twenty-two months after ChatGPT launched as a web app, Constellation Energy announces a twenty-year power agreement to restart Three Mile Island Unit 1—dedicated exclusively to feeding data-center compute.",
   "epigraph_quote": "The amortized cost to train the most compute-intensive models has grown precipitously at a rate of 2.4x per year since 2016 (90% CI: 2.0x to 2.9x)... If the trend continues, the largest training runs will cost more than a billion dollars by 2027.",
   "epigraph_attribution": "Cottier et al. (Epoch AI, arXiv:2405.21015)",
   "frontispiece_path": "frontispiece.png",
@@ -78,11 +78,14 @@
           ],
           "fossils": [
             {
-              "superseded_edition": "2022.09",
+              "superseded_edition": "2022.09 · Weightless Cloud-SaaS Scaling Assumption",
               "former_belief": "Before late 2022, software investors treated AI scaling as weightless cloud SaaS running on elastic commodity servers—assuming neither sovereign lithography embargoes nor 1970s nuclear power stations and multi-year high-voltage transformer queues would govern model progress.",
-              "rupture_note": "Archival note: The October 7, 2022 BIS rule (87 FR 62186, ECCN 3A090) and its October 17, 2023 performance-density amendment, together with the 2023-2025 CoWoS and HBM3e bottleneck and ASML's 100% share of 13.5 nm EUV scanners, showed model progress governed by a physical, sovereign funnel, not elastic commodity servers.",
+              "rupture_note": "The physical funnel proved decisive: 100% of 13.5 nm EUV scanners shipped from ASML, GPU deliveries in 2023–2025 bottlenecked on TSMC CoWoS packaging and HBM3e, and the October 7, 2022 BIS rule with its October 17, 2023 performance-density amendment made export law a training variable. Power completed the argument: ~150 MW Memphis cluster in 2024, gigawatt campus interconnects in 2025–2026, and a 20-year $1.6 billion PPA to restart Three Mile Island Unit 1, though the codex notes that unit delivers zero megawatt-hours before ~2028 and that FERC rejected fast behind-the-meter co-location in November 2024.",
               "breaking_atom_ids": [
-                "atm_123c5c"
+                "atm_123c5c",
+                "atm_25f043",
+                "atm_f9f9c8",
+                "atm_3c2405"
               ]
             }
           ],
@@ -248,10 +251,10 @@
         },
         {
           "block_id": "blk_94dae9",
-          "prose": "On September 20, 2024, twenty-eight months after ChatGPT launched as a browser preview, Constellation Energy signed a 20-year power purchase agreement with Microsoft. The $1.6 billion commitment would restart Three Mile Island Unit 1, supporting the launch of the Crane Clean Energy Center and returning about 835 megawatts of carbon-free baseload power to the grid, targeted for 2028. It was not bought for the general grid. It was bought exclusively to match data-center compute demand, a twenty-year contract for machines that could not dim, pause, or wait for daylight. The climb that began at 500 watts in a bedroom now required a nuclear island. The signature turned scale into a utility obligation.",
+          "prose": "On September 20, 2024, twenty-two months after ChatGPT launched as a browser preview, Constellation Energy signed a 20-year power purchase agreement with Microsoft. The $1.6 billion commitment would restart Three Mile Island Unit 1, supporting the launch of the Crane Clean Energy Center and returning about 835 megawatts of carbon-free baseload power to the grid, targeted for 2028. It was not bought for the general grid. It was bought exclusively to match data-center compute demand, a twenty-year contract for machines that could not dim, pause, or wait for daylight. The climb that began at 500 watts in a bedroom now required a nuclear island. The signature turned scale into a utility obligation.",
           "bindings": [
             {
-              "sentence": "On September 20, 2024, twenty-eight months after ChatGPT launched as a browser preview, Constellation Energy signed a 20-year power purchase agreement with Microsoft.",
+              "sentence": "On September 20, 2024, twenty-two months after ChatGPT launched as a browser preview, Constellation Energy signed a 20-year power purchase agreement with Microsoft.",
               "atom_ids": [
                 "atm_de8b19"
               ],
@@ -593,26 +596,12 @@
       "target_date": "2027-03-31",
       "claim": "Extrapolating the 2.4x/year historical growth rate since 2016, the most expensive publicly announced single frontier AI training run will exceed $1 billion in amortized hardware and energy cost by early 2027.",
       "falsifiable_condition": "A frontier training run exceeding $1B in amortized compute and energy cost (or multi-billion-dollar dedicated cluster allocation) is documented by 2027.",
-      "status": "vindicated",
-      "verdict_summary": "Dedicated multi-hundred-thousand accelerator clusters and multi-billion-dollar frontier training/RL allocations crossed the $1B threshold ahead of 2027.",
-      "chapter_number": 13,
-      "atom_ids": [
-        "atm_b9fbb3",
-        "atm_f9f9c8"
-      ]
-    },
-    {
-      "prophecy_id": "prp_712121",
-      "speaker": "Cottier et al. (Epoch AI)",
-      "stated_at": "2024-05",
-      "target_date": "2027",
-      "claim": "If the 2.4x-per-year trend continues, the largest training runs will cost more than a billion dollars by 2027.",
-      "falsifiable_condition": "By end of 2027, the amortized/full-development cost of the largest frontier training run exceeds $1 billion, consistent with 2.0x–2.9x annual growth from 2016–2024.",
       "status": "pending",
       "verdict_summary": "Projection issued in arXiv:2405.21015v2 based on 2016–2024 compounding at 2.4x per year (90% CI: 2.0x to 2.9x); target year not yet reached in the dossier.",
       "chapter_number": 13,
       "atom_ids": [
-        "atm_b9fbb3"
+        "atm_b9fbb3",
+        "atm_f9f9c8"
       ]
     },
     {
@@ -628,21 +617,6 @@
       "atom_ids": [
         "atm_de8b19",
         "atm_3c2405"
-      ]
-    },
-    {
-      "prophecy_id": "prp_b32e17",
-      "speaker": "2025–2026 Capital Cycle analysts (bears vs. bulls)",
-      "stated_at": "2025",
-      "target_date": "2027",
-      "claim": "Bears warn of a 2000-style telecom overbuild where $300B+/yr depreciating GPU capex outstrips end-user revenue, while bulls counter that test-time reasoning and 24/7 background agent harnesses consume every energizable megawatt — the 'Stranded Dark-Fiber Capex Bubble' vs. 'Jevons Gigawatt Absorption' schism going into 2027.",
-      "falsifiable_condition": "Through the 3–5 year depreciation life of GPUs funded at $300B+ annually, either end-user revenue fails to cover capex leaving stranded silicon, or compute remains power-constrained with test-time inference/agentic demand absorbing all available megawatts.",
-      "status": "pending",
-      "verdict_summary": "Unresolved in dossier: unlike inert 1999 dark fiber, GPUs depreciate economically at ~28% per year (~72% remaining after 1 year), making a stranded-capex reckoning arrive on a 3–5 year clock.",
-      "chapter_number": 13,
-      "atom_ids": [
-        "atm_773ab8",
-        "atm_a11cc7"
       ]
     },
     {
@@ -666,7 +640,7 @@
       "from_chapter": 13,
       "from_block_id": "blk_80d23a",
       "to_chapter": 6,
-      "to_block_id": "",
+      "to_block_id": "blk_915188",
       "relation": "jevons_rebound",
       "synthesis_note": "Fourteen years after AlexNet's two 250-watt bedroom GPUs in Ch. 06 ignited deep learning, frontier clusters in Ch. 13 required 1,000+ megawatts—a 2,000,000x electrical expansion.",
       "supporting_atom_ids": [

@@ -642,6 +642,25 @@ summary:focus-visible,
   grid-template-columns: 1fr;
 }
 
+.visual-grid--single .frontispiece {
+  background: #FFFFFF;
+  border: 1px solid var(--rule);
+  padding: 16px 24px 12px;
+}
+
+[data-theme="dark"] .visual-grid--single .frontispiece {
+  background: var(--surface-rail);
+}
+
+.visual-grid--single .frontispiece img {
+  width: auto;
+  max-width: 100%;
+  max-height: 360px;
+  margin: 0 auto;
+  border: none;
+  object-fit: contain;
+}
+
 .frontispiece,
 .figure-plate {
   margin: 0;

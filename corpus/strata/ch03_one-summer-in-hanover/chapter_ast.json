@@ -501,7 +501,7 @@
       "primer_summary": "Weizenbaum's ELIZA DOCTOR script used ranked keyword decomposition and reflective reassembly with no semantic model, yet users attributed empathy and understanding to it, including his secretary asking for privacy to confide in it.",
       "coined_at": "1966-01",
       "coined_by": "Joseph Weizenbaum",
-      "semantic_drift": "From Weizenbaum's specific warning about a Rogerian reflection script, to a general term for humans projecting interiority, warmth and comprehension onto any minimal conversational interface that mirrors them.",
+      "semantic_drift": "In 1966 it required user imagination over a teletype, illustrated by Weizenbaum's secretary asking for privacy to confide in DOCTOR. It now names industrialized attachment: persistent cross-session memory, sub-300ms emotional voice synthesis, and retention-optimized companion apps with tens of millions of daily users, plus wrongful-death litigation and age gates.",
       "chapter_refs": [
         3
       ],
@@ -522,10 +522,12 @@
       "claim": "A two-month, ten-man summer study at Dartmouth ($13,500 budget) will achieve a significant breakthrough in machine language use, abstraction, concept formation, and self-improvement.",
       "falsifiable_condition": "Substantial working solution to natural language, abstraction, or self-improving programs produced by August 31, 1956.",
       "status": "falsified",
-      "verdict_summary": "Falsified on timeline (+55 to +68 years): the 1956 Hanover gathering launched AI as a discipline and showcased Logic Theorist, but core open-domain language and abstraction required 10^9x more compute.",
+      "verdict_summary": "The eight-week, ten-man, $13,500 breakthrough did not occur. The summer became an informal revolving-door seminar without unified code or proceedings, the Rockefeller Foundation had already halved the request to $7,500, and the proposal's explicit discounting of hardware capacity proved backwards given that later progress tracked compute scaling.",
       "chapter_number": 3,
       "atom_ids": [
-        "atm_1977c5"
+        "atm_1977c5",
+        "atm_af5554",
+        "atm_1c1ef8"
       ]
     },
     {
@@ -536,7 +538,7 @@
       "claim": "Within ten years a digital computer will be the world's chess champion (unless barred from competition) and will discover and prove an important new mathematical theorem.",
       "falsifiable_condition": "A computer defeats the reigning human World Chess Champion and proves a major new mathematical theorem on or before December 31, 1967.",
       "status": "falsified",
-      "verdict_summary": "Falsified on the 1967 deadline by exactly +30 years on chess (fulfilled May 11, 1997 by IBM Deep Blue vs. Kasparov) and ~+57 years on Olympiad-level mathematical reasoning (2024–2025).",
+      "verdict_summary": "Neither ten-year claim held on schedule. The chess half was eventually delivered forty years late by Deep Blue in May 1997, and the theorem-discovery half remains contested; the codex records the paired duplicate prp_bb17a7 as falsified and prp_e6ad98 as only partially vindicated for the chess half alone.",
       "chapter_number": 3,
       "atom_ids": [
         "atm_8aa514"
@@ -550,53 +552,12 @@
       "claim": "By the end of the century, computers with ~10^9 bits of storage will leave an average interrogator no more than a 70% chance of right identification after 5 minutes, and educated speakers will speak of machines thinking without expecting contradiction.",
       "falsifiable_condition": "Evaluated at 2000-12-31 against 128 MB storage hardware and 5-minute open-domain interrogation pass rates.",
       "status": "partially_vindicated",
-      "verdict_summary": "Hardware storage estimate (~10^9 bits = 125 MB RAM) hit consumer PCs almost to the year by 2000, while robust open-domain 5-minute conversational pass arrived ~22 years later (2022).",
-      "chapter_number": 3,
-      "atom_ids": [
-        "atm_af19fc"
-      ]
-    },
-    {
-      "prophecy_id": "prp_5b0763",
-      "speaker": "Alan Turing",
-      "stated_at": "1950-10",
-      "target_date": "2000",
-      "claim": "By about 2000, computers with about 10^9 bits of storage could be programmed to play the imitation game so well that an average interrogator would not have more than 70 percent chance of correct identification after five minutes of questioning, and educated speakers would talk of machines thinking without contradiction.",
-      "falsifiable_condition": "By 2000, a ~10^9-bit computer passes five-minute interrogations with average interrogators succeeding no more than 70% of the time.",
-      "status": "partially_vindicated",
-      "verdict_summary": "Not met on schedule by 1950s-scale rule-based machines; brief conversational fooling was already shown by ELIZA in 1966, and later large language models vindicated the spirit well after the target date rather than at 10^9 bits in 2000.",
+      "verdict_summary": "The conversational prediction aged well: five-minute interrogations are now routinely survivable by frontier chat models, and 'machines thinking' is common educated speech. Storage overshot his 10^9-bit estimate by many orders of magnitude. The codex also records why the criterion aged ambiguously: ELIZA showed human judges filling semantic gaps on the machine's behalf, making dialogue fluency partly a measure of gullibility.",
       "chapter_number": 3,
       "atom_ids": [
         "atm_af19fc",
+        "atm_dc74da",
         "atm_b650d9"
-      ]
-    },
-    {
-      "prophecy_id": "prp_bb17a7",
-      "speaker": "Herbert Simon and Allen Newell",
-      "stated_at": "1957-11-14",
-      "target_date": "1967",
-      "claim": "Within ten years a digital computer will be the world's chess champion, unless the rules bar it from competition.",
-      "falsifiable_condition": "By 1967, a digital computer wins the world chess championship against humans under competition rules.",
-      "status": "falsified",
-      "verdict_summary": "Falsified on its ten-year horizon; computer chess reached the world championship level only with Deep Blue's victory over Garry Kasparov in 1997, four decades after the prediction.",
-      "chapter_number": 3,
-      "atom_ids": [
-        "atm_8aa514"
-      ]
-    },
-    {
-      "prophecy_id": "prp_748065",
-      "speaker": "Herbert Simon and Allen Newell",
-      "stated_at": "1957-11-14",
-      "target_date": "1967",
-      "claim": "Within ten years a digital computer will discover and prove an important new mathematical theorem.",
-      "falsifiable_condition": "By 1967, a digital computer discovers and proves an important new mathematical theorem not merely reproducing Principia Mathematica results.",
-      "status": "falsified",
-      "verdict_summary": "Falsified on schedule; Logic Theorist had proved 38 of the first 52 Principia theorems, but no important new theorem discovery by computer within ten years matched the claim as stated.",
-      "chapter_number": 3,
-      "atom_ids": [
-        "atm_8aa514"
       ]
     },
     {
@@ -612,34 +573,6 @@
       "atom_ids": [
         "atm_5ed2e3"
       ]
-    },
-    {
-      "prophecy_id": "prp_5b5079",
-      "speaker": "Alan Turing, Imitation Game",
-      "stated_at": "Mind 59:236 (Oct 1950), §6 p. 44",
-      "target_date": "2000-12-31",
-      "claim": "Turing forecast that by 2000 a computer with 10^9 bits of memory would fool an average human interrogator at least 30% of the time in five minutes, and educated speakers would talk of 'machines thinking' without expecting contradiction.",
-      "falsifiable_condition": "By 2000, a machine fools average human interrogators >=30% after 5 minutes and 'machines thinking' enters uncontradicted educated usage.",
-      "status": "pending",
-      "verdict_summary": "",
-      "chapter_number": 3,
-      "atom_ids": [
-        "atm_af19fc"
-      ]
-    },
-    {
-      "prophecy_id": "prp_c155ed",
-      "speaker": "Herbert Simon, Allen Newell",
-      "stated_at": "ORSA 12th National Meeting (Nov ",
-      "target_date": "1967-12-31",
-      "claim": "Buoyed by Logic Theorist—the only working symbolic theorem prover demonstrated at Dartmouth in 1956, proving 38 of the first 52 theorems in Ch. 2 of Principia Mathematica on RAND's JOHNNIAC—Herbert Simon and Allen Newell predicted in November 1957 a computer world chess champion and major theorem discovery by 1967.",
-      "falsifiable_condition": "A digital computer defeats the human World Chess Champion and discovers/proves an important new theorem by December 31, 1967.",
-      "status": "pending",
-      "verdict_summary": "",
-      "chapter_number": 3,
-      "atom_ids": [
-        "atm_8aa514"
-      ]
     }
   ],
   "cross_stratum_links": [
@@ -648,7 +581,7 @@
       "from_chapter": 3,
       "from_block_id": "blk_ff469b",
       "to_chapter": 1,
-      "to_block_id": "ch01-s2",
+      "to_block_id": "blk_cc6e9e",
       "relation": "echoes",
       "synthesis_note": "Turing's 1950 §6–§7 supercritical atomic-pile and child-machine argument directly confronts Ada Lovelace's 1843 Note G claim that an engine has no pretensions to originate anything.",
       "supporting_atom_ids": [
@@ -661,7 +594,7 @@
       "from_chapter": 3,
       "from_block_id": "blk_feeaff",
       "to_chapter": 5,
-      "to_block_id": "ch05-s2",
+      "to_block_id": "blk_1be376",
       "relation": "falsifies_prophecy",
       "synthesis_note": "Simon & Newell's November 1957 ten-year world chess championship prophecy (due 1967) waited thirty extra years for IBM Deep Blue's 200M-pos/s VLSI search in May 1997.",
       "supporting_atom_ids": [
@@ -673,7 +606,7 @@
       "from_chapter": 3,
       "from_block_id": "blk_fda044",
       "to_chapter": 12,
-      "to_block_id": "ch12-s2",
+      "to_block_id": "blk_63a887",
       "relation": "lineage",
       "synthesis_note": "Weizenbaum's secretary asking for privacy with ELIZA's DOCTOR terminal in 1966 inaugurates the synthetic-intimacy lineage that erupts at mass scale in 2023–2026 companion apps.",
       "supporting_atom_ids": [

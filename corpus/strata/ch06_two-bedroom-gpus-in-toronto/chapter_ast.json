@@ -586,11 +586,12 @@
       "claim": "People should stop training radiologists now. It's just completely obvious within five years deep learning is going to do better than radiologists.",
       "falsifiable_condition": "Human diagnostic radiologist training and clinical labor demand contract sharply or become obsolete by November 2021.",
       "status": "falsified",
-      "verdict_summary": "Falsified on labor demand: while narrow scan-classification benchmarks fell and 700+ FDA tools shipped, US diagnostic radiology residency slots hit an all-time high (1,208 NRMP positions) with >$520k median pay by 2025—exposing the task-equals-job fallacy.",
+      "verdict_summary": "Five years later the US FDA had cleared over 700 radiology AI/ML devices while diagnostic radiology residency slots hit a record 1,208 and median pay topped $520,000 amid hiring shortages. The codex judges Hinton right about the task and wrong about the job, and notes a perverse downstream effect: his soundbite contributed to an ~18% dip in US senior radiology applicants from 2016 to 2018, worsening the shortage he predicted would be irrelevant.",
       "chapter_number": 6,
       "atom_ids": [
         "atm_c8a505",
-        "atm_a83c79"
+        "atm_a83c79",
+        "atm_0d0b28"
       ]
     },
     {
@@ -616,7 +617,7 @@
       "from_chapter": 6,
       "from_block_id": "blk_ceb135",
       "to_chapter": 5,
-      "to_block_id": "ch05_feature_orthodoxy",
+      "to_block_id": "blk_f9b238",
       "relation": "overturns",
       "synthesis_note": "AlexNet's raw-pixel SGD on dual gaming GPUs overturned the 2000s handcrafted SIFT/SVM feature-engineering consensus chronicled in Stratum I.",
       "supporting_atom_ids": [
@@ -629,13 +630,38 @@
       "from_chapter": 6,
       "from_block_id": "blk_ceb135",
       "to_chapter": 11,
-      "to_block_id": "ch11_engineering_bundling",
+      "to_block_id": "blk_e509da",
       "relation": "jevons_rebound",
       "synthesis_note": "Hinton's 2016 radiologist misread prefigured 2025–2026 software-automation forecasts: automating narrow diagnostic subtasks expanded volume while leaving high-liability human synthesis in shortage.",
       "supporting_atom_ids": [
         "atm_c8a505",
         "atm_a83c79",
         "atm_d7b8eb"
+      ]
+    },
+    {
+      "link_id": "lnk_cde51c",
+      "from_chapter": 6,
+      "from_block_id": "blk_915188",
+      "to_chapter": 11,
+      "to_block_id": "blk_8c031f",
+      "relation": "echoes",
+      "synthesis_note": "Hinton's November 2016 radiologist countdown and March 2025 executive coding forecasts fail in the same shape: a subtask crosses human performance and the occupation is declared dead, when the bundle (malpractice sign-off, tumor boards, architecture, security review) widens around the automated slice. By December 2026 harnesses drafted most SWE-bench patches while human engineers remained the binding bottleneck, just as 700+ cleared radiology devices coincided with record residency slots and hiring shortages.",
+      "supporting_atom_ids": [
+        "atm_c8a505",
+        "atm_d7b8eb"
+      ]
+    },
+    {
+      "link_id": "lnk_533de7",
+      "from_chapter": 6,
+      "from_block_id": "blk_ceb135",
+      "to_chapter": 13,
+      "to_block_id": "blk_fd5d6f",
+      "relation": "jevons_rebound",
+      "synthesis_note": "AlexNet trained on two 500-watt bedroom GPUs in 2012; by 2024 a single coherent cluster drew ~150 MW, and by 2026 campuses crossed a gigawatt, with hyperscaler capex past $250–320 billion a year. The four-order-of-magnitude efficiency gains in $/FLOP per $1,000 did not shrink total energy demand; cheaper computation expanded the set of economically worth-computing tasks faster than it shrank their cost, the same rebound the codex records for Jacquard cards and the Canut uprisings in Stratum 0.",
+      "supporting_atom_ids": [
+        "atm_93c0cc"
       ]
     }
   ],

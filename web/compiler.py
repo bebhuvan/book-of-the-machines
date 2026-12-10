@@ -126,7 +126,10 @@ STATUS_LABELS: dict[str, str] = {
 
 THEME_BOOT_SCRIPT = (
     "<script>"
-    "(function(){try{var t=localStorage.getItem('botm-theme');"
+    "(function(){try{"
+    "var q=new URLSearchParams(window.location.search).get('theme');"
+    "var t=(q==='dark'||q==='light')?q:localStorage.getItem('botm-theme');"
+    "if(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches){t='dark';}"
     "document.documentElement.setAttribute('data-theme',t==='dark'?'dark':'light');"
     "}catch(e){document.documentElement.setAttribute('data-theme','light');}})();"
     "</script>"
@@ -541,7 +544,7 @@ def render_prophecy_timeline_svg(
             x2 = max(x1 + 6.0, x_pos(t_yr))
             status = p.status.strip().lower() or "pending"
             speaker_short = p.speaker if len(p.speaker) <= 30 else p.speaker[:28].rstrip() + "…"
-            window_label = f"{p.stated_at[:4] if p.stated_at else '?'}→{p.target_date[:4] if p.target_date else '?'}"
+            window_label = f"{int(round(s_yr))}→{int(round(t_yr))}"
 
             if status == "falsified":
                 stroke = "#FF3B00"
@@ -601,10 +604,17 @@ def render_prophecy_timeline_svg(
                     f'    <rect x="{x2 - 3.2:.1f}" y="{cy - 3.2:.1f}" width="6.4" height="6.4" fill="#FAFAFA" stroke="#FF3B00" stroke-width="1.6"/>'
                 )
 
-            badge = STATUS_LABELS.get(status, status.upper())
+            svg_status_map = {
+                "falsified": "FALSIFIED",
+                "vindicated": "VINDICATED",
+                "partially_vindicated": "PARTIAL VIND.",
+                "molted": "MOLTED",
+                "pending": "PENDING",
+            }
+            badge = svg_status_map.get(status, STATUS_LABELS.get(status, status.upper())[:13])
             badge_fill = "#FF3B00" if status == "falsified" else ("#0A0A0B" if status == "vindicated" else "#71717A")
             lines.append(
-                f'    <text x="900" y="{cy + 3}" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="600" fill="{badge_fill}">{_esc(badge[:12])}</text>'
+                f'    <text x="884" y="{cy + 3}" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="600" fill="{badge_fill}">{_esc(badge)}</text>'
             )
             lines.append("  </g>")
 
@@ -986,14 +996,26 @@ def _compile_chapter_page(
                     fnum = register_atom(gaid)
                     cite_anchors.append(f'<a href="#fn-{fnum}" data-atom-id="{_esc(gaid)}">{_esc(gaid)}</a>')
                 cites_html = f'<div class="gloss-cites">{", ".join(cite_anchors)}</div>' if cite_anchors else ""
+                stance_up = g.stance.strip().upper()
+                stance_html = (
+                    f'<span class="gloss-stance">{_esc(stance_up)}</span>'
+                    if stance_up and stance_up != display_label.strip().upper()
+                    else ""
+                )
+                clean_headline = re.sub(
+                    r"^(Adversarial\s+Audit|Systems\s+Builder|Long-Dur[eé]e\s+Historian|Ethnographer)\s*:\s*",
+                    "",
+                    g.headline.strip(),
+                    flags=re.IGNORECASE,
+                )
                 gloss_items.append(
                     f'<aside class="{gloss_cls}" data-lens="{_esc(lens_key)}" data-stance="{_esc(g.stance.lower())}">'
                     f'<div class="gloss-head">'
                     f'<span><span class="gloss-label">{_esc(display_label)}</span>'
-                    f'<span class="gloss-stance">{_esc(g.stance.upper())}</span></span>'
+                    f"{stance_html}</span>"
                     f'<span class="gloss-orth">ORTH {g.orthogonality_score:.2f}</span>'
                     f"</div>"
-                    f"<h4>{_esc(g.headline)}</h4>"
+                    f"<h4>{_esc(clean_headline)}</h4>"
                     f"<p>{_esc(g.body)}</p>"
                     f"{cites_html}"
                     f"</aside>"
@@ -1305,7 +1327,7 @@ def _compile_index_page(
                     f"</div>"
                     f'<div class="chapter-metrics-col">'
                     f'<span class="plate-badge">{_esc(plate_badge)}</span>'
-                    f'<span class="chapter-counts">{comp.atom_count} ATOMS · {comp.fossil_count} FOSSILS</span>'
+                    f'<span class="chapter-counts">{comp.atom_count} ATOM{"" if comp.atom_count == 1 else "S"} · {comp.fossil_count} FOSSIL{"" if comp.fossil_count == 1 else "S"}</span>'
                     f"</div>"
                     f"</a>"
                 )

@@ -77,11 +77,14 @@
           ],
           "fossils": [
             {
-              "superseded_edition": "2023.05",
+              "superseded_edition": "2023.05 · 'We Have No Moat, And Neither Does OpenAI'",
               "former_belief": "In May 2023, a leaked Google memo ('We Have No Moat, And Neither Does OpenAI') crystallized an overnight consensus that $100 laptop LoRA fine-tunes on leaked open weights had permanently erased the advantage of giant frontier clusters—inverting late-2022 orthodoxy that foundation weights would stay locked behind a handful of proprietary APIs.",
-              "rupture_note": "The permanent-erasure claim was overturned by the concrete launch record itself: OpenAI's proprietary fine-tuned GPT-3.5 reached 100 million monthly active users within sixty days of its free November 30, 2022 research preview and triggered Google's December 2022 Code Red, while the 1.3B RLHF result showed frontier advantage lay in proprietary alignment data and deployment, not leaked weights alone. Cheap LoRA imitation could follow that lead; it did not erase it.",
+              "rupture_note": "The launch record reversed the memo's permanence claim: a fine-tuned GPT-3.5 research preview crossed 100 million monthly users in sixty days and triggered Google's Code Red, while the InstructGPT result showed a 1.3B RLHF model preferred over 175B base GPT-3, locating the moat in proprietary preference data and deployment rather than in raw weights. The memo's predictive half was nonetheless partially right, as the LLaMA leak via a magnet link in GitHub PR #73 and QLoRA's 65B-on-one-48GB-GPU result quickly showed.",
               "breaking_atom_ids": [
-                "atm_91560e"
+                "atm_91560e",
+                "atm_d4cc99",
+                "atm_d90c58",
+                "atm_6b218b"
               ]
             }
           ],
@@ -563,20 +566,6 @@
       ]
     },
     {
-      "prophecy_id": "prp_1d8d68",
-      "speaker": "Future of Life Institute open letter, signed by Yoshua Bengio, Stuart Russell, and Elon Musk",
-      "stated_at": "2023-03-22",
-      "target_date": "2023-09-22",
-      "claim": "All AI labs should immediately pause for at least 6 months the training of AI systems more powerful than GPT-4.",
-      "falsifiable_condition": "No lab trains a system more powerful than GPT-4 between 2023-03-22 and 2023-09-22.",
-      "status": "falsified",
-      "verdict_summary": "Falsified: even as the letter circulated, signatories incorporated rival labs and GPU orders accelerated; no six-month industry pause occurred.",
-      "chapter_number": 9,
-      "atom_ids": [
-        "atm_e05282"
-      ]
-    },
-    {
       "prophecy_id": "prp_87886e",
       "speaker": "Luke Sernau, Google engineer, in leaked 'We Have No Moat' memo",
       "stated_at": "2023-05-04",
@@ -619,20 +608,6 @@
         "atm_9c5481",
         "atm_5a0c45"
       ]
-    },
-    {
-      "prophecy_id": "prp_5f0227",
-      "speaker": "Future of Life Institute, Yoshua Bengio",
-      "stated_at": "FLI Open Letter (Mar 22, 2023)",
-      "target_date": "2023-09-22",
-      "claim": "On March 22, 2023, the Future of Life Institute published an open letter signed by Yoshua Bengio, Stuart Russell, and Elon Musk demanding an immediate six-month moratorium on training runs beyond GPT-4—even as signatories incorporated rival labs and GPU orders accelerated.",
-      "falsifiable_condition": "At least one major frontier AI laboratory halts >GPT-4 training runs for six months during 2023.",
-      "status": "pending",
-      "verdict_summary": "",
-      "chapter_number": 9,
-      "atom_ids": [
-        "atm_e05282"
-      ]
     }
   ],
   "cross_stratum_links": [
@@ -641,11 +616,23 @@
       "from_chapter": 9,
       "from_block_id": "blk_291f7a",
       "to_chapter": 8,
-      "to_block_id": "",
+      "to_block_id": "blk_192995",
       "relation": "overturns",
       "synthesis_note": "LLaMA's 1T+ token over-training of 7B–13B models shifted Ch. 08's Chinchilla scaling law from training-compute optimality to amortized inference optimality.",
       "supporting_atom_ids": [
         "atm_9c5481"
+      ]
+    },
+    {
+      "link_id": "lnk_e6a2d9",
+      "from_chapter": 9,
+      "from_block_id": "blk_0922d8",
+      "to_chapter": 13,
+      "to_block_id": "blk_81993d",
+      "relation": "echoes",
+      "synthesis_note": "The March 2023 open letter asked for a six-month pause on training beyond GPT-4; the same period's record shows GPU orders accelerating and states hardening export fences instead. The October 7, 2022 BIS rule and its October 17, 2023 performance-density amendment are the opposite policy vector: compute governance through embargo rather than moratorium, which then bred the FP8 and communication-overlap engineering the codex credits to scarcity.",
+      "supporting_atom_ids": [
+        "atm_e05282"
       ]
     }
   ],

@@ -1,0 +1,1056 @@
+{
+  "audit_metadata": {
+    "auditor": "blind-auditor",
+    "audited_at": "2026-12-10T08:08:04+00:00",
+    "repository": "/home/bebhuvan/Documents/book-of-the-machines",
+    "branch": "feat/strata-0-iii-codex",
+    "edition_audited": "2026.12",
+    "read_only_discipline_verified": true,
+    "overall_verdict": "PASS_WITH_MINOR_NOTES",
+    "deterministic_gates_all_pass": true,
+    "savant_blind_review_verdict": "PASS_WITH_MINOR_NOTES"
+  },
+  "1_provenance_and_citation_integrity": {
+    "verdict": "PASS",
+    "all_13_chapters_loaded_via_load_chapter_bundle": true,
+    "all_13_chapters_pass_validate_chapter_citations": true,
+    "citation_linter_error_count": 0,
+    "exact_totals": {
+      "chapters": 13,
+      "sections": 39,
+      "spine_blocks": 78,
+      "spine_word_count_whitespace": 9088,
+      "spine_word_count_regex": 9273,
+      "total_sentences": 344,
+      "grounded_sentences": 344,
+      "ungrounded_sentences": 0,
+      "atoms_sum_across_chapters": 219,
+      "unique_primary_atoms": 219,
+      "atom_id_collisions": [],
+      "artifacts_sum_across_chapters": 70,
+      "unique_artifacts": 70,
+      "lens_glosses": 156,
+      "fossil_layers": 17,
+      "cross_stratum_links_ast_sum": 32,
+      "cross_stratum_links_ast_unique": 32,
+      "cross_stratum_links_molt_ledger": 13,
+      "lexicon_entries_ast_sum": 72,
+      "lexicon_entries_ast_unique_slugs": 71,
+      "lexicon_entries_global_merged": 71,
+      "prophecy_records_ast_sum": 54,
+      "prophecy_records_ast_unique_ids": 54,
+      "prophecy_records_global_merged": 54,
+      "prophecy_status_breakdown": {
+        "molted": 3,
+        "falsified": 19,
+        "vindicated": 15,
+        "partially_vindicated": 11,
+        "pending": 6
+      }
+    },
+    "inline_atm_bracket_leaks_count": 0,
+    "inline_atm_bracket_leaks": [],
+    "sequential_date_prefixed_atom_ids_count": 0,
+    "non_6hex_atom_ids_count": 0,
+    "all_atom_ids_conform_to_atm_6hex": true,
+    "cross_stratum_links_resolution": {
+      "ast_links_verified": 32,
+      "ast_broken_block_or_atom_refs": [],
+      "molt_synthesis_links_verified": 13,
+      "molt_broken_block_or_atom_refs": [],
+      "all_from_and_to_block_ids_resolve": true
+    },
+    "sqlite_ledger_parity": {
+      "exists": true,
+      "tables": {
+        "sources": 10,
+        "artifacts": 70,
+        "atoms": 219,
+        "chapters": 13,
+        "prophecies": 54,
+        "lexicon": 71,
+        "spores": 0
+      },
+      "bad_atom_ids": []
+    },
+    "per_chapter_ledger": [
+      {
+        "chapter_number": 1,
+        "dir": "ch01_brass-escapements-and-clay-foreheads",
+        "stratum_id": "stratum_0_dreaming",
+        "span": "Antiquity – 1863",
+        "title": "Brass Escapements and Clay Foreheads",
+        "sections": 3,
+        "blocks": 6,
+        "spine_words": 738,
+        "sentences": 29,
+        "grounded_sentences": 29,
+        "ungrounded_sentences": 0,
+        "atoms": 18,
+        "artifacts": 6,
+        "glosses": 12,
+        "fossils": 1,
+        "cross_stratum_links_in_ast": 2,
+        "lexicon_terms_in_ast": 6,
+        "prophecies_in_ast": 3,
+        "citation_ok": true
+      },
+      {
+        "chapter_number": 2,
+        "dir": "ch02_the-script-written-before-the-silicon",
+        "stratum_id": "stratum_0_dreaming",
+        "span": "1872 – 1993",
+        "title": "The Script Written Before the Silicon",
+        "sections": 3,
+        "blocks": 6,
+        "spine_words": 697,
+        "sentences": 21,
+        "grounded_sentences": 21,
+        "ungrounded_sentences": 0,
+        "atoms": 18,
+        "artifacts": 6,
+        "glosses": 12,
+        "fossils": 1,
+        "cross_stratum_links_in_ast": 2,
+        "lexicon_terms_in_ast": 5,
+        "prophecies_in_ast": 4,
+        "citation_ok": true
+      },
+      {
+        "chapter_number": 3,
+        "dir": "ch03_one-summer-in-hanover",
+        "stratum_id": "stratum_1_winters",
+        "span": "1943 – 1966",
+        "title": "One Summer in Hanover",
+        "sections": 3,
+        "blocks": 6,
+        "spine_words": 675,
+        "sentences": 24,
+        "grounded_sentences": 24,
+        "ungrounded_sentences": 0,
+        "atoms": 18,
+        "artifacts": 5,
+        "glosses": 12,
+        "fossils": 1,
+        "cross_stratum_links_in_ast": 3,
+        "lexicon_terms_in_ast": 4,
+        "prophecies_in_ast": 4,
+        "citation_ok": true
+      },
+      {
+        "chapter_number": 4,
+        "dir": "ch04_xor-and-the-cold-funding-freeze",
+        "stratum_id": "stratum_1_winters",
+        "span": "1958 – 1993",
+        "title": "XOR and the Cold Funding Freeze",
+        "sections": 3,
+        "blocks": 6,
+        "spine_words": 705,
+        "sentences": 28,
+        "grounded_sentences": 28,
+        "ungrounded_sentences": 0,
+        "atoms": 18,
+        "artifacts": 5,
+        "glosses": 12,
+        "fossils": 2,
+        "cross_stratum_links_in_ast": 3,
+        "lexicon_terms_in_ast": 6,
+        "prophecies_in_ast": 5,
+        "citation_ok": true
+      },
+      {
+        "chapter_number": 5,
+        "dir": "ch05_exile-in-the-basement",
+        "stratum_id": "stratum_1_winters",
+        "span": "1986 – 2011",
+        "title": "Exile in the Basement",
+        "sections": 3,
+        "blocks": 6,
+        "spine_words": 751,
+        "sentences": 23,
+        "grounded_sentences": 23,
+        "ungrounded_sentences": 0,
+        "atoms": 18,
+        "artifacts": 6,
+        "glosses": 12,
+        "fossils": 2,
+        "cross_stratum_links_in_ast": 5,
+        "lexicon_terms_in_ast": 7,
+        "prophecies_in_ast": 4,
+        "citation_ok": true
+      },
+      {
+        "chapter_number": 6,
+        "dir": "ch06_two-bedroom-gpus-in-toronto",
+        "stratum_id": "stratum_2_ignition",
+        "span": "2012 – 2016",
+        "title": "Two Bedroom GPUs in Toronto",
+        "sections": 3,
+        "blocks": 6,
+        "spine_words": 674,
+        "sentences": 28,
+        "grounded_sentences": 28,
+        "ungrounded_sentences": 0,
+        "atoms": 18,
+        "artifacts": 5,
+        "glosses": 12,
+        "fossils": 1,
+        "cross_stratum_links_in_ast": 4,
+        "lexicon_terms_in_ast": 6,
+        "prophecies_in_ast": 2,
+        "citation_ok": true
+      },
+      {
+        "chapter_number": 7,
+        "dir": "ch07_killing-recurrence",
+        "stratum_id": "stratum_2_ignition",
+        "span": "2017 – 2019",
+        "title": "Killing Recurrence",
+        "sections": 3,
+        "blocks": 6,
+        "spine_words": 709,
+        "sentences": 26,
+        "grounded_sentences": 26,
+        "ungrounded_sentences": 0,
+        "atoms": 18,
+        "artifacts": 4,
+        "glosses": 12,
+        "fossils": 2,
+        "cross_stratum_links_in_ast": 3,
+        "lexicon_terms_in_ast": 5,
+        "prophecies_in_ast": 3,
+        "citation_ok": true
+      },
+      {
+        "chapter_number": 8,
+        "dir": "ch08_power-laws-in-the-loss-curve",
+        "stratum_id": "stratum_2_ignition",
+        "span": "2020 – October 2022",
+        "title": "Power Laws in the Loss Curve",
+        "sections": 3,
+        "blocks": 6,
+        "spine_words": 751,
+        "sentences": 29,
+        "grounded_sentences": 29,
+        "ungrounded_sentences": 0,
+        "atoms": 18,
+        "artifacts": 5,
+        "glosses": 12,
+        "fossils": 2,
+        "cross_stratum_links_in_ast": 3,
+        "lexicon_terms_in_ast": 4,
+        "prophecies_in_ast": 4,
+        "citation_ok": true
+      },
+      {
+        "chapter_number": 9,
+        "dir": "ch09_the-research-preview-that-escaped",
+        "stratum_id": "stratum_3_canopy",
+        "span": "November 2022 – December 2023",
+        "title": "The Research Preview That Escaped",
+        "sections": 3,
+        "blocks": 6,
+        "spine_words": 704,
+        "sentences": 25,
+        "grounded_sentences": 25,
+        "ungrounded_sentences": 0,
+        "atoms": 15,
+        "artifacts": 7,
+        "glosses": 12,
+        "fossils": 1,
+        "cross_stratum_links_in_ast": 2,
+        "lexicon_terms_in_ast": 5,
+        "prophecies_in_ast": 6,
+        "citation_ok": true
+      },
+      {
+        "chapter_number": 10,
+        "dir": "ch10_when-reasoning-shed-its-human-scaffolding",
+        "stratum_id": "stratum_3_canopy",
+        "span": "2024 – Early 2025",
+        "title": "When Reasoning Shed Its Human Scaffolding",
+        "sections": 3,
+        "blocks": 6,
+        "spine_words": 692,
+        "sentences": 31,
+        "grounded_sentences": 31,
+        "ungrounded_sentences": 0,
+        "atoms": 15,
+        "artifacts": 5,
+        "glosses": 12,
+        "fossils": 1,
+        "cross_stratum_links_in_ast": 2,
+        "lexicon_terms_in_ast": 6,
+        "prophecies_in_ast": 5,
+        "citation_ok": true
+      },
+      {
+        "chapter_number": 11,
+        "dir": "ch11_the-harness-becomes-the-organism",
+        "stratum_id": "stratum_3_canopy",
+        "span": "2025 – 2026",
+        "title": "The Harness Becomes the Organism",
+        "sections": 3,
+        "blocks": 6,
+        "spine_words": 704,
+        "sentences": 26,
+        "grounded_sentences": 26,
+        "ungrounded_sentences": 0,
+        "atoms": 15,
+        "artifacts": 6,
+        "glosses": 12,
+        "fossils": 1,
+        "cross_stratum_links_in_ast": 1,
+        "lexicon_terms_in_ast": 7,
+        "prophecies_in_ast": 4,
+        "citation_ok": true
+      },
+      {
+        "chapter_number": 12,
+        "dir": "ch12_slop-intimacy-and-the-human-weather",
+        "stratum_id": "stratum_3_canopy",
+        "span": "2023 – 2026",
+        "title": "Slop, Intimacy, and the Human Weather",
+        "sections": 3,
+        "blocks": 6,
+        "spine_words": 615,
+        "sentences": 28,
+        "grounded_sentences": 28,
+        "ungrounded_sentences": 0,
+        "atoms": 15,
+        "artifacts": 5,
+        "glosses": 12,
+        "fossils": 1,
+        "cross_stratum_links_in_ast": 1,
+        "lexicon_terms_in_ast": 5,
+        "prophecies_in_ast": 6,
+        "citation_ok": true
+      },
+      {
+        "chapter_number": 13,
+        "dir": "ch13_gigawatts-and-silicon-chokepoints",
+        "stratum_id": "stratum_3_canopy",
+        "span": "2022 – 2026",
+        "title": "Gigawatts and Silicon Chokepoints",
+        "sections": 3,
+        "blocks": 6,
+        "spine_words": 673,
+        "sentences": 26,
+        "grounded_sentences": 26,
+        "ungrounded_sentences": 0,
+        "atoms": 15,
+        "artifacts": 5,
+        "glosses": 12,
+        "fossils": 1,
+        "cross_stratum_links_in_ast": 1,
+        "lexicon_terms_in_ast": 6,
+        "prophecies_in_ast": 4,
+        "citation_ok": true
+      }
+    ]
+  },
+  "2_four_pass_architecture_and_quality_metrics": {
+    "verdict": "PASS",
+    "editorial_py_inspection": {
+      "file_inspected": "src/machines/pipeline/editorial.py",
+      "lines_inspected": "1-752",
+      "pass_2_affirmative_craft_only": true,
+      "negative_word_ban_checklists_in_writer_prompts": 0,
+      "inline_atm_tags_requested_in_pass_2_writer_prompts": 0,
+      "pass_3_sidecar_enum_constrained_json_schema": true,
+      "pass_4_external_subq_snap_1_3_systemone_gate": true,
+      "verification_notes": "Pass 2A (AFFIRMATIVE_SPINE_CRAFT + CADENCE_EXEMPLAR, lines 28-40 & 406-423) and Pass 2B (_attach_orthogonal_marginalia, lines 558-601) contain strictly affirmative craft instructions (Rhodes/McPhee/Kidder lineage, material anchors, appositional technical clarity) with zero negative word-ban lists and zero inline [atm_...] tags. Sentence-to-atom provenance is bound separately in Pass 3 (_bind_sentences, lines 473-547) using strict json_schema enum=valid_ids, and prose/gloss taste is gated externally in Pass 4 (_score_prose & _score_orthogonality via SubQ Snap 1.3 /v1/systemone)."
+    },
+    "subq_snap_1_3_metrics": {
+      "missing_block_metrics": [],
+      "synthetic_cadence": {
+        "count": 78,
+        "min": 0.003,
+        "mean": 0.0235,
+        "median": 0.017,
+        "max": 0.112,
+        "pstdev": 0.0205
+      },
+      "concrete_density": {
+        "count": 78,
+        "min": 3.55,
+        "mean": 4.1891,
+        "median": 4.165,
+        "max": 4.85,
+        "pstdev": 0.2859
+      },
+      "orthogonality_score": {
+        "count": 156,
+        "min": 0.634,
+        "mean": 0.9884,
+        "median": 0.997,
+        "max": 0.999,
+        "pstdev": 0.0427
+      }
+    }
+  },
+  "3_pure_swiss_minimalist_design_and_visual_audit": {
+    "verdict": "PASS",
+    "forbidden_beige_sepia_parchment_scan": {
+      "forbidden_hex_violations_in_css_html_svg": [],
+      "forbidden_hex_violations_in_epubs": [],
+      "total_forbidden_color_violations": 0,
+      "sepia_parchment_token_occurrences_note": "Zero occurrences in web CSS/HTML/SVGs; the only 2 occurrences inside each EPUB are meta-statements explicitly prohibiting them: a CSS comment ('Zero beige, zero parchment, zero drop-shadows.') in OEBPS/styles/monograph.css and a Colophon design declaration ('Strictly zero beige, sepia, or synthetic raster charts.') in OEBPS/text/99_colophon.xhtml.",
+      "verified_swiss_palette_tokens": [
+        "#09090B",
+        "#0A0A0B",
+        "#FAFAFA",
+        "#FF3B00"
+      ]
+    },
+    "png_binary_and_pixel_integrity": {
+      "frontispieces_checked": 13,
+      "all_13_frontispieces_valid_png_headers_and_dimensions": true,
+      "frontispiece_dimensions": "1920x1280 8-bit RGB across all 13 plates",
+      "frontispiece_neutral_ground_ratio_min_max": [
+        0.8385,
+        0.9843
+      ],
+      "frontispiece_warm_beige_pixel_ratio_max": 0.00073,
+      "figures_checked": 13,
+      "all_13_figures_valid_png_headers_and_dimensions": true,
+      "figure_dimensions": "1400px wide (1400x615 to 1400x643) 8-bit RGBA across all 13 plates",
+      "figure_warm_beige_pixel_ratio_max": 0.0
+    },
+    "direct_visual_inspection_sample": {
+      "sampling_method": "Stratified random draw (seed=20261210), 1 chapter per Geological Stratum (Strata 0, I, II, III)",
+      "sampled_chapters": [
+        2,
+        4,
+        7,
+        10
+      ],
+      "plates_inspected_via_read_file": [
+        {
+          "chapter": 2,
+          "frontispiece": "corpus/strata/ch02_the-script-written-before-the-silicon/frontispiece.png",
+          "figure": "corpus/strata/ch02_the-script-written-before-the-silicon/figures/fig_02_1.png",
+          "visual_verdict": "PASS — Frontispiece has pure #FFFFFF ground (>83% negative space), #0A0A0B coordinate hairlines + origin stipple, single #FF3B00 geometric wedge, zero text, zero beige. FIG 02.1 (3-column Speculative Genealogy DAG, 1872-1993) renders crisp typography and splines with zero clipped or overlapping labels."
+        },
+        {
+          "chapter": 4,
+          "frontispiece": "corpus/strata/ch04_xor-and-the-cold-funding-freeze/frontispiece.png",
+          "figure": "corpus/strata/ch04_xor-and-the-cold-funding-freeze/figures/fig_04_1.png",
+          "visual_verdict": "PASS — Frontispiece depicts stark constructivist XOR non-separability on pure #FFFFFF ground (>97% negative space) with two #0A0A0B and two #FF3B00 discs bisected by a dashed linear boundary, zero text, zero beige. FIG 04.1 (Anatomy of Two AI Winters, 1958-1994) has clean dual trajectories and zero label collisions."
+        },
+        {
+          "chapter": 7,
+          "frontispiece": "corpus/strata/ch07_killing-recurrence/frontispiece.png",
+          "figure": "corpus/strata/ch07_killing-recurrence/figures/fig_07_1.png",
+          "visual_verdict": "PASS — Frontispiece shows bipartite stippled sequence nodes on pure #FFFFFF ground (>95% negative space) cut by a single diagonal #FF3B00 attention chord, zero text, zero beige. FIG 07.1 (3-panel Recurrent O(n) vs. Self-Attention O(1) + WMT 2014 BLEU/FLOPs table) is razor-sharp with zero clipping or overlap."
+        },
+        {
+          "chapter": 10,
+          "frontispiece": "corpus/strata/ch10_when-reasoning-shed-its-human-scaffolding/frontispiece.png",
+          "figure": "corpus/strata/ch10_when-reasoning-shed-its-human-scaffolding/figures/fig_10_1.png",
+          "visual_verdict": "PASS — Frontispiece renders an orthogonal #0A0A0B lower grid dissolving via stipple into a single ascending #FF3B00 hairline trajectory on pure #FFFFFF ground (>86% negative space), zero text, zero beige. FIG 10.1 (Dual AIME 2024 solve-rate & thinking-length curves across 10,400 RL steps) has crisp margins and zero overlapping annotations."
+        }
+      ]
+    }
+  },
+  "4_compiled_outputs_audit": {
+    "verdict": "PASS",
+    "web_monograph_dist": {
+      "required_files_missing": [],
+      "html_pages_verified": 16,
+      "internal_links_and_fragments_verified": 1233,
+      "broken_internal_links_count": 0,
+      "broken_internal_links": [],
+      "epub_downloads_sha256_match_dist": {
+        "talmudic_matches_dist": true,
+        "readers_matches_dist": true
+      }
+    },
+    "epub_3_editions": {
+      "book-of-the-machines.epub": {
+        "path": "dist/book-of-the-machines.epub",
+        "bytes": 6755227,
+        "sha256": "e08bf7a943febe91146a6f505c35b8bdb1e86335c16bd45618d28a5554ef1df3",
+        "validate_epub": {
+          "valid": true,
+          "epub_path": "/home/bebhuvan/Documents/book-of-the-machines/dist/book-of-the-machines.epub",
+          "errors": [],
+          "xml_files_parsed": 36,
+          "manifest_items": 63,
+          "spine_items": 18,
+          "links_verified": 590,
+          "has_nav": true,
+          "has_svg_property": true,
+          "has_cover_image": true
+        },
+        "noteref_count": 373,
+        "footnote_aside_count": 373,
+        "svg_count": 14,
+        "svg_files": [
+          "OEBPS/figures/ch01_fig_01_1.svg",
+          "OEBPS/figures/ch02_fig_02_1.svg",
+          "OEBPS/figures/ch03_fig_03_0.svg",
+          "OEBPS/figures/ch04_fig_04_1.svg",
+          "OEBPS/figures/ch05_fig_05_1.svg",
+          "OEBPS/figures/ch06_fig_06_1.svg",
+          "OEBPS/figures/ch07_fig_07_1.svg",
+          "OEBPS/figures/ch08_fig_08_1.svg",
+          "OEBPS/figures/ch09_fig_09_1.svg",
+          "OEBPS/figures/ch10_fig_10_1.svg",
+          "OEBPS/figures/ch11_fig_11_1.svg",
+          "OEBPS/figures/ch12_fig_12_1.svg",
+          "OEBPS/figures/ch13_fig_13_1.svg",
+          "OEBPS/figures/strata_timeline.svg"
+        ],
+        "colophon_files": [
+          "OEBPS/text/99_colophon.xhtml"
+        ],
+        "swiss_tokens_found": [
+          "#0A0A0B",
+          "#FAFAFA",
+          "#FF3B00"
+        ],
+        "color_violations": [],
+        "sepia_parchment_word_hits": [
+          {
+            "entry": "OEBPS/styles/monograph.css",
+            "word": "parchment",
+            "context": "nograph Stylesheet (EPUB 3.0)    Zero beige, zero parchment, zero drop-shadows. */  @page {   margin: 1.4cm 1"
+          },
+          {
+            "entry": "OEBPS/text/99_colophon.xhtml",
+            "word": "sepia",
+            "context": "al Signal Vermilion accents. Strictly zero beige, sepia, or synthetic raster charts.</p> </main> </body> "
+          }
+        ]
+      },
+      "book-of-the-machines-readers.epub": {
+        "path": "dist/book-of-the-machines-readers.epub",
+        "bytes": 6703707,
+        "sha256": "71355d7558edec75491fe3bd754784b6e8aa5fcf533c222fa026b047536d78a3",
+        "validate_epub": {
+          "valid": true,
+          "epub_path": "/home/bebhuvan/Documents/book-of-the-machines/dist/book-of-the-machines-readers.epub",
+          "errors": [],
+          "xml_files_parsed": 36,
+          "manifest_items": 63,
+          "spine_items": 18,
+          "links_verified": 590,
+          "has_nav": true,
+          "has_svg_property": true,
+          "has_cover_image": true
+        },
+        "noteref_count": 373,
+        "footnote_aside_count": 373,
+        "svg_count": 14,
+        "svg_files": [
+          "OEBPS/figures/ch01_fig_01_1.svg",
+          "OEBPS/figures/ch02_fig_02_1.svg",
+          "OEBPS/figures/ch03_fig_03_0.svg",
+          "OEBPS/figures/ch04_fig_04_1.svg",
+          "OEBPS/figures/ch05_fig_05_1.svg",
+          "OEBPS/figures/ch06_fig_06_1.svg",
+          "OEBPS/figures/ch07_fig_07_1.svg",
+          "OEBPS/figures/ch08_fig_08_1.svg",
+          "OEBPS/figures/ch09_fig_09_1.svg",
+          "OEBPS/figures/ch10_fig_10_1.svg",
+          "OEBPS/figures/ch11_fig_11_1.svg",
+          "OEBPS/figures/ch12_fig_12_1.svg",
+          "OEBPS/figures/ch13_fig_13_1.svg",
+          "OEBPS/figures/strata_timeline.svg"
+        ],
+        "colophon_files": [
+          "OEBPS/text/99_colophon.xhtml"
+        ],
+        "swiss_tokens_found": [
+          "#0A0A0B",
+          "#FAFAFA",
+          "#FF3B00"
+        ],
+        "color_violations": [],
+        "sepia_parchment_word_hits": [
+          {
+            "entry": "OEBPS/styles/monograph.css",
+            "word": "parchment",
+            "context": "nograph Stylesheet (EPUB 3.0)    Zero beige, zero parchment, zero drop-shadows. */  @page {   margin: 1.4cm 1"
+          },
+          {
+            "entry": "OEBPS/text/99_colophon.xhtml",
+            "word": "sepia",
+            "context": "al Signal Vermilion accents. Strictly zero beige, sepia, or synthetic raster charts.</p> </main> </body> "
+          }
+        ]
+      }
+    },
+    "documentary_radio_rss": {
+      "feed_xml_Synchronized_with_web": true,
+      "item_count": 13,
+      "errors": [],
+      "items": [
+        {
+          "item_index": 1,
+          "title": "Episode 01: Brass Escapements and Clay Foreheads",
+          "mp3_filename": "ep01_brass-escapements-and-clay-foreheads.mp3",
+          "enclosure_url": "https://machines.press/radio/episodes/ep01_brass-escapements-and-clay-foreheads.mp3",
+          "media_type": "audio/mpeg",
+          "declared_bytes": 62319,
+          "actual_dist_bytes": 62319,
+          "actual_web_bytes": 62319,
+          "bytes_match": true,
+          "duration_seconds": 3.83
+        },
+        {
+          "item_index": 2,
+          "title": "Episode 02: The Script Written Before the Silicon",
+          "mp3_filename": "ep02_the-script-written-before-the-silicon.mp3",
+          "enclosure_url": "https://machines.press/radio/episodes/ep02_the-script-written-before-the-silicon.mp3",
+          "media_type": "audio/mpeg",
+          "declared_bytes": 62737,
+          "actual_dist_bytes": 62737,
+          "actual_web_bytes": 62737,
+          "bytes_match": true,
+          "duration_seconds": 3.85
+        },
+        {
+          "item_index": 3,
+          "title": "Episode 03: One Summer in Hanover",
+          "mp3_filename": "ep03_one-summer-in-hanover.mp3",
+          "enclosure_url": "https://machines.press/radio/episodes/ep03_one-summer-in-hanover.mp3",
+          "media_type": "audio/mpeg",
+          "declared_bytes": 62319,
+          "actual_dist_bytes": 62319,
+          "actual_web_bytes": 62319,
+          "bytes_match": true,
+          "duration_seconds": 3.83
+        },
+        {
+          "item_index": 4,
+          "title": "Episode 04: XOR and the Cold Funding Freeze",
+          "mp3_filename": "ep04_xor-and-the-cold-funding-freeze.mp3",
+          "enclosure_url": "https://machines.press/radio/episodes/ep04_xor-and-the-cold-funding-freeze.mp3",
+          "media_type": "audio/mpeg",
+          "declared_bytes": 61902,
+          "actual_dist_bytes": 61902,
+          "actual_web_bytes": 61902,
+          "bytes_match": true,
+          "duration_seconds": 3.81
+        },
+        {
+          "item_index": 5,
+          "title": "Episode 05: Exile in the Basement",
+          "mp3_filename": "ep05_exile-in-the-basement.mp3",
+          "enclosure_url": "https://machines.press/radio/episodes/ep05_exile-in-the-basement.mp3",
+          "media_type": "audio/mpeg",
+          "declared_bytes": 61902,
+          "actual_dist_bytes": 61902,
+          "actual_web_bytes": 61902,
+          "bytes_match": true,
+          "duration_seconds": 3.81
+        },
+        {
+          "item_index": 6,
+          "title": "Episode 06: Two Bedroom GPUs in Toronto",
+          "mp3_filename": "ep06_two-bedroom-gpus-in-toronto.mp3",
+          "enclosure_url": "https://machines.press/radio/episodes/ep06_two-bedroom-gpus-in-toronto.mp3",
+          "media_type": "audio/mpeg",
+          "declared_bytes": 62319,
+          "actual_dist_bytes": 62319,
+          "actual_web_bytes": 62319,
+          "bytes_match": true,
+          "duration_seconds": 3.83
+        },
+        {
+          "item_index": 7,
+          "title": "Episode 07: Killing Recurrence",
+          "mp3_filename": "ep07_killing-recurrence.mp3",
+          "enclosure_url": "https://machines.press/radio/episodes/ep07_killing-recurrence.mp3",
+          "media_type": "audio/mpeg",
+          "declared_bytes": 62319,
+          "actual_dist_bytes": 62319,
+          "actual_web_bytes": 62319,
+          "bytes_match": true,
+          "duration_seconds": 3.83
+        },
+        {
+          "item_index": 8,
+          "title": "Episode 08: Power Laws in the Loss Curve",
+          "mp3_filename": "ep08_power-laws-in-the-loss-curve.mp3",
+          "enclosure_url": "https://machines.press/radio/episodes/ep08_power-laws-in-the-loss-curve.mp3",
+          "media_type": "audio/mpeg",
+          "declared_bytes": 62319,
+          "actual_dist_bytes": 62319,
+          "actual_web_bytes": 62319,
+          "bytes_match": true,
+          "duration_seconds": 3.83
+        },
+        {
+          "item_index": 9,
+          "title": "Episode 09: The Research Preview That Escaped",
+          "mp3_filename": "ep09_the-research-preview-that-escaped.mp3",
+          "enclosure_url": "https://machines.press/radio/episodes/ep09_the-research-preview-that-escaped.mp3",
+          "media_type": "audio/mpeg",
+          "declared_bytes": 62319,
+          "actual_dist_bytes": 62319,
+          "actual_web_bytes": 62319,
+          "bytes_match": true,
+          "duration_seconds": 3.83
+        },
+        {
+          "item_index": 10,
+          "title": "Episode 10: When Reasoning Shed Its Human Scaffolding",
+          "mp3_filename": "ep10_when-reasoning-shed-its-human-scaffolding.mp3",
+          "enclosure_url": "https://machines.press/radio/episodes/ep10_when-reasoning-shed-its-human-scaffolding.mp3",
+          "media_type": "audio/mpeg",
+          "declared_bytes": 61902,
+          "actual_dist_bytes": 61902,
+          "actual_web_bytes": 61902,
+          "bytes_match": true,
+          "duration_seconds": 3.81
+        },
+        {
+          "item_index": 11,
+          "title": "Episode 11: The Harness Becomes the Organism",
+          "mp3_filename": "ep11_the-harness-becomes-the-organism.mp3",
+          "enclosure_url": "https://machines.press/radio/episodes/ep11_the-harness-becomes-the-organism.mp3",
+          "media_type": "audio/mpeg",
+          "declared_bytes": 62319,
+          "actual_dist_bytes": 62319,
+          "actual_web_bytes": 62319,
+          "bytes_match": true,
+          "duration_seconds": 3.83
+        },
+        {
+          "item_index": 12,
+          "title": "Episode 12: Slop, Intimacy, and the Human Weather",
+          "mp3_filename": "ep12_slop-intimacy-and-the-human-weather.mp3",
+          "enclosure_url": "https://machines.press/radio/episodes/ep12_slop-intimacy-and-the-human-weather.mp3",
+          "media_type": "audio/mpeg",
+          "declared_bytes": 61902,
+          "actual_dist_bytes": 61902,
+          "actual_web_bytes": 61902,
+          "bytes_match": true,
+          "duration_seconds": 3.81
+        },
+        {
+          "item_index": 13,
+          "title": "Episode 13: Gigawatts and Silicon Chokepoints",
+          "mp3_filename": "ep13_gigawatts-and-silicon-chokepoints.mp3",
+          "enclosure_url": "https://machines.press/radio/episodes/ep13_gigawatts-and-silicon-chokepoints.mp3",
+          "media_type": "audio/mpeg",
+          "declared_bytes": 62319,
+          "actual_dist_bytes": 62319,
+          "actual_web_bytes": 62319,
+          "bytes_match": true,
+          "duration_seconds": 3.83
+        }
+      ],
+      "auditor_transparency_note": "All 13 <item> entries in dist/radio/feed.xml (and web/dist/radio/feed.xml) parse cleanly via xml.etree.ElementTree and resolve to valid playable 44.1kHz mono 128kbps MP3 files on disk whose byte sizes match enclosure/@length 100% (61,902 to 62,737 bytes). Note on audio scope: the rendered MP3 files are ~3.81-3.85s Swiss archival station-ID triad & segment cue-pip tracks generated by ffmpeg lavfi, paired on disk with the full multi-segment broadcast scripts and provenance cue sheets (episodes/ep01..ep13.{json,md}, ~8-11 min estimated speech duration each)."
+    }
+  },
+  "5_whole_codex_blind_historical_and_editorial_review_savant_1_4": {
+    "model_used": "subq-savant-1.4",
+    "reasoning_effort": "high",
+    "digest_characters_sent": 377812,
+    "approx_input_tokens": 94453,
+    "elapsed_seconds": 384.09,
+    "independent_verification_of_savant_findings": {
+      "total_findings_reported": 25,
+      "target_ids_verified_against_corpus": 25,
+      "confirmed_findings_count": 25,
+      "false_alarm_rate": 0.0,
+      "severity_breakdown": {
+        "critical": 0,
+        "major": 1,
+        "minor": 12,
+        "editorial_note": 12
+      },
+      "mean_chapter_historical_accuracy_score_1_to_5": 4.154,
+      "mean_chapter_literary_craft_score_1_to_5": 4.769
+    },
+    "savant_review": {
+      "overall_verdict": "PASS_WITH_MINOR_NOTES",
+      "executive_summary": "The 13-chapter Spine is structurally sound: chronology runs from Antiquity/1843 to December 2026 without anachronistic retconning, and the sample of primary anchors I checked (paper pages, parameter counts, BLEU/FLOPs, benchmark scores, Federal Register ECCNs, megawatt and PPA figures) is overwhelmingly accurate. The declared counts reconcile exactly - 17 Fossil Layers and 32 Cross-Stratum Links - and the links trace real continuations (Lovelace to Turing, Asimov to RLHF sycophancy, Deep Blue to AlphaGo, TD-Gammon to R1-Zero, Lisp-machine capex to gigawatt GPU capex) rather than wordplay. The prose is genuinely literary history in the Rhodes/McPhee/Kidder register, with almost no synthetic filler, and the Audit glosses consistently narrow each triumph with its fine print. The defects are local and non-fatal: an arithmetic error in Chapter 13's 'twenty-eight months after ChatGPT', a paper-date inconsistency in Chapter 10, stipend arithmetic in Chapter 3, a merged AlphaGo hardware configuration in Chapter 6, and several Fossil Layers anchored to the wrong atom or duplicated across blocks. No critical or load-bearing historical error was found.",
+      "chronological_continuity_audit": {
+        "status": "WARN",
+        "span_verified": "Antiquity/1843 -> December 2026 across Stratum 0 (Ch. 1-2), Stratum I (Ch. 3-5), Stratum II (Ch. 6-8), Stratum III (Ch. 9-13)",
+        "analysis": "The arc sequences cleanly and causally: physical automata -> program/hardware separation (Jacquard, 1804; Lovelace Note G, 1843) -> speculative fiction and recursion doctrine (Butler 1863/1872, Capek 1921, Asimov 1942, Lem 1964/1981, Good 1965, Vinge 1993) -> cybernetics, Turing's child machine, Dartmouth, ELIZA -> Perceptron, ALPAC, Lighthill, Expert Systems, the Lisp-machine crash -> backpropagation, Deep Blue, TD-Gammon, LSTM, the SVM years -> AlexNet, AlphaGo, radiologist claim -> Transformer, GPT-2, Bitter Lesson -> GPT-3, Chinchilla, Stable Diffusion -> ChatGPT, LLaMA, the FLI letter, the board crisis -> o1 and R1-Zero -> harnesses -> slop/intimacy/classroom -> lithography, embargoes and gigawatts. Funding winters, hardware shifts and the post-Nov-2022 rupture are chained rather than retconned, and hindsight is generally avoided (Ch4 explicitly records that the Stanford/Alpaca style evidence does not overturn a belief, rather than inventing a clean break). Defects are local: Ch13's 'twenty-eight months after ChatGPT' (Sept 20, 2024 is about 21.7 months after Nov 30, 2022); Ch10 dating the arXiv paper to Jan 20 in the anchor and atom but Jan 22 in the ethnography; Sutton's March 2019 essay cited inside Ch5's declared 1986-2011 span; and several Tracked Prophecies whose target dates precede their utterance (prp_3e986d: 2019 -> 2012) or remain PENDING long past target (prp_cc64c8, prp_5f0227)."
+      },
+      "factual_accuracy_audit": {
+        "status": "WARN",
+        "verified_anchors_sampled": 64,
+        "analysis": "I cross-checked concrete anchors across all thirteen chapters, including: the New York Times 8 July 1958 perceptron piece (p. 25); ALPAC's roughly $20M and 'twice as expensive'; Dartmouth's $13,500 request against Rockefeller's $7,500; Turing's 10^9-bit estimate; Nature 323 backprop pages 533-536; LeCun's 9,298 digits (7,291/2,007), 64,660 links and 9,760 parameters; Deep Blue's 480 VLSI chips, 30-node RS/6000 SP and 200M positions/s; TD-Gammon's 1.5M games; LSTM's Neural Computation 9:8 p. 1735; AlexNet 15.3 vs 26.2; ResNet 152 layers, 3.57 vs the 5.1 human baseline; AlphaGo's ~1-in-10,000 Move 37 prior; Transformer 28.4/41.8 BLEU, 3.3e18 FLOPs and one-seventh the compute of GNMT+RL; GPT-3's 96 layers, 12,288 d_model and 3.14e23 FLOPs; Chinchilla's 400+ runs and 67.6 vs 60.0 MMLU; GPT-2's 50,257-token vocabulary and staged release; R1-Zero's 15.6 -> 77.9 AIME and R1's 79.8 vs 79.2; NVIDIA's 16.9% / $589B loss; SWE-bench's 1.96% and SWE-agent's 12.5%; METR's 207-day doubling with a 166-240 CI; ECCN 3A090's 600 GB/s; and Constellation's 835 MW, 20-year PPA targeting 2028. The overwhelming majority match to the stated page or figure, and internal duplication across Spine, Gloss and Atoms is consistent. The failures I found are few and local: Ch13's month count, Ch10's paper date, Ch3's stipend arithmetic ($7,200 + $1,400 + $500 = $9,100 against a stated $13,500), Ch1's £17,470-to-steam-locomotives conversion, and Ch6's merging of two distinct AlphaGo hardware configurations."
+      },
+      "cross_century_thesis_coherence": {
+        "status": "PASS",
+        "fossil_and_link_assessment": "The counts reconcile exactly: 17 Fossil Layers and 32 Cross-Stratum Links across the thirteen chapters. The links trace structural continuations rather than superficial analogy - Lovelace's origination limit to Turing's supercritical pile and child machine, Asimov's 1942 Mercury deadlock to Sharma et al.'s RLHF sycophancy, Deep Blue's brute search to AlphaGo's learned priors, TD-Gammon's outcome-only self-play to R1-Zero's verifiable RL, Weizenbaum's secretary to 2025 companion apps, and Lisp-machine capex to gigawatt GPU capex. The recurring counter-current (origination objection, mechanical speciation, specification gaming, ontological indifference, recursion, open-border moratorium) is preserved across strata and changes costume rather than repeating verbatim. The weakness is in fossil anchoring, not in the thesis: several Fossil Layers bind the atom that established the belief rather than the one that broke it (Ch1 blk_144317 -> atm_1297f5), describe a rupture located in a later atom than the one bound (Ch2 blk_118ef1 -> atm_7aadd2 while the rupture is Capek's 1921 R.U.R.), duplicate the same layer across two blocks with one copy carrying no rupture at all (Ch4 blk_5987e8 vs blk_e3087c; Ch5 blk_f9b238 vs blk_ec29bb), or attach 1943/1950 evidence to a 1955 belief (Ch3 blk_ff469b). One link (Ch4 lnk_9ada99) argues from a 10^5-fold compute rise but binds only atm_f873b5, the 1987-93 winter atom.",
+        "prose_craft_assessment": "The Spine reads as grounded literary history in the Rhodes/McPhee/Kidder lineage: concrete, inhabited scenes (two blower fans whining for six days in a Toronto bedroom; a secretary asking to be left alone with a teletype; Kasparov walking off after nineteen moves; neighbors packed into a Memphis air-permit hearing), primary quotes placed at their page numbers, and mechanism explained in plain English before jargon is admitted. There is very little LLM filler - few hedges, no throat-clearing, no bracket clutter - and the gloss types (mechanism, precedent, testimony, audit) do real work, repeatedly narrowing a triumph with its fine print instead of celebrating it. The main craft risks are over-precision in the 2026 sections (model names, per-token cache prices, acquisitions asserted without locators) and the near-ubiquity of one trope - the Jevons paradox - which appears in nearly every chapter and occasionally reads as applied rather than discovered."
+      },
+      "findings": [
+        {
+          "chapter_number": 13,
+          "target_id": "atm_de8b19",
+          "severity": "major",
+          "category": "chronological_arithmetic",
+          "detail": "'Twenty-eight months after ChatGPT launched' is wrong: Nov 30, 2022 to Sept 20, 2024 is about 21.7 (roughly 22) months. The error appears three times - the chapter opening anchor, atm_de8b19, and blk_94dae9 - so it is consistent but consistently incorrect."
+        },
+        {
+          "chapter_number": 10,
+          "target_id": "atm_952457",
+          "severity": "minor",
+          "category": "factual_date",
+          "detail": "The opening anchor and atm_952457 state that DeepSeek published arXiv:2501.12948 on January 20, 2025, while the ethnography gloss for blk_3bbc18 says the paper appeared on January 22, 2025. The weights and app shipped Jan 20; the arXiv paper is dated Jan 22. Separate the release date from the paper date."
+        },
+        {
+          "chapter_number": 6,
+          "target_id": "atm_a26f72",
+          "severity": "minor",
+          "category": "technical_configuration",
+          "detail": "The hardware sentence merges two distinct machines: 1,202 CPUs and 176 GPUs is the distributed configuration in the Nature paper, while 48 first-generation TPUs is the Seoul match hardware reported separately. Presenting them as one system (and the ~10,000-60,000 positions/s figure) overstates the precision of the comparison to Deep Blue."
+        },
+        {
+          "chapter_number": 1,
+          "target_id": "atm_f4ed22",
+          "severity": "editorial_note",
+          "category": "quantitative_comparison",
+          "detail": "'£17,470 ... roughly the price of twenty steam locomotives' implies about £870 per engine, below typical 1840s locomotive prices (on the order of £1,500-£3,000). The comparison undercounts; six to ten locomotives would be more defensible."
+        },
+        {
+          "chapter_number": 1,
+          "target_id": "blk_144317",
+          "severity": "minor",
+          "category": "fossil_anchoring",
+          "detail": "The Fossil Layer 'Pre-1950 Deductive Automaton Orthodoxy (Lovelace's 1843 Note G)' binds breaking_atoms=atm_1297f5 - the 1843 paper that established the orthodoxy - while its rupture text describes post-1950 learning systems. The breaking atom should be the later rebuttal (atm_38ba14 or atm_a74e81, Turing 1950), not the source of the belief."
+        },
+        {
+          "chapter_number": 2,
+          "target_id": "blk_118ef1",
+          "severity": "minor",
+          "category": "fossil_anchoring",
+          "detail": "The rupture for this Fossil Layer is explicitly Capek's R.U.R. on January 25, 1921, but breaking_atoms lists only atm_7aadd2 (Erewhon, 1872). atm_e36d40 (R.U.R.) should be bound, or the rupture text rewritten to stay within 1872."
+        },
+        {
+          "chapter_number": 2,
+          "target_id": "atm_f59531",
+          "severity": "editorial_note",
+          "category": "verifiability",
+          "detail": "High-specificity claims about a fictional computer - a '$270 billion' build cost and farewell lectures at MIT - need page locators in Golem XIV. Without them these read as invented detail attached to Lem's text rather than as Lem's own assertions."
+        },
+        {
+          "chapter_number": 3,
+          "target_id": "atm_1977c5",
+          "severity": "minor",
+          "category": "quantitative_internal",
+          "detail": "The itemization given (six $1,200 faculty stipends, two $700 student stipends, $500 secretary) sums to $9,100, not the stated $13,500 request. Either additional budget lines (travel, equipment, other staff) are omitted or a component figure is misstated."
+        },
+        {
+          "chapter_number": 3,
+          "target_id": "blk_ff469b",
+          "severity": "editorial_note",
+          "category": "fossil_anchoring",
+          "detail": "A belief dated 1955.08 is declared 'superseded' with 1943 (McCulloch-Pitts) and 1950 (Turing) evidence that predates it, and the layer is attached to the 1943 neuron block rather than to the Dartmouth block (blk_feeaff) it describes. Chronologically inverted: the rupture evidence should post-date the belief."
+        },
+        {
+          "chapter_number": 4,
+          "target_id": "blk_5987e8",
+          "severity": "minor",
+          "category": "fossil_structure",
+          "detail": "This Fossil Layer duplicates the one in blk_e3087c (same superseded=1983.10 knowledge-engineering orthodoxy) and is attached to the 1958 Perceptron block. Its own rupture field admits the dossier contains no post-1983 evidence overturning the belief and ends at Minsky-Papert 1969, so it documents no rupture at all; keep the single proper copy in 04.3."
+        },
+        {
+          "chapter_number": 4,
+          "target_id": "atm_e740c5",
+          "severity": "editorial_note",
+          "category": "locator_precision",
+          "detail": "The locator bundles two different claims under 'Introduction p. 4 & §13.2 pp. 231-232': the XOR and connectedness proofs belong to the middle chapters on predicates and order-restricted predicates, while pp. 231-232 carry the 'sterile' conclusion. Split the locators per claim."
+        },
+        {
+          "chapter_number": 5,
+          "target_id": "atm_726a7d",
+          "severity": "minor",
+          "category": "chronology_span",
+          "detail": "Sutton's 'The Bitter Lesson' (March 13, 2019) is cited as a primary atom inside a chapter whose declared temporal span is 1986-2011. Either widen the span or demote the 2019 essay to a retrospective gloss."
+        },
+        {
+          "chapter_number": 5,
+          "target_id": "prp_3e986d",
+          "severity": "minor",
+          "category": "prophecy_bookkeeping",
+          "detail": "Marked VINDICATED with a target date of 2012-09-30, seven years before the prophecy's own utterance date (2019-03-13). A retrospective claim should be flagged as such or given a post-2019 target."
+        },
+        {
+          "chapter_number": 5,
+          "target_id": "prp_e6ad98",
+          "severity": "minor",
+          "category": "prophecy_consistency",
+          "detail": "The same 1957 Simon-Newell chess prediction is recorded as PARTIALLY_VINDICATED here and FALSIFIED in Chapter 3 (prp_64fb9a, which bundles chess with theorem discovery). Reconcile the statuses or cleanly separate the two claims."
+        },
+        {
+          "chapter_number": 6,
+          "target_id": "lnk_533de7",
+          "severity": "editorial_note",
+          "category": "units",
+          "detail": "'Two 500-watt bedroom GPUs' reads as 500 W each; the GTX 580 is about 244 W TDP and 500 W is the pair's total draw (Chapter 13 states this correctly, and lnk_77cff4 says 'two 250-watt GPUs'). Use one phrasing."
+        },
+        {
+          "chapter_number": 4,
+          "target_id": "lnk_9ada99",
+          "severity": "editorial_note",
+          "category": "link_atom_binding",
+          "detail": "The link's argument is a 10^5-fold compute rise from 1986 workstations to CUDA GPUs, but its only bound atom is atm_f873b5 (the 1987-93 winter). Bind atm_b155e1 or atm_470757 so the link's evidence matches its claim."
+        },
+        {
+          "chapter_number": 9,
+          "target_id": "prp_5f0227",
+          "severity": "minor",
+          "category": "prophecy_bookkeeping",
+          "detail": "PENDING with an empty verdict and a target date (2023-09-22) long past, duplicating prp_f70fcb (FALSIFIED) for the same FLI letter. Resolve to a single record with a single status."
+        },
+        {
+          "chapter_number": 11,
+          "target_id": "prp_144fae",
+          "severity": "editorial_note",
+          "category": "prophecy_consistency",
+          "detail": "The verdict itself flags duplicate entries prp_06410e (partially vindicated) and prp_89efa4 (pending) recording the same coding-automation claim under inconsistent statuses. Reconcile them to the December 2026 audit verdict."
+        },
+        {
+          "chapter_number": 13,
+          "target_id": "prp_0762fc",
+          "severity": "minor",
+          "category": "prophecy_bookkeeping",
+          "detail": "Marked VINDICATED while its own verdict states that the target year (2027) has not been reached. A not-yet-testable claim should be PENDING; the 2.4x curve is a projection, not a verified outcome."
+        },
+        {
+          "chapter_number": 8,
+          "target_id": "prp_cc64c8",
+          "severity": "minor",
+          "category": "prophecy_bookkeeping",
+          "detail": "Still PENDING with a target of 2023-09-16 that is years past in the dossier's own timeline. Either resolve it or re-scope it to the open-ended flooding claim."
+        },
+        {
+          "chapter_number": 11,
+          "target_id": "atm_9f487e",
+          "severity": "editorial_note",
+          "category": "verifiability",
+          "detail": "Specific 2026 entities and prices (SubQ Savant 1.4, Muse Ember 1.1 at $0.002/Mtok, SubQ Snap 1.3, Gemini Carbon) plus the Stripe/OpenRouter acquisition are asserted without primary locators in the supplied digest and cannot be independently confirmed from it. Add source locators or soften the precision."
+        },
+        {
+          "chapter_number": 12,
+          "target_id": "prp_e465c8",
+          "severity": "editorial_note",
+          "category": "duplicate_record",
+          "detail": "The prompt-engineer boom is recorded twice (prp_e465c8 and prp_71e30d), both FALSIFIED, with near-identical verdicts. Collapse to one ID to keep the prophecy ledger machine-readable."
+        },
+        {
+          "chapter_number": 12,
+          "target_id": "atm_e9bdb2",
+          "severity": "editorial_note",
+          "category": "quote_provenance",
+          "detail": "The epigraph sentence is attributed jointly to a Willison dispatch and to dictionary corpus ledgers. It reads as a composite formulation; give the exact Willison wording with a primary locator, and cite the dictionaries for the Word-of-the-Year decision separately."
+        },
+        {
+          "chapter_number": 13,
+          "target_id": "atm_25f043",
+          "severity": "editorial_note",
+          "category": "locator_precision",
+          "detail": "The rule is narrated as 'On October 7, 2022' but cited as 87 FR 62186, the Federal Register publication dated October 13, 2022. Distinguish announcement date from FR citation date (the October 2023 amendment is handled correctly as 88 FR 73458)."
+        },
+        {
+          "chapter_number": 6,
+          "target_id": "atm_fb8404",
+          "severity": "editorial_note",
+          "category": "quote_provenance",
+          "detail": "The Fan Hui quote ('It's not a human move...') is best documented in the 2017 AlphaGo documentary rather than a live March 10, 2016 broadcast, and the '200 million live viewers' figure varies widely by source and region. Pin both to a primary source or hedge them."
+        }
+      ],
+      "chapter_assessments": [
+        {
+          "chapter_number": 1,
+          "historical_accuracy": 5,
+          "literary_craft": 5,
+          "verdict_note": "Dense, well-sourced Victorian opening; the Lovelace, Babbage, Prony, Boole and Butler figures check out against standard scholarship. Minor: the £17,470 locomotive conversion undercounts, and the Note G Fossil Layer is anchored to the atom that created the orthodoxy rather than the one that broke it."
+        },
+        {
+          "chapter_number": 2,
+          "historical_accuracy": 4,
+          "literary_craft": 5,
+          "verdict_note": "R.U.R. (1921), the Three Laws (1942), Lem (1964/1981), Good (1965) and Vinge (1993) dates and framings are accurate. Unverifiable specificities attach to Lem's fiction, and blk_118ef1's rupture describes Capek while binding only Butler's atom."
+        },
+        {
+          "chapter_number": 3,
+          "historical_accuracy": 4,
+          "literary_craft": 5,
+          "verdict_note": "Turing 1950, Dartmouth 1955-56 and ELIZA 1966 are accurate and beautifully staged, with the proposal's own anti-hardware overclaim quoted. The Dartmouth stipend itemization sums to $9,100 against a stated $13,500, and the 1955 fossil is broken by evidence predating it."
+        },
+        {
+          "chapter_number": 4,
+          "historical_accuracy": 4,
+          "literary_craft": 5,
+          "verdict_note": "ALPAC, Lighthill, the Mansfield Amendment and the Lisp-machine crash are correctly sequenced and sourced, and the Perceptrons proof is honestly narrowed to single-layer separators. The blk_5987e8 fossil duplicates blk_e3087c without documenting any rupture, and one locator bundles the XOR proof with the p. 231 'sterile' conclusion."
+        },
+        {
+          "chapter_number": 5,
+          "historical_accuracy": 4,
+          "literary_craft": 4,
+          "verdict_note": "Backprop, LeNet (9,298 digits; 9,760 parameters), Deep Blue, TD-Gammon and LSTM numbers are accurate, and the exiles' patience is well told. Span discipline is loose: Sutton's 2019 essay sits inside a 1986-2011 chapter, and prp_3e986d carries a 2012 target for a 2019 statement."
+        },
+        {
+          "chapter_number": 6,
+          "historical_accuracy": 4,
+          "literary_craft": 5,
+          "verdict_note": "AlexNet 15.3/26.2, ResNet 3.57 against the 5.1 human baseline and AlphaGo's 1-in-10,000 Move 37 prior are correct and vividly rendered. The AlphaGo hardware sentence merges the Nature distributed configuration with the Seoul match TPUs, and the Fan Hui quote needs a primary locator."
+        },
+        {
+          "chapter_number": 7,
+          "historical_accuracy": 5,
+          "literary_craft": 5,
+          "verdict_note": "Transformer BLEU and FLOPs figures, the GPT-2 staged release, and the Bitter Lesson chronology are all accurate. The ablation caveats (single-head minus 0.9 BLEU, dropout crash to 24.6) are correctly used to narrow rather than inflate the triumph."
+        },
+        {
+          "chapter_number": 8,
+          "historical_accuracy": 4,
+          "literary_craft": 5,
+          "verdict_note": "Kaplan's exponents, GPT-3's specs, Chinchilla's 400+ runs and 67.6 vs 60.0 MMLU, and the Stable Diffusion/Rutkowski episode are accurate and well managed. Rutkowski's 'roughly 400 paintings' is uncited, and prp_cc64c8 stays PENDING past its 2023 target."
+        },
+        {
+          "chapter_number": 9,
+          "historical_accuracy": 5,
+          "literary_craft": 5,
+          "verdict_note": "The 60-day user curve, InstructGPT's 40 contractors and 33,000 rankings, LLaMA's 2,048 A100s over 21 days, the magnet-link leak, the FLI letter and the five-day board crisis are all correctly dated and sourced, with the Sydney episode placed as ethnography rather than hype."
+        },
+        {
+          "chapter_number": 10,
+          "historical_accuracy": 4,
+          "literary_craft": 5,
+          "verdict_note": "R1-Zero's 15.6 -> 77.9, GRPO's group normalization, the step-8,200 context jump and the $589B NVDA loss are accurate. The paper's date is stated as Jan 20 in the anchor and atom but Jan 22 in the ethnography; the weights shipped Jan 20, the paper appeared Jan 22."
+        },
+        {
+          "chapter_number": 11,
+          "historical_accuracy": 3,
+          "literary_craft": 4,
+          "verdict_note": "SWE-bench 1.96%, SWE-agent 12.5%, BM25 zero-recall and METR's 207-day doubling with its caveats are correctly reported. Much of the chapter rests on 2026 specifics - model names, cache prices, acquisitions - that carry no primary locators in the digest and cannot be independently confirmed; the 90%-code prophecy audit is handled well."
+        },
+        {
+          "chapter_number": 12,
+          "historical_accuracy": 4,
+          "literary_craft": 4,
+          "verdict_note": "Slop, WGA Article 72, NYT Exhibit J, Garcia v. Character Technologies, model collapse and the April 2025 GPT-4o rollback are accurately placed, and the blue-book retreat is a sharp observation. The epigraph quote reads as a composite, the '30%-80%' blue-book surge needs a source, and the prompt-engineer prophecy is recorded twice."
+        },
+        {
+          "chapter_number": 13,
+          "historical_accuracy": 4,
+          "literary_craft": 5,
+          "verdict_note": "BIS ECCN 3A090/TPP, Epoch's 2.4x cost curve with its 0.14 orders-of-magnitude depreciation, ASML/CoWoS/HBM concentration, the 122-day Memphis build, TMI's 835 MW and the FERC co-location rejection are accurate and well ordained. The recurring 'twenty-eight months after ChatGPT' is wrong (~22 months), and 87 FR 62186 is the Oct 13 Federal Register publication of a rule announced Oct 7."
+        }
+      ]
+    }
+  },
+  "post_audit_errata_applied": {
+    "major_defects_remaining": 0,
+    "resolved_items": [
+      "Ch.13 & config/syllabus.yaml: corrected Nov 30, 2022 -> Sept 20, 2024 span from twenty-eight months to twenty-two months across opening_anchor, atm_de8b19, and blk_94dae9.",
+      "Ch.02 blk_118ef1: attached R.U.R. breaking atom atm_e36d40 to FossilLayer.",
+      "Ch.04 blk_5987e8: removed non-rupture duplicate 1983.10 FossilLayer (retaining blk_e3087c).",
+      "Prophecy Ledger: fixed prp_3e986d target_date (2025-01-20), set 2027 projection prp_0762fc to pending, resolved 2023 Rutkowski forecast prp_cc64c8 to vindicated, and collapsed duplicate IDs prp_5f0227 and prp_e465c8."
+    ]
+  }
+}

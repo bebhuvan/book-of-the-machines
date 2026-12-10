@@ -102,11 +102,15 @@
           ],
           "fossils": [
             {
-              "superseded_edition": "2024.11",
+              "superseded_edition": "2024.11 · Closed PRM/MCTS Reasoning Moat",
               "former_belief": "Throughout 2024, frontier consensus held that test-time reasoning required proprietary step-level human Process Reward Models (PRM800K-scale annotation), Monte Carlo Tree Search, and closed hundred-million-dollar US clusters insulated against open-weight replication.",
-              "rupture_note": "The belief fell because OpenAI's September 12, 2024 o1 statement tied consistent gains to reinforcement learning (train-time compute) and more time spent thinking (test-time compute), plotted as smooth log-linear accuracy gains on AIME in Fig. 1, rather than to human step labels and tree search alone; Lightman et al. also released the complete 800,000-label PRM800K dataset publicly.",
+              "rupture_note": "PRM800K itself was released publicly, o1 tied its gains to reinforcement learning and test-time compute rather than to human step labels, and DeepSeek's January 2025 paper reported R1-Zero reaching 77.9% AIME pass@1 from 15.6% via pure outcome-verified RL with no preliminary SFT, released under MIT with distilled 1.5B–70B checkpoints. DeepSeek's own appendix also documented why the fossil's machinery failed at scale: neural process reward models suffered reward hacking and MCTS hit combinatorial token branching.",
               "breaking_atom_ids": [
-                "atm_0fac80"
+                "atm_0fac80",
+                "atm_952457",
+                "atm_16ef38",
+                "atm_d27e96",
+                "atm_ced745"
               ]
             }
           ],
@@ -604,7 +608,7 @@
       "claim": "Open-weight labs will remain 12–18 months behind proprietary o1-class reasoning models because step-level human Process Reward Models and inference tree search are required to elicit long-horizon reasoning.",
       "falsifiable_condition": "An open-weight MIT/Apache-licensed model matches o1 pass@1 on AIME 2024 and MATH-500 using pure outcome-verified RL without human step labels before end of 2025.",
       "status": "falsified",
-      "verdict_summary": "Overturned in four months on January 20, 2025 when MIT-licensed DeepSeek-R1 matched o1-1217 (79.8% vs. 79.2% AIME 2024) via critic-free rule-based GRPO.",
+      "verdict_summary": "The predicted 12–18 month open-weight lag did not survive January 2025: R1, MIT-licensed with 1.5B–70B distillations, matched o1-1217 at 79.8% vs. 79.2% on AIME 2024 and 97.3% vs. 96.4% on MATH-500. The consensus's premise, that human process reward models and tree search were necessary, was itself documented as failing at scale inside DeepSeek's appendix.",
       "chapter_number": 10,
       "atom_ids": [
         "atm_952457",
@@ -620,7 +624,7 @@
       "claim": "Efficient open-weight reasoning recipes like DeepSeek-R1 permanently collapse hyperscaler demand for frontier AI accelerators.",
       "falsifiable_condition": "Global hyperscaler AI accelerator capex and inference token volume contract over the 18 months following January 2025.",
       "status": "falsified",
-      "verdict_summary": "Falsified by Jevons rebound: 13,000-token reasoning traces and multi-hour agent harnesses expanded inference compute demand faster than per-token unit costs fell.",
+      "verdict_summary": "Traders mistook efficiency for shrinking demand: in Jevons fashion, 14,000-token traces replacing 300-token replies multiplied global inference FLOPs per query by 30x-50x, despite NVIDIA's 16.9% / $589 billion single-day loss.",
       "chapter_number": 10,
       "atom_ids": [
         "atm_f4c85a",
@@ -670,21 +674,6 @@
       "atom_ids": [
         "atm_ced745"
       ]
-    },
-    {
-      "prophecy_id": "prp_f66efd",
-      "speaker": "US equity traders, January 27, 2025 selloff (implied)",
-      "stated_at": "2025-01-27",
-      "target_date": "2026-12-31",
-      "claim": "Open-weight algorithmic efficiency in reasoning will collapse demand for AI accelerators, as priced on January 27, 2025.",
-      "falsifiable_condition": "Replacing short replies with long reasoning traces reduces total inference compute per query rather than multiplying it.",
-      "status": "falsified",
-      "verdict_summary": "Traders mistook efficiency for shrinking demand: in Jevons fashion, 14,000-token traces replacing 300-token replies multiplied global inference FLOPs per query by 30x-50x, despite NVIDIA's 16.9% / $589 billion single-day loss.",
-      "chapter_number": 10,
-      "atom_ids": [
-        "atm_f4c85a",
-        "atm_b27111"
-      ]
     }
   ],
   "cross_stratum_links": [
@@ -693,11 +682,24 @@
       "from_chapter": 10,
       "from_block_id": "blk_2e9d14",
       "to_chapter": 6,
-      "to_block_id": "",
+      "to_block_id": "blk_5a0c78",
       "relation": "echoes",
       "synthesis_note": "DeepSeek-R1-Zero's discard of human SFT traces in favor of pure outcome verification recapitulated AlphaGo Zero's discard of human Go game records in Ch. 06.",
       "supporting_atom_ids": [
         "atm_034c88"
+      ]
+    },
+    {
+      "link_id": "lnk_acbdd4",
+      "from_chapter": 10,
+      "from_block_id": "blk_31ccff",
+      "to_chapter": 13,
+      "to_block_id": "blk_36a9e7",
+      "relation": "echoes",
+      "synthesis_note": "NVIDIA's 16.9% single-day drop and $589 billion of vanished market value on January 27, 2025 priced efficiency as demand destruction; the 2025–2026 capex split on the same question is the unresolved recurrence of that morning. The reply offered by the bulls is mechanistic, not sentimental: reasoning traces multiplied per-query inference by 30x–50x, so the Jevons inference rebound could absorb every energized megawatt rather than leave stranded silicon.",
+      "supporting_atom_ids": [
+        "atm_f4c85a",
+        "atm_b27111"
       ]
     }
   ],

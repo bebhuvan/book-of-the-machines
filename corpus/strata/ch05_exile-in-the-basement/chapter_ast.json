@@ -557,7 +557,7 @@
       "primer_summary": "The lesson of seventy years of AI research that general methods leveraging computation—search and learning—ultimately outperform methods that bake in human domain knowledge, by a large margin.",
       "coined_at": "2019-03-13",
       "coined_by": "Richard S. Sutton",
-      "semantic_drift": "Distilled retrospectively from Deep Blue's hand-engineered chess victory and the 2000s SVM era of handcrafted SIFT/HOG features triumphing temporarily, then being overtaken as falling compute costs rewarded general learning.",
+      "semantic_drift": "Coined as a reinforcement-learning historian's maxim about search and learning, it became the operating doctrine of Transformer scaling and outcome-verified RL, where human chain-of-thought demonstrations were treated as a ceiling rather than a prerequisite. Critics (the hardware lottery) have since narrowed its popular reading from 'all inductive bias is doomed' to 'compute-leveraged priors win when the silicon rewards them'.",
       "chapter_refs": [
         5
       ],
@@ -577,7 +577,7 @@
       "claim": "Multi-layer backpropagation networks will hit insurmountable scaling walls and poor local minima beyond small toy demonstrations without explicit symbolic structure.",
       "falsifiable_condition": "End-to-end gradient descent trains multi-million-parameter deep networks on raw pixels/text and defeats symbolic/handcrafted baselines.",
       "status": "falsified",
-      "verdict_summary": "Falsified: as Rumelhart et al. hinted in 1986 (p. 535), high-dimensional overparameterization eliminated poor local-minima traps once 2012 GPUs supplied ~3.2B FLOP/s per $1,000.",
+      "verdict_summary": "Falsified by subsequent scaling: LeCun's 1989 convolutional net read raw zip-code digits, TD-Gammon learned by self-play, and by 2012 falling hardware costs made the 1986-1997 connectionist algorithms dominant learners.",
       "chapter_number": 5,
       "atom_ids": [
         "atm_25a763",
@@ -614,24 +614,10 @@
       ]
     },
     {
-      "prophecy_id": "prp_494398",
-      "speaker": "Marvin Minsky and Seymour Papert",
-      "stated_at": "1988",
-      "target_date": "2012",
-      "claim": "Gradient descent / backpropagation will hit catastrophic scaling walls beyond toy networks.",
-      "falsifiable_condition": "Multi-layer backpropagation networks fail to scale beyond toy parity and kinship problems to real-world perception tasks.",
-      "status": "falsified",
-      "verdict_summary": "Falsified by subsequent scaling: LeCun's 1989 convolutional net read raw zip-code digits, TD-Gammon learned by self-play, and by 2012 falling hardware costs made the 1986-1997 connectionist algorithms dominant learners.",
-      "chapter_number": 5,
-      "atom_ids": [
-        "atm_1754dc"
-      ]
-    },
-    {
       "prophecy_id": "prp_3e986d",
       "speaker": "Richard S. Sutton",
       "stated_at": "2019-03-13",
-      "target_date": "2012",
+      "target_date": "2025-01-20",
       "claim": "Over a slightly longer time than a typical research project, massively more computation inevitably becomes available, rewarding general methods that leverage computation.",
       "falsifiable_condition": "Compute per $1,000 fails to rise by orders of magnitude from 1986 workstations through 2007-2012 CUDA GPUs.",
       "status": "vindicated",
@@ -649,7 +635,7 @@
       "from_chapter": 5,
       "from_block_id": "blk_f9b238",
       "to_chapter": 6,
-      "to_block_id": "ch06-s1",
+      "to_block_id": "blk_ceb135",
       "relation": "lineage",
       "synthesis_note": "LeCun's 1989 Buffalo zip-code convolutional architecture (25 MFLOPS AT&T DSP-32C) is the direct structural blueprint scaled 10^5x in compute onto two GTX 580 GPUs by AlexNet in 2012.",
       "supporting_atom_ids": [
@@ -663,7 +649,7 @@
       "from_chapter": 5,
       "from_block_id": "blk_ec29bb",
       "to_chapter": 7,
-      "to_block_id": "ch07-s1",
+      "to_block_id": "blk_569b54",
       "relation": "overturns",
       "synthesis_note": "Hochreiter & Schmidhuber's 1997 LSTM solved sequential vanishing gradients across >1,000 steps, only for 2017 Transformers to discard recurrence altogether to saturate parallel matrix silicon.",
       "supporting_atom_ids": [
@@ -676,12 +662,36 @@
       "from_chapter": 5,
       "from_block_id": "blk_1be376",
       "to_chapter": 10,
-      "to_block_id": "ch10-s1",
+      "to_block_id": "blk_3be849",
       "relation": "echoes",
       "synthesis_note": "Tesauro's 1992–1995 TD-Gammon discovering non-human backgammon opening moves through pure self-play reward without human demonstrations anticipates AlphaGo Move 37 and DeepSeek-R1-Zero.",
       "supporting_atom_ids": [
         "atm_b5ff34",
         "atm_ad9789"
+      ]
+    },
+    {
+      "link_id": "lnk_999d9d",
+      "from_chapter": 5,
+      "from_block_id": "blk_1be376",
+      "to_chapter": 6,
+      "to_block_id": "blk_33bd5e",
+      "relation": "overturns",
+      "synthesis_note": "Deep Blue in May 1997 won by out-searching Kasparov with 480 custom chess chips and a hand-tuned evaluation, fulfilling Simon's ten-year prophecy thirty years late without learning anything. Nineteen years later AlphaGo beat a Go professional using policy and value networks plus Monte Carlo Tree Search at ~10,000–60,000 positions per second, a 10^4-lower evaluation rate than Deep Blue's 200 million, because learned evaluation replaced exhaustive variation. Brute force made the first machine champion; learned priors made the second.",
+      "supporting_atom_ids": [
+        "atm_69322f"
+      ]
+    },
+    {
+      "link_id": "lnk_e53d92",
+      "from_chapter": 5,
+      "from_block_id": "blk_aabb74",
+      "to_chapter": 10,
+      "to_block_id": "blk_3be849",
+      "relation": "echoes",
+      "synthesis_note": "TD-Gammon's 1.5 million games of TD(λ) self-play from random weights and zero expert rules is the codex's first clean case of capability from outcome signal alone; R1-Zero repeats the structure in a reasoning domain where the outcome is verifiable rather than a game score. The difference is the reward's reliability: backgammon dice supplied stochastic exploration, whereas R1-Zero needed ground-truth answer checks and later a language-consistency penalty to keep the emergent reasoning legible.",
+      "supporting_atom_ids": [
+        "atm_b5ff34"
       ]
     }
   ],

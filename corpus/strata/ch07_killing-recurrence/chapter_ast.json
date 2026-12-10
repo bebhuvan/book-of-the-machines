@@ -491,7 +491,7 @@
       "primer_summary": "A 1,100-word essay arguing that 70 years of AI research show general methods leveraging computation ultimately beat human-crafted domain knowledge, because of exponentially falling cost per unit of computation.",
       "coined_at": "March 13, 2019",
       "coined_by": "Richard S. Sutton",
-      "semantic_drift": "Born as a retrospective on chess, Go, speech, and vision, it became a general doctrine invoked for Transformers and large-scale learning, and a target for critics arguing hardware alignment and energy costs shaped the winners.",
+      "semantic_drift": "Coined as a reinforcement-learning historian's maxim about search and learning, it became the operating doctrine of Transformer scaling and outcome-verified RL, where human chain-of-thought demonstrations were treated as a ceiling rather than a prerequisite. Critics (the hardware lottery) have since narrowed its popular reading from 'all inductive bias is doomed' to 'compute-leveraged priors win when the silicon rewards them'.",
       "chapter_refs": [
         7
       ],
@@ -610,7 +610,7 @@
       "from_chapter": 7,
       "from_block_id": "blk_e09f4d",
       "to_chapter": 5,
-      "to_block_id": "ch05_deep_blue_lstm",
+      "to_block_id": "blk_ec29bb",
       "relation": "overturns",
       "synthesis_note": "Vaswani et al. retired 1997 LSTM recurrence as the spine of sequence modeling, while Sutton's March 2019 Bitter Lesson unified Deep Blue, AlphaGo, and Transformers under one compute-scaling law.",
       "supporting_atom_ids": [
@@ -624,12 +624,25 @@
       "from_chapter": 7,
       "from_block_id": "blk_e09f4d",
       "to_chapter": 10,
-      "to_block_id": "ch10_verifiable_rl",
+      "to_block_id": "blk_3be849",
       "relation": "echoes",
       "synthesis_note": "Sutton's 2019 Bitter Lesson warning against encoding human thought templates was vindicated again in January 2025 when DeepSeek-R1-Zero discovered chain-of-thought verification purely from rule-based RL.",
       "supporting_atom_ids": [
         "atm_8c5e4d",
         "atm_1083ac"
+      ]
+    },
+    {
+      "link_id": "lnk_9c742e",
+      "from_chapter": 7,
+      "from_block_id": "blk_d507f3",
+      "to_chapter": 10,
+      "to_block_id": "blk_3be849",
+      "relation": "echoes",
+      "synthesis_note": "Sutton's March 2019 essay predicted that general methods leveraging computation beat inscribed human knowledge; six years later R1-Zero's result is a near-literal test, since human-written chain-of-thought demonstrations were removed entirely and verified RL alone produced long-horizon reasoning. The codex also records the counter-audit (the hardware lottery) that attention won partly because GPU GEMM hardware was already subsidized by gaming graphics, which narrows Sutton's claim from 'general methods' to 'general methods that happen to match the dominant silicon'.",
+      "supporting_atom_ids": [
+        "atm_8c5e4d",
+        "atm_0c9d02"
       ]
     }
   ],

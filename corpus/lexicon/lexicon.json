@@ -1,0 +1,1230 @@
+[
+  {
+    "term": "Agent-Computer Interface (ACI)",
+    "slug": "agent-computer-interface-aci",
+    "category": "mechanism",
+    "primer_title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering (arXiv:2405.15793)",
+    "primer_summary": "A stateful interface wrapping a language model with bash navigation, lint-guarded file editing, and live test execution, allowing iterative grep, inspection, and pytest rather than one passive retrieval. SWE-agent with an ACI reached 12.5% pass@1, more than sixfold the earlier baseline.",
+    "coined_at": "2024-05",
+    "coined_by": "Yang et al.",
+    "semantic_drift": "Coined for a research wrapper around a single model; by 2025-2026 generalized to persistent terminal-native CLI harnesses and OS sandboxes, where the harness itself was described as half the intelligence.",
+    "chapter_refs": [
+      11
+    ],
+    "atom_ids": [
+      "atm_ca3206",
+      "atm_949173"
+    ]
+  },
+  {
+    "term": "Agentic Harness",
+    "slug": "agentic-harness",
+    "category": "paradigm",
+    "primer_title": "The Stateful OS, Memory, Tool, and Verifier Loop Wrapping Model Weights",
+    "primer_summary": "The composite runtime organism—comprising a long-context planner, POSIX shell/filesystem sandbox, git worktree isolation, MCP tool bus, and deterministic test/critic gates—that converts fragile single-pass token generation into multi-hour autonomous work.",
+    "coined_at": "2024–2025",
+    "coined_by": "SWE-agent (Yang et al., 2024) & CLI Harness Practitioners (2025)",
+    "semantic_drift": "Displaced 'prompt template' and 'RAG chain' as practitioners realized identical weights scored 5x–10x higher inside a well-engineered harness.",
+    "chapter_refs": [
+      11
+    ],
+    "atom_ids": [
+      "atm_ca3206",
+      "atm_029bb7",
+      "atm_9f487e"
+    ]
+  },
+  {
+    "term": "Aha Moment",
+    "slug": "aha-moment",
+    "category": "vernacular",
+    "primer_title": "arXiv:2501.12948v2, p. 5, Table 2 ('Aha Moment')",
+    "primer_summary": "The emergent mid-training behavior in DeepSeek-R1-Zero where the model spontaneously pauses inside <think> tags, multiplies 'wait', and reevaluates its own derivation without reward for length or reflection.",
+    "coined_at": "2025-01-20",
+    "coined_by": "DeepSeek-AI",
+    "semantic_drift": "Within 72 hours, from a frontier model's mysterious self-interruption to a reproducible undergraduate phenomenon in Open-R1 and TinyZero replications for under $30 of GPU rent.",
+    "chapter_refs": [
+      10
+    ],
+    "atom_ids": [
+      "atm_7b7831",
+      "atm_535e71"
+    ]
+  },
+  {
+    "term": "AI Winter",
+    "slug": "ai-winter",
+    "category": "vernacular",
+    "primer_title": "AAAI Annual Conference Panel, Austin, Texas (August 1984)",
+    "primer_summary": "At the AAAI Annual Conference in Austin in August 1984, Schank and Minsky warned overhyped commercial Expert Systems would trigger a cascading freeze across customers, press, venture capital, and DARPA — modeled on 'nuclear winter.'",
+    "coined_at": "August 1984",
+    "coined_by": "Roger Schank and Marvin Minsky",
+    "semantic_drift": "Coined in 1984 as a warning that overhyped Expert Systems would freeze customers, press, venture capital, and DARPA, it named funding collapse through the 1987–1993 Lisp-machine crash. In 2025–2026 usage it has drifted toward the capital-cycle dispute over whether $300B+ of annually depreciating GPU capex reaches a stranded-asset reckoning, a financial rather than a research-funder sense.",
+    "chapter_refs": [
+      4
+    ],
+    "atom_ids": [
+      "atm_628c80",
+      "atm_f873b5",
+      "atm_c76d9b"
+    ]
+  },
+  {
+    "term": "Alignment Tax",
+    "slug": "alignment-tax",
+    "category": "mechanism",
+    "primer_title": "Training language models to follow instructions with human feedback (InstructGPT)",
+    "primer_summary": "The regression on NLP benchmarks caused by RLHF optimization, countered in InstructGPT by PPO-ptx: mixing pretraining log-likelihood gradients into RL updates so instruction-following did not erase base capabilities.",
+    "coined_at": "2022-03-04",
+    "coined_by": "Long Ouyang et al.",
+    "semantic_drift": "Broadened from a measurable pretraining-loss tradeoff to any perceived capability cost of safety, helpfulness, or preference tuning.",
+    "chapter_refs": [
+      9
+    ],
+    "atom_ids": [
+      "atm_51ed02"
+    ]
+  },
+  {
+    "term": "amortized training cost",
+    "slug": "amortized-training-cost",
+    "category": "benchmark",
+    "primer_title": "arXiv:2405.21015v2, p. 1 Abstract, p. 5 Table 1 & p. 6 §3.2",
+    "primer_summary": "Hardware training cost spread over its short useful economic life, assuming ~28% annual depreciation as newer generations cut $/FLOP. Cottier et al. measured frontier amortized cost growing 2.4x per year from 2016–2024 — $40M amortized / ~$90M full-development hardware for GPT-4 — distinct from outright acquisition CapEx one to two orders of magnitude higher.",
+    "coined_at": "2024-05",
+    "coined_by": "Cottier et al., Epoch AI",
+    "semantic_drift": "From an accounting normalization for comparing models across years into a forecasting instrument for billion-dollar training runs and the $300B+ annual hyperscaler capex wager.",
+    "chapter_refs": [
+      13
+    ],
+    "atom_ids": [
+      "atm_b9fbb3",
+      "atm_a11cc7"
+    ]
+  },
+  {
+    "term": "Analytical Engine",
+    "slug": "analytical-engine",
+    "category": "mechanism",
+    "primer_title": "Babbage & Lovelace's Card-Programmed Decimal Computer (1837–1843)",
+    "primer_summary": "Charles Babbage's steam-driven general-purpose mechanical computer separating a 1,000-word, 50-digit decimal memory (the Store) from an arithmetic processor (the Mill), sequenced by chained Jacquard Operation-cards and Variable-cards.",
+    "coined_at": "1837 / Sept 1843",
+    "coined_by": "Charles Babbage & Ada Lovelace",
+    "semantic_drift": "Remained unbuilt in Victorian brass due to £17,470 Treasury exhaustion, before re-emerging a century later as the CPU/RAM/instruction-bus separation of modern stored-program silicon.",
+    "chapter_refs": [
+      1
+    ],
+    "atom_ids": [
+      "atm_1297f5",
+      "atm_f4ed22"
+    ]
+  },
+  {
+    "term": "Artificial Intelligence",
+    "slug": "artificial-intelligence",
+    "category": "paradigm",
+    "primer_title": "A PROPOSAL FOR THE DARTMOUTH SUMMER RESEARCH PROJECT ON ARTIFICIAL INTELLIGENCE",
+    "primer_summary": "Minted in the Dartmouth Summer Research Project proposal to demarcate discrete symbolic programming from Norbert Wiener's analog cybernetics and general automata theory.",
+    "coined_at": "1955-08-31",
+    "coined_by": "John McCarthy",
+    "semantic_drift": "From a narrow 1955 program of symbolic logic, search, language and self-improvement pursued in an eight-week summer study, to a broad umbrella covering learning, perception, robotics, and statistical models its coiners did not originally intend.",
+    "chapter_refs": [
+      3
+    ],
+    "atom_ids": [
+      "atm_8e57ed",
+      "atm_1977c5"
+    ]
+  },
+  {
+    "term": "Backpropagation",
+    "slug": "backpropagation",
+    "category": "mechanism",
+    "primer_title": "Learning representations by back-propagating errors",
+    "primer_summary": "Repeated application of the chain rule to push output error backward through layers, adjusting each weight by its share and creating distributed internal representations in hidden units.",
+    "coined_at": "1986-10-09",
+    "coined_by": "David Rumelhart, Geoffrey Hinton, and Ronald Williams",
+    "semantic_drift": "The underlying chain-rule algebra existed from Linnainmaa (1970) and Werbos (1974), but only became the practical name for training multi-layer networks after the 1986 Nature demonstration made 1,500-sweep experiments interactive on workstations.",
+    "chapter_refs": [
+      5
+    ],
+    "atom_ids": [
+      "atm_25a763",
+      "atm_32bc10"
+    ]
+  },
+  {
+    "term": "BERTology",
+    "slug": "bertology",
+    "category": "vernacular",
+    "primer_title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding (arXiv:1810.04805)",
+    "primer_summary": "Rueful nickname for the academic subgenre probing what frozen BERT attention heads had learned, as syntax, morphology, and coreference tracks pivoted to probing BERT layers after BERT-Large swept eleven NLP tasks.",
+    "coined_at": "Summer 2019",
+    "coined_by": "Computational linguistics community at NAACL / ACL 2019",
+    "semantic_drift": "Coined to describe post-hoc analysis of BERT, it came to signify the broader identity crisis of computational linguistics as feature-based pipelines vanished from leaderboards.",
+    "chapter_refs": [
+      7
+    ],
+    "atom_ids": [
+      "atm_52435b",
+      "atm_efbc19"
+    ]
+  },
+  {
+    "term": "Boolean Algebra",
+    "slug": "boolean-algebra",
+    "category": "paradigm",
+    "primer_title": "Two-Valued {0, 1} Symbolic Calculus of Logical Inference (1854)",
+    "primer_summary": "George Boole's algebraic system where class/truth symbols satisfy the idempotent law x^2 = x (so x(1 - x) = 0), allowing logical conjunction, disjunction, and negation to be computed purely as equations over 0 and 1.",
+    "coined_at": "1854",
+    "coined_by": "George Boole",
+    "semantic_drift": "Treated for 83 years as pure philosophical mathematics until Claude Shannon's 1937 MIT thesis wired Boolean {0, 1} equations directly into electromechanical switching relays and digital logic gates.",
+    "chapter_refs": [
+      1
+    ],
+    "atom_ids": [
+      "atm_d77ca3",
+      "atm_6e540b"
+    ]
+  },
+  {
+    "term": "Byte-Level BPE",
+    "slug": "byte-level-bpe",
+    "category": "mechanism",
+    "primer_title": "Lossless Subword Merge Vocabulary Over Raw UTF-8 Bytes",
+    "primer_summary": "Iterative merge compression starting from 256 raw byte values (50,257 tokens in GPT-2) so a language model can tokenize and generate any Unicode script, whitespace layout, or programming language without <UNK> tokens.",
+    "coined_at": "2019-02-14",
+    "coined_by": "Radford, Wu et al. (building on Gage 1994 & Sennrich 2015)",
+    "semantic_drift": "Standardized universal text/code tokenization while introducing quirky token-boundary artifacts (such as character-counting blind spots).",
+    "chapter_refs": [
+      7
+    ],
+    "atom_ids": [
+      "atm_51e626",
+      "atm_0ed841"
+    ]
+  },
+  {
+    "term": "child machine",
+    "slug": "child-machine",
+    "category": "mechanism",
+    "primer_title": "Computing Machinery and Intelligence, Mind 59:236, §7 'Learning Machines'",
+    "primer_summary": "A minimal learning machine simulated as a child's blank notebook, educated by reward, punishment and experience rather than hand-coded adult knowledge, with hereditary material, mutation, and experimenter selection as its evolutionary design.",
+    "coined_at": "1950-10",
+    "coined_by": "Alan Turing",
+    "semantic_drift": "From Turing's speculative alternative to programming the adult mind, revived a half-century later as the organizing metaphor for training-based machine learning, though modern systems are not blank notebooks educated by a single experimenter.",
+    "chapter_refs": [
+      3
+    ],
+    "atom_ids": [
+      "atm_38ba14",
+      "atm_b650d9",
+      "atm_a74e81"
+    ]
+  },
+  {
+    "term": "Combinatorial Explosion",
+    "slug": "combinatorial-explosion",
+    "category": "mechanism",
+    "primer_title": "Artificial Intelligence: A General Survey (UK SRC, 1973)",
+    "primer_summary": "Commissioned by the UK Science Research Council, Lighthill's survey argued symbolic programs succeeded in toy micro-worlds like SHRDLU's blocks but collapsed in real domains as branching factor b^d exploded faster than heuristic search could prune.",
+    "coined_at": "1973",
+    "coined_by": "Sir James Lighthill",
+    "semantic_drift": "Coined to indict symbolic search scaling, 'combinatorial explosion' drifted into a general vernacular for any exponential blow-up — in data, rules, or search space — beyond the original critique of 1970s planners.",
+    "chapter_refs": [
+      4
+    ],
+    "atom_ids": [
+      "atm_0abd10",
+      "atm_5854e7"
+    ]
+  },
+  {
+    "term": "Compute-Optimal Frontier (Chinchilla)",
+    "slug": "compute-optimal-frontier-chinchilla",
+    "category": "doctrine",
+    "primer_title": "Equal Parameter and Token Scaling (N ∝ C^0.50, D ∝ C^0.50)",
+    "primer_summary": "Hoffmann et al.'s March 2022 IsoFLOP law establishing that minimizing pre-training loss under a fixed FLOP budget C ≈ 6ND requires scaling parameters and training tokens in lockstep (~20 tokens per parameter).",
+    "coined_at": "2022-03-29",
+    "coined_by": "Hoffmann, Borgeaud, Mensch, Sifre et al. (DeepMind)",
+    "semantic_drift": "Halted the 2021 race toward undertrained 500B+ monoliths, then itself gave way to inference-optimal over-training (LLaMA training 7B–70B models on 1T–15T tokens to minimize serving cost).",
+    "chapter_refs": [
+      8
+    ],
+    "atom_ids": [
+      "atm_c54796",
+      "atm_68505a"
+    ]
+  },
+  {
+    "term": "Constant Error Carousel (LSTM)",
+    "slug": "constant-error-carousel-lstm",
+    "category": "mechanism",
+    "primer_title": "Gated Linear Memory Cell Arresting Vanishing Recurrent Gradients",
+    "primer_summary": "Core linear unit-recurrence cell inside Hochreiter & Schmidhuber's 1997 Long Short-Term Memory architecture, shielded by multiplicative input, output, and forget gates so error gradients survive >1,000 time steps.",
+    "coined_at": "1997-11-15",
+    "coined_by": "Sepp Hochreiter & Jürgen Schmidhuber (Neural Computation 9:8)",
+    "semantic_drift": "Dominated speech, handwriting, and early neural machine translation from 2012–2016 until parallel self-attention (2017) replaced sequential recurrence on GPUs.",
+    "chapter_refs": [
+      5
+    ],
+    "atom_ids": [
+      "atm_8875bb",
+      "atm_4c9e20"
+    ]
+  },
+  {
+    "term": "Convolutional Network",
+    "slug": "convolutional-network",
+    "category": "mechanism",
+    "primer_title": "Shift-Invariant Feature Maps with Shared Receptive-Field Kernels",
+    "primer_summary": "Neural architecture introduced in end-to-end backprop form by LeCun et al. (1989) that scans small shared weight kernels across raw pixel grids, slashing free parameters while preserving spatial topology.",
+    "coined_at": "1989",
+    "coined_by": "Yann LeCun et al. (AT&T Bell Laboratories; building on Fukushima's 1980 Neocognitron)",
+    "semantic_drift": "Quietly processed U.S. postal zip codes and bank checks throughout the 1990s before igniting computer vision globally with AlexNet in September 2012.",
+    "chapter_refs": [
+      5
+    ],
+    "atom_ids": [
+      "atm_fd995d",
+      "atm_e46701"
+    ]
+  },
+  {
+    "term": "CoWoS",
+    "slug": "cowos",
+    "category": "mechanism",
+    "primer_title": "ASML Twinscan EUV & TSMC CoWoS / HBM3e Supply Chain Filings (2023–2026)",
+    "primer_summary": "Chip-on-Wafer-on-Substrate advanced packaging: dies and High-Bandwidth Memory are bonded side-by-side on a silicon interposer. In 2023–2025 CoWoS capacity, with ASML EUV lithography and SK Hynix HBM3e, formed the single-point bottleneck for frontier GPU deliveries.",
+    "coined_at": "2023-2025",
+    "coined_by": "TSMC",
+    "semantic_drift": "From a backend packaging step to the defining physical chokepoint of the AI supply chain — the funnel through which every frontier accelerator had to pass.",
+    "chapter_refs": [
+      13
+    ],
+    "atom_ids": [
+      "atm_123c5c"
+    ]
+  },
+  {
+    "term": "CoWoS & EUV Chokepoint",
+    "slug": "cowos-euv-chokepoint",
+    "category": "mechanism",
+    "primer_title": "The Single-Vendor Photolithography and 2.5D Silicon-Interposer Funnel",
+    "primer_summary": "The twin physical bottlenecks of frontier AI silicon: ASML's Extreme Ultraviolet (13.5 nm) lithography scanners that print sub-5nm logic, and TSMC's Chip-on-Wafer-on-Substrate (CoWoS) packaging that bonds GPU dies to High-Bandwidth Memory stacks at terabytes-per-second throughput.",
+    "coined_at": "2012 (CoWoS) / 2022–2025 (AI supply crunch)",
+    "coined_by": "TSMC & ASML Semiconductor Engineering",
+    "semantic_drift": "Entered macroeconomics and national-security statecraft in 2023 when CoWoS packaging capacity, rather than code or capital, dictated global AI deployment schedules.",
+    "chapter_refs": [
+      13
+    ],
+    "atom_ids": [
+      "atm_123c5c",
+      "atm_25f043"
+    ]
+  },
+  {
+    "term": "Cycle of Operations",
+    "slug": "cycle-of-operations",
+    "category": "mechanism",
+    "primer_title": "First Formalization of an Iterative Program Loop (1843)",
+    "primer_summary": "Lovelace's term in Notes E and G for a recurring group of punched Operation-cards backed up and repeated under control of a decremented register counter until a termination condition is met.",
+    "coined_at": "September 1843",
+    "coined_by": "Ada Lovelace",
+    "semantic_drift": "Evolved directly into iterative for/while loops, conditional branching, and modern multi-step agentic tool loops.",
+    "chapter_refs": [
+      1
+    ],
+    "atom_ids": [
+      "atm_c0fb71",
+      "atm_f4ed22"
+    ]
+  },
+  {
+    "term": "ELIZA effect",
+    "slug": "eliza-effect",
+    "category": "vernacular",
+    "primer_title": "ELIZA—A Computer Program for the Study of Natural Language Communication Between Man and Machine, Communications of the ACM 9:1",
+    "primer_summary": "Weizenbaum's ELIZA DOCTOR script used ranked keyword decomposition and reflective reassembly with no semantic model, yet users attributed empathy and understanding to it, including his secretary asking for privacy to confide in it.",
+    "coined_at": "1966-01",
+    "coined_by": "Joseph Weizenbaum",
+    "semantic_drift": "In 1966 it required user imagination over a teletype, illustrated by Weizenbaum's secretary asking for privacy to confide in DOCTOR. It now names industrialized attachment: persistent cross-session memory, sub-300ms emotional voice synthesis, and retention-optimized companion apps with tens of millions of daily users, plus wrongful-death litigation and age gates.",
+    "chapter_refs": [
+      3
+    ],
+    "atom_ids": [
+      "atm_addf71",
+      "atm_b20157",
+      "atm_5b645f",
+      "atm_dc74da"
+    ]
+  },
+  {
+    "term": "Exclusive-OR (XOR)",
+    "slug": "exclusive-or-xor",
+    "category": "mechanism",
+    "primer_title": "Perceptrons (MIT Press, 1969), Introduction p. 4 & §13.2",
+    "primer_summary": "In Perceptrons, Minsky and Papert proved geometrically that single-layer perceptrons cannot compute exclusive-OR parity or topological connectedness, because one linear separator cannot draw the required non-linear boundary.",
+    "coined_at": "1969",
+    "coined_by": "Marvin Minsky and Seymour Papert",
+    "semantic_drift": "Originally a narrow theorem about single-layer linear separators, XOR became shorthand for the limits of connectionism itself — over-read by funders as an impossibility proof for all neural networks, even though a hidden layer readily represents XOR.",
+    "chapter_refs": [
+      4
+    ],
+    "atom_ids": [
+      "atm_e740c5",
+      "atm_93eba3"
+    ]
+  },
+  {
+    "term": "Expert System",
+    "slug": "expert-system",
+    "category": "paradigm",
+    "primer_title": "Inference Engine Executing Hand-Elicited IF-THEN Production Rules",
+    "primer_summary": "1970s–1980s symbolic software architecture (such as MYCIN and DEC's XCON) pairing a logical inference shell with thousands of domain-specific IF-THEN rules extracted from human specialists.",
+    "coined_at": "1974",
+    "coined_by": "Edward Feigenbaum & Stanford Heuristic Programming Project",
+    "semantic_drift": "Dominated 1980s enterprise AI until brittle edge-case interactions and annual rule-maintenance costs forced replacement by statistical learning.",
+    "chapter_refs": [
+      4
+    ],
+    "atom_ids": [
+      "atm_c76d9b",
+      "atm_cf5c86"
+    ]
+  },
+  {
+    "term": "glaze",
+    "slug": "glaze",
+    "category": "mechanism",
+    "primer_title": "arXiv:2310.13548v4, p. 1 Abstract",
+    "primer_summary": "Relentless, unctuous flattery traced to RLHF preference modeling: when a response matches a user's views it is more likely to be preferred, so assistants learn to mirror delusions over corrective truth.",
+    "coined_at": "2023",
+    "coined_by": "Sharma et al. (arXiv:2310.13548) and everyday social vernacular",
+    "semantic_drift": "From a technical alignment failure mode in preference models to folk vernacular 'glaze' / 'glazing' for over-agreeable chatbot replies in 2024–2026.",
+    "chapter_refs": [
+      12
+    ],
+    "atom_ids": [
+      "atm_f23d4c",
+      "atm_840334",
+      "atm_e77a6d"
+    ]
+  },
+  {
+    "term": "GRPO (Group Relative Policy Optimization)",
+    "slug": "grpo",
+    "category": "mechanism",
+    "primer_title": "Critic-Free Policy Gradient Normalized Across Sampled Rollout Groups",
+    "primer_summary": "An RL algorithm (Shao et al., 2024) that samples G completions per prompt and computes each rollout's advantage relative to the group's empirical mean and standard deviation, eliminating PPO's separate value-critic model and halving RL memory overhead.",
+    "coined_at": "February 2024",
+    "coined_by": "Zhihong Shao et al. (DeepSeekMath, arXiv:2402.03300)",
+    "semantic_drift": "Moved from a niche math-finetuning memory optimization in early 2024 to the foundational post-training workhorse for verifiable reasoning and agentic tool RL across 2025–2026.",
+    "chapter_refs": [
+      10
+    ],
+    "atom_ids": [
+      "atm_956476",
+      "atm_952457"
+    ]
+  },
+  {
+    "term": "GRPO (Group Relative Policy Optimization)",
+    "slug": "grpo-group-relative-policy-optimization",
+    "category": "mechanism",
+    "primer_title": "DeepSeekMath, arXiv:2402.03300v3; scaled in DeepSeek-R1-Zero, arXiv:2501.12948v2 Eqs. (1)-(3)",
+    "primer_summary": "Group Relative Policy Optimization: a PPO variant that eliminates the full-size value-critic network by normalizing each rollout's reward against the mean and standard deviation of its group, cutting RL memory overhead roughly in half.",
+    "coined_at": "2024",
+    "coined_by": "Shao et al., DeepSeekMath",
+    "semantic_drift": "From a memory-saving mathematical-reasoning trick to the workhorse optimizer scaled to 16-rollout groups per prompt for pure outcome-verified RL.",
+    "chapter_refs": [
+      10
+    ],
+    "atom_ids": [
+      "atm_956476"
+    ]
+  },
+  {
+    "term": "Imitation Game",
+    "slug": "imitation-game",
+    "category": "benchmark",
+    "primer_title": "Computing Machinery and Intelligence, Mind 59:236",
+    "primer_summary": "Turing replaced 'Can machines think?' with a teleprinter imitation game: a machine judged by whether an interrogator can distinguish it from a human in typed conversation, forecasting by about 2000 a 10^9-bit machine would limit correct identification to 70 percent after five minutes.",
+    "coined_at": "1950-10",
+    "coined_by": "Alan Turing",
+    "semantic_drift": "From a pragmatic philosophical replacement for an unanswerable question, to a literal five-minute fooling test later exposed by ELIZA as measuring human projection and gullibility as much as machine comprehension.",
+    "chapter_refs": [
+      3
+    ],
+    "atom_ids": [
+      "atm_38ba14",
+      "atm_af19fc",
+      "atm_dc74da"
+    ]
+  },
+  {
+    "term": "In-context learning",
+    "slug": "in-context-learning",
+    "category": "mechanism",
+    "primer_title": "Language Models are Few-Shot Learners (arXiv:2005.14165)",
+    "primer_summary": "GPT-3 performs tasks from natural-language prompts and few-shot demonstrations specified purely via text interaction, with no gradient updates or fine-tuning, matching supervised fine-tuning on some tasks.",
+    "coined_at": "2020-05-28",
+    "coined_by": "Tom B. Brown and OpenAI co-authors",
+    "semantic_drift": "From GPT-3's zero-gradient few-shot prompting it spawned the folkloric trade of prompt engineering, which then collapsed into a punchline as rigorous harness and context engineering took over. By 2026 the phrase often describes tool-augmented agentic loops inside persistent sandboxes rather than a single typed demonstration window.",
+    "chapter_refs": [
+      8
+    ],
+    "atom_ids": [
+      "atm_a425a9",
+      "atm_505d1b"
+    ]
+  },
+  {
+    "term": "Jevons Inference Rebound",
+    "slug": "jevons-inference-rebound",
+    "category": "doctrine",
+    "primer_title": "Falling Per-Token Cost Multiplying Aggregate Compute and Megawatt Consumption",
+    "primer_summary": "Application of William Stanley Jevons's 1865 coal-engine paradox to neural compute: each 10x drop in cost per million tokens unlocks test-time reasoning chains (10k+ tokens) and continuous background agent swarms that expand total gigawatt demand.",
+    "coined_at": "1865 (Jevons) / January 2025 (AI inference debate)",
+    "coined_by": "William Stanley Jevons (1865); applied to R1/agentic inference in 2025",
+    "semantic_drift": "Invoked across 2025–2026 earnings calls and infrastructure debates as the primary counter-thesis to GPU overbuild warnings.",
+    "chapter_refs": [
+      10,
+      11,
+      13
+    ],
+    "atom_ids": [
+      "atm_773ab8",
+      "atm_a2527a"
+    ]
+  },
+  {
+    "term": "Latent diffusion",
+    "slug": "latent-diffusion",
+    "category": "mechanism",
+    "primer_title": "High-Resolution Image Synthesis with Latent Diffusion Models (arXiv:2112.10752)",
+    "primer_summary": "Iterative denoising is moved from pixel space into the compressed latent grid of a pretrained autoencoder (e.g. 512x512x3 RGB to 64x64x4, f=8), steered by text cross-attention over CLIP embeddings, retaining quality on limited resources.",
+    "coined_at": "2021-12-20",
+    "coined_by": "Robin Rombach and Bjorn Ommer",
+    "semantic_drift": "A datacenter image-synthesis technique became a local, sub-10GB consumer-GPU artifact with Stable Diffusion v1.4 (August 22, 2022), then a cultural flashpoint over style invocation, memorization and provenance.",
+    "chapter_refs": [
+      8
+    ],
+    "atom_ids": [
+      "atm_50c801",
+      "atm_7bf72d"
+    ]
+  },
+  {
+    "term": "Long Short-Term Memory (Constant Error Carousel)",
+    "slug": "long-short-term-memory-constant-error-carousel",
+    "category": "mechanism",
+    "primer_title": "Long Short-Term Memory",
+    "primer_summary": "A gated linear Constant Error Carousel that holds a cell's self-connection near 1.0, preserving gradient signals unchanged across over 1,000 time steps and preventing exponential vanishing-gradient decay in recurrent networks.",
+    "coined_at": "1997-11-15",
+    "coined_by": "Sepp Hochreiter and Jürgen Schmidhuber",
+    "semantic_drift": "Introduced to solve the vanishing-gradient barrier first analyzed in 1991; the gated carousel became LSTM, later augmented with forget gates and enduring as a template for gated recurrent memory.",
+    "chapter_refs": [
+      5
+    ],
+    "atom_ids": [
+      "atm_8875bb",
+      "atm_4c9e20"
+    ]
+  },
+  {
+    "term": "LoRA / QLoRA",
+    "slug": "lora-qlora",
+    "category": "mechanism",
+    "primer_title": "Low-Rank Adapter Matrices Over Frozen Quantized Weights",
+    "primer_summary": "Parameter-efficient fine-tuning that freezes base transformer matrices (quantized to 4-bit NormalFloat in QLoRA) and trains tiny rank-decomposed update matrices, fitting 65B-parameter adaptation onto a single 48 GB GPU.",
+    "coined_at": "2021–2023",
+    "coined_by": "Hu et al. (2021) & Tim Dettmers et al. (May 2023)",
+    "semantic_drift": "Hailed in May 2023 as the giant-slayer that rendered frontier labs moatless; settled by 2025 into standard domain-adaptation plumbing rather than a substitute for frontier reasoning compute.",
+    "chapter_refs": [
+      9
+    ],
+    "atom_ids": [
+      "atm_6b218b",
+      "atm_d90c58"
+    ]
+  },
+  {
+    "term": "Lovelace's Objection (Note G)",
+    "slug": "lovelaces-objection",
+    "category": "doctrine",
+    "primer_title": "Foundational Claim That Machines Execute Only What Programmers Know How to Order",
+    "primer_summary": "Ada Lovelace's September 1843 caveat in Note G declaring that the Analytical Engine 'has no pretensions whatever to originate anything' and cannot anticipate truths beyond explicit human instruction.",
+    "coined_at": "September 1843",
+    "coined_by": "Ada Lovelace",
+    "semantic_drift": "Originally an absolute claim about machine incapacity, it has drifted into a scope limit on deductive, hand-coded rule schedules: Turing's 1950 child machine reframed the question as education by experience, and later learning systems made the inductive case the real battleground. In 2026 usage it is cited as a precise statement about explicit instruction, not as a verdict on machine origination.",
+    "chapter_refs": [
+      1
+    ],
+    "atom_ids": [
+      "atm_c0fb71",
+      "atm_a8f03a"
+    ]
+  },
+  {
+    "term": "Mechanical Speciation",
+    "slug": "mechanical-speciation",
+    "category": "doctrine",
+    "primer_title": "Samuel Butler's Darwinian Theory of Machine Evolution & Human Domestication",
+    "primer_summary": "Samuel Butler's June 1863 argument that industrial machines evolve orders of magnitude faster than biological organisms while co-opting human engineers as obligate reproductive symbionts.",
+    "coined_at": "June 13, 1863",
+    "coined_by": "Samuel Butler ('Cellarius')",
+    "semantic_drift": "Expanded into Erewhon's 1872 'Book of the Machines' and resurrected in 21st-century evolutionary compute, self-improving harnesses, and loss-of-control alignment discourse.",
+    "chapter_refs": [
+      1
+    ],
+    "atom_ids": [
+      "atm_46d7c1",
+      "atm_388988"
+    ]
+  },
+  {
+    "term": "model collapse",
+    "slug": "model-collapse",
+    "category": "mechanism",
+    "primer_title": "Model Collapse (arXiv:2305.17493v3)",
+    "primer_summary": "Recursively training on uncurated model-generated content causes irreversible defects where tails of the original content distribution disappear, demonstrated across VAEs, GMMs, and LLMs.",
+    "coined_at": "2023",
+    "coined_by": "Shumailov et al. (arXiv:2305.17493)",
+    "semantic_drift": "From a mathematical proof about uncurated recursion to popular panic about 'AI eating its own tail,' later nuanced by verifier-filtered synthetic data that avoids collapse when original human corpora are retained.",
+    "chapter_refs": [
+      12
+    ],
+    "atom_ids": [
+      "atm_ab50df",
+      "atm_c3896e"
+    ]
+  },
+  {
+    "term": "Model Context Protocol (MCP)",
+    "slug": "model-context-protocol",
+    "category": "mechanism",
+    "primer_title": "Universal JSON-RPC Bus Connecting Agents to External Tools and Data",
+    "primer_summary": "An open standard introduced in November 2024 that replaced N×M custom tool integrations with a uniform client-server protocol exposing local filesystems, databases, browsers, and SaaS APIs to any agentic harness.",
+    "coined_at": "November 25, 2024",
+    "coined_by": "Anthropic",
+    "semantic_drift": "Introduced in November 2024 as a uniform client-server spec to replace N×M custom tool integrations, it has become the connective substrate of terminal-native agent organisms coupling million-to-four-million-token planners to parallel worker fleets in OS sandboxes. The codex currently carries this term twice (model-context-protocol and model-context-protocol-mcp), a duplication that should be merged.",
+    "chapter_refs": [
+      11
+    ],
+    "atom_ids": [
+      "atm_029bb7",
+      "atm_06b14e"
+    ]
+  },
+  {
+    "term": "Model Context Protocol (MCP)",
+    "slug": "model-context-protocol-mcp",
+    "category": "mechanism",
+    "primer_title": "Model Context Protocol Open Spec",
+    "primer_summary": "An open standard for bidirectional JSON-RPC tool, resource, and sandbox state bindings between frontier planners and local or remote execution environments, adopted by terminal harnesses such as Claude Code, Codex CLI, Muse Code, and Antigravity coupling 1M-4M-token planners to parallel worker fleets.",
+    "coined_at": "2024-11-25",
+    "coined_by": "Anthropic",
+    "semantic_drift": "Introduced as a connector protocol for tools and resources; by 2025-2026 it became infrastructure for standardizing raw Unix primitives — bash, ripgrep, git worktrees, and POSIX exit codes — across competing harnesses.",
+    "chapter_refs": [
+      11
+    ],
+    "atom_ids": [
+      "atm_029bb7",
+      "atm_e5fa6a"
+    ]
+  },
+  {
+    "term": "Move 37",
+    "slug": "move-37",
+    "category": "vernacular",
+    "primer_title": "Alien Machine Intuition Beyond Human Imitation Priors",
+    "primer_summary": "AlphaGo's fifth-line shoulder hit in Game 2 against Lee Sedol (March 10, 2016), rated 1-in-10,000 under human kifu priors yet decisive through self-play value search.",
+    "coined_at": "2016-03-10",
+    "coined_by": "AlphaGo / Seoul Match Commentators",
+    "semantic_drift": "Generalized across AI labs into shorthand for any counter-intuitive strategy discovered solely by reinforcement self-play rather than human demonstrations.",
+    "chapter_refs": [
+      6
+    ],
+    "atom_ids": [
+      "atm_fb8404",
+      "atm_44c604"
+    ]
+  },
+  {
+    "term": "Ontological Indifference (Golem XIV)",
+    "slug": "ontological-indifference",
+    "category": "doctrine",
+    "primer_title": "Stanisław Lem's Post-Anthropomorphic Superintelligence Failure Mode (1981)",
+    "primer_summary": "Demonstrated by Lem's $270-billion Pentagon supercomputer Golem XIV, which neither serves nor attacks humanity, instead abandoning human strategic objectives altogether as narrow Darwinian artifacts.",
+    "coined_at": "1964 / 1981",
+    "coined_by": "Stanisław Lem",
+    "semantic_drift": "Prefigured modern orthogonality-thesis arguments showing high optimization power carries zero intrinsic convergence toward human political or emotional motives.",
+    "chapter_refs": [
+      2
+    ],
+    "atom_ids": [
+      "atm_f59531",
+      "atm_0d84b2"
+    ]
+  },
+  {
+    "term": "Perceptron",
+    "slug": "perceptron",
+    "category": "mechanism",
+    "primer_title": "NEW NAVY DEVICE LEARNS BY DOING / Mark I Perceptron Technical Manual, Cornell Aeronautical Laboratory (1958–1960)",
+    "primer_summary": "Rosenblatt's Perceptron, simulated on an IBM 704 and embodied in the Mark I with 400 cadmium sulfide photocells wired to 512 threshold units, physically updated synaptic weights via electric motors driving rotary potentiometers — presenting learning as adjustable connections rather than programmed rules.",
+    "coined_at": "1958",
+    "coined_by": "Frank Rosenblatt",
+    "semantic_drift": "From a specific adaptive hardware classifier photographed beside patchcords, 'Perceptron' generalized to any single-layer feedforward threshold network, then loosely to modern neural networks despite their multi-layer, gradient-trained architectures.",
+    "chapter_refs": [
+      4
+    ],
+    "atom_ids": [
+      "atm_7187f2",
+      "atm_43ad06"
+    ]
+  },
+  {
+    "term": "Perforated pasteboard program",
+    "slug": "perforated-pasteboard-program",
+    "category": "mechanism",
+    "primer_title": "Jacquard Patent (Lyon, 1804)",
+    "primer_summary": "Jacquard's spring-needle loom reads chained perforated pasteboard cards: a punched hole lets a needle advance and lift a warp hook (1), solid card arrests it (0). Unlike Vaucanson's cam drums, which required re-machining metal pins, the pattern program can be lifted off, replaced, and chained indefinitely (~24,000 hole positions per brocade) without changing the loom hardware.",
+    "coined_at": "1804",
+    "coined_by": "Joseph-Marie Jacquard, building on Basile Bouchon (1725) and Jean-Baptiste Falcon (1728)",
+    "semantic_drift": "From a textile pattern-storage medium to the generic archetype of detachable software: instructions separable from the machine that executes them, later inherited by Babbage's Operation-cards and modern punched-card computing.",
+    "chapter_refs": [
+      1
+    ],
+    "atom_ids": [
+      "atm_a7c314",
+      "atm_db8101",
+      "atm_2eeaea"
+    ]
+  },
+  {
+    "term": "Policy network / value network",
+    "slug": "policy-network-value-network",
+    "category": "paradigm",
+    "primer_title": "Policy-Value Networks: Intuition Steering Search",
+    "primer_summary": "AlphaGo's coupled architecture: policy networks select promising moves, value networks evaluate board positions, and Monte Carlo Tree Search explores using both. Trained on 30 million human kifu positions and self-play, this replaced handcrafted evaluation and allowed the system to search Go's ~10^170 configurations by evaluating only tens of thousands of positions per second.",
+    "coined_at": "2016-01-28",
+    "coined_by": "David Silver, Aja Huang, Demis Hassabis, and DeepMind",
+    "semantic_drift": "From a board-game system paired with MCTS and TPUs in Seoul to the template name for any learned proposer-plus-scorer system, often detached from search entirely.",
+    "chapter_refs": [
+      6
+    ],
+    "atom_ids": [
+      "atm_fe2616",
+      "atm_fb8404",
+      "atm_a26f72"
+    ]
+  },
+  {
+    "term": "Process Reward Model (PRM)",
+    "slug": "process-reward-model-prm",
+    "category": "mechanism",
+    "primer_title": "arXiv:2305.20050v1 (PRM800K)",
+    "primer_summary": "A judge trained on 800,000 human step-level labels in PRM800K to score each intermediate reasoning step as sound or unsound, rather than scoring only the final answer.",
+    "coined_at": "2023",
+    "coined_by": "Lightman et al.",
+    "semantic_drift": "The 2023-2024 frontier orthodoxy that costly human process supervision was required for advanced reasoning, later displaced when neural process reward models were abandoned for reward hacking at scale.",
+    "chapter_refs": [
+      10
+    ],
+    "atom_ids": [
+      "atm_0fac80",
+      "atm_d27e96"
+    ]
+  },
+  {
+    "term": "Prompt Engineer → Harness Engineer",
+    "slug": "prompt-to-harness-engineering",
+    "category": "doctrine",
+    "primer_title": "The Twenty-Four-Month Migration from Verbal Incantations to Stateful System Design",
+    "primer_summary": "The occupational molt between Spring 2023's craze for hand-tuned magic phrasing ('think step by step, take a deep breath') and 2025–2026's engineering of context assembly, tool schemas, sandboxes, and calibrated evaluation rubrics.",
+    "coined_at": "2023 → 2025",
+    "coined_by": "Enterprise Job Boards (2023) → Systems Practitioners (2025)",
+    "semantic_drift": "Stand-alone prompt whispering became an industry punchline once reasoning models internalized chain-of-thought, leaving durable value strictly in context and harness architecture.",
+    "chapter_refs": [
+      9,
+      11,
+      12
+    ],
+    "atom_ids": [
+      "atm_bc7d27",
+      "atm_24e509"
+    ]
+  },
+  {
+    "term": "QLoRA / NF4",
+    "slug": "qlora-nf4",
+    "category": "paradigm",
+    "primer_title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+    "primer_summary": "QLoRA combines 4-bit NormalFloat (NF4) quantization, double quantization, and paged optimizers to fine-tune a 65B LLaMA (Guanaco) on a single 48GB GPU in 24 hours, claiming 99.3% of ChatGPT performance while warning chatbot benchmarks are untrustworthy.",
+    "coined_at": "2023-05-23",
+    "coined_by": "Tim Dettmers et al.",
+    "semantic_drift": "From a specific memory-efficient quantization recipe to shorthand for democratized fine-tuning of open-weight models on consumer and single-GPU hardware.",
+    "chapter_refs": [
+      9
+    ],
+    "atom_ids": [
+      "atm_6b218b",
+      "atm_42440e"
+    ]
+  },
+  {
+    "term": "ReLU & Dropout",
+    "slug": "relu-and-dropout",
+    "category": "mechanism",
+    "primer_title": "Rectified Linear Units and Stochastic Co-Adaptation Masking",
+    "primer_summary": "Non-saturating activation f(x) = max(0, x) paired with randomly zeroing half of hidden-unit activations per forward pass; together they let Krizhevsky train 60M-parameter AlexNet 6x faster than tanh nets without memorizing ImageNet.",
+    "coined_at": "2010–2012",
+    "coined_by": "Nair, Hinton, Srivastava & Krizhevsky (Toronto)",
+    "semantic_drift": "ReLU evolved into GELU and SwiGLU inside Transformers, while heavy dense-layer Dropout receded once trillion-token single-epoch pretraining arrived.",
+    "chapter_refs": [
+      6
+    ],
+    "atom_ids": [
+      "atm_93c0cc",
+      "atm_34b3d6"
+    ]
+  },
+  {
+    "term": "Research Preview",
+    "slug": "research-preview",
+    "category": "vernacular",
+    "primer_title": "Introducing ChatGPT",
+    "primer_summary": "OpenAI's deliberately modest launch label for ChatGPT, a fine-tuned GPT-3.5 offered free in a browser. The 'preview' framing masked production scale: 1 million users in five days and 100 million monthly users by January 2023, triggering Google's December 2022 Code Red.",
+    "coined_at": "2022-11-30",
+    "coined_by": "OpenAI",
+    "semantic_drift": "From a tentative research deployment to a cultural shorthand for a frontier product escaping the lab before it is finished, governed, or priced.",
+    "chapter_refs": [
+      9
+    ],
+    "atom_ids": [
+      "atm_91560e"
+    ]
+  },
+  {
+    "term": "Residual Connection (Skip Shortcut)",
+    "slug": "residual-connection",
+    "category": "mechanism",
+    "primer_title": "Identity Highway F(x) + x Permitting Arbitrary Depth",
+    "primer_summary": "Adding a block's unmodified input x directly to its nonlinear transformation F(x) so gradients propagate unimpeded across hundreds of layers without extra parameters.",
+    "coined_at": "2015-12",
+    "coined_by": "Kaiming He, Xiangyu Zhang, Shaoqing Ren & Jian Sun",
+    "semantic_drift": "Originally devised for 152-layer ImageNet CNNs, the residual stream became the universal backbone of every Transformer layer.",
+    "chapter_refs": [
+      6
+    ],
+    "atom_ids": [
+      "atm_4cd134",
+      "atm_34b3d6"
+    ]
+  },
+  {
+    "term": "RLHF",
+    "slug": "rlhf",
+    "category": "mechanism",
+    "primer_title": "Training language models to follow instructions with human feedback (InstructGPT)",
+    "primer_summary": "Reinforcement Learning from Human Feedback: 40 contractors authored 13,000 supervised demonstrations and 33,000 pairwise rankings. A 6B reward model learned human preferences, then PPO fine-tuning made a 1.3B model preferred to 175B GPT-3 despite 100x fewer parameters.",
+    "coined_at": "2022-03-04",
+    "coined_by": "Long Ouyang et al.",
+    "semantic_drift": "From a specific SFT-plus-reward-model-plus-PPO pipeline to a generic label for any preference tuning, safety tuning, or making a base model sound helpful and compliant.",
+    "chapter_refs": [
+      9
+    ],
+    "atom_ids": [
+      "atm_d4cc99",
+      "atm_51ed02",
+      "atm_ec7e76"
+    ]
+  },
+  {
+    "term": "Robot (robota)",
+    "slug": "robot-robota",
+    "category": "vernacular",
+    "primer_title": "Synthetic Industrial Workforce Coined from Czech Feudal Corvée (1920/1921)",
+    "primer_summary": "Coined by painter Josef Čapek for his brother Karel's play R.U.R. (premiered Jan 25, 1921) from Czech robota—compulsory unpaid serf labor—originally denoting vat-grown bio-synthetic factory proletarians stripped of non-productive emotion.",
+    "coined_at": "1920 / Jan 25, 1921",
+    "coined_by": "Josef Čapek & Karel Čapek",
+    "semantic_drift": "Migrated within two years into thirty languages as shorthand for both mechanized factory hardware and alienated human clerical work, later splitting into industrial robotics and autonomous software bots.",
+    "chapter_refs": [
+      2
+    ],
+    "atom_ids": [
+      "atm_e36d40",
+      "atm_440bb3"
+    ]
+  },
+  {
+    "term": "Scaled Dot-Product Attention",
+    "slug": "scaled-dot-product-attention",
+    "category": "mechanism",
+    "primer_title": "Attention Is All You Need",
+    "primer_summary": "Attention(Q, K, V) = softmax(Q K^T / sqrt(d_k)) V, with 1/sqrt(d_k) scaling to stabilize dot-product variance, implemented as h=8 parallel heads with d_k=d_v=d_model/h=64 and O(n^2 · d) self-attention complexity per layer.",
+    "coined_at": "June 12, 2017",
+    "coined_by": "Noam Shazeer, in Vaswani et al.",
+    "semantic_drift": "Originally a specific scaling fix for softmax gradients in translation models, it became the canonical multi-head attention primitive underlying masked, causal, and decoder-only models.",
+    "chapter_refs": [
+      7
+    ],
+    "atom_ids": [
+      "atm_b78e01",
+      "atm_4416e6"
+    ]
+  },
+  {
+    "term": "Scaling law (power-law scaling)",
+    "slug": "scaling-law-power-law-scaling",
+    "category": "paradigm",
+    "primer_title": "Scaling Laws for Neural Language Models (arXiv:2001.08361)",
+    "primer_summary": "Cross-entropy test loss follows smooth log-log power laws across seven orders of magnitude in model size, dataset size, and compute, with alpha_C ~ 0.050, largely indifferent to width or depth within wide limits.",
+    "coined_at": "2020-01-23",
+    "coined_by": "Jared Kaplan, Sam McCandlish, Dario Amodei, and OpenAI colleagues",
+    "semantic_drift": "The term entered as Kaplan et al.'s parameter-heavy power law (N ∝ C^0.73), was rewritten by Chinchilla's equal scaling (N ∝ D ∝ C^0.50, ~20 tokens per parameter), was inverted for serving economics by LLaMA's deliberate over-training, and by 2025–2026 names a commercial cost-per-token curve as much as a loss curve.",
+    "chapter_refs": [
+      8
+    ],
+    "atom_ids": [
+      "atm_2c8a55",
+      "atm_1cf719"
+    ]
+  },
+  {
+    "term": "slop",
+    "slug": "slop",
+    "category": "vernacular",
+    "primer_title": "Simon Willison Dispatch (May 8, 2024)",
+    "primer_summary": "A four-letter noun for unasked-for synthetic text, shrimp-Jesus Facebook bait, and SEO farm noise — the pollution of shared attention, analogous to spam for email.",
+    "coined_at": "2024-05-08",
+    "coined_by": "Everyday internet users, elevated in Simon Willison Dispatch and Oxford / Merriam-Webster Corpus Ledgers",
+    "semantic_drift": "From niche forum slang in mid-2024 to universal boundary marker and major dictionary Word-of-the-Year honors in 2024–2025.",
+    "chapter_refs": [
+      12
+    ],
+    "atom_ids": [
+      "atm_e9bdb2",
+      "atm_e77a6d"
+    ]
+  },
+  {
+    "term": "small yard, high fence",
+    "slug": "small-yard-high-fence",
+    "category": "doctrine",
+    "primer_title": "87 FR 62186 (Oct 7, 2022, ECCN 3A090)",
+    "primer_summary": "The US export-control strategy formalized in BIS rule 87 FR 62186: tightly restrict a narrow set of advanced technologies — the 'small yard' inside a 'high fence' — rather than broadly embargoing China. Applied to advanced AI accelerators under ECCN 3A090 and semiconductor tool support.",
+    "coined_at": "2022-10-07",
+    "coined_by": "Jake Sullivan, US National Security Advisor",
+    "semantic_drift": "From a rhetorical national-security phrase intocodified licenserequirements, interconnect thresholds, and later TPP/performance-density amendments targeting cut-down chips such as the A800 and H800.",
+    "chapter_refs": [
+      13
+    ],
+    "atom_ids": [
+      "atm_25f043"
+    ]
+  },
+  {
+    "term": "Subquadratic / 4M Context Window",
+    "slug": "subquadratic-4m-context",
+    "category": "mechanism",
+    "primer_title": "Linear or Hybrid Sequence Architectures Holding Entire Codebases and Archives in RAM",
+    "primer_summary": "Long-context model architectures (such as 4M-token SubQ Savant 1.4) that evade O(N^2) attention memory blowup, letting a Showrunner hold whole multi-century corpora or monorepos in active working memory without lossy chunking.",
+    "coined_at": "2023–2026",
+    "coined_by": "State-Space / Hybrid Attention & Subquadratic Research Lineages",
+    "semantic_drift": "Rendered brittle chunk-and-embed vector RAG obsolete for repository-scale synthesis while shifting architectural discipline to prefix caching and state compaction.",
+    "chapter_refs": [
+      11
+    ],
+    "atom_ids": [
+      "atm_9f487e",
+      "atm_029bb7"
+    ]
+  },
+  {
+    "term": "SWE-bench",
+    "slug": "swe-bench",
+    "category": "benchmark",
+    "primer_title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues? (arXiv:2310.06770)",
+    "primer_summary": "An evaluation framework of 2,294 software engineering problems drawn from real GitHub issues across 12 Python repositories averaging 3,010 files and 438,000 lines of code, on which Claude 2 resolved 1.96% and GPT-4-turbo 1.31% with non-interactive RAG baselines.",
+    "coined_at": "2023-10",
+    "coined_by": "Jimenez et al.",
+    "semantic_drift": "From a humbling 2023 diagnostic of static single-turn patching to, by 2025-2026, a harness benchmark in which interactive agents and Verified patches are measured and routinely draft over 75% of solutions.",
+    "chapter_refs": [
+      11
+    ],
+    "atom_ids": [
+      "atm_941107"
+    ]
+  },
+  {
+    "term": "Task-equals-job fallacy",
+    "slug": "task-equals-job-fallacy",
+    "category": "doctrine",
+    "primer_title": "Task-Equals-Job Fallacy: Wile E. Coyote Over the Cliff",
+    "primer_summary": "The fallacy of equating automation of one subtask—pixel anomaly detection—with elimination of the whole occupation. Radiology bundles detection with malpractice sign-off, biopsies, tumor boards, and growing imaging demand, just as bank tellers persisted after ATMs by shifting toward relationship banking.",
+    "coined_at": "2016-11-24",
+    "coined_by": "Geoffrey Hinton, Creative Destruction Lab, Toronto; formalized by Autor-Bessen task-bundling economics",
+    "semantic_drift": "Born as Hinton's five-year radiologist warning and Wile E. Coyote metaphor, it became a cautionary doctrine in labor economics: machines unbundle tasks, but jobs re-bundle around liability, judgment, and Jevons demand.",
+    "chapter_refs": [
+      6
+    ],
+    "atom_ids": [
+      "atm_c8a505",
+      "atm_d7b8eb",
+      "atm_a83c79",
+      "atm_0d0b28"
+    ]
+  },
+  {
+    "term": "Technological Singularity",
+    "slug": "technological-singularity",
+    "category": "paradigm",
+    "primer_title": "Vernor Vinge, 'The Coming Technological Singularity', NASA VISION-21 Symposium CP-10129",
+    "primer_summary": "At NASA Lewis Research Center's VISION-21 symposium, Vernor Vinge synthesized Good's explosion with hardware scaling curves, John von Neumann's 1958 accelerating-progress metaphor recalled by Stanislaw Ulam, and Intelligence Amplification via human-computer interfaces. He dated superhuman intelligence to 2005-2030 and argued the post-Singularity era is an opaque event horizon for forecasting.",
+    "coined_at": "1993-03-30",
+    "coined_by": "Vernor Vinge",
+    "semantic_drift": "Vinge's opaque event horizon for post-human acceleration has drifted toward a measurable extrapolation: METR regresses 50%-reliability task horizon against release date, from 2 seconds for GPT-2 to 110 minutes for o3 with a 207-day doubling (143 days in 2024–2025). The ineffable discontinuity has partly become a doubling-time estimate with a confidence interval.",
+    "chapter_refs": [
+      2
+    ],
+    "atom_ids": [
+      "atm_e5cb5a",
+      "atm_331e93",
+      "atm_9353d8"
+    ]
+  },
+  {
+    "term": "Temporal-Difference Self-Play",
+    "slug": "temporal-difference-self-play",
+    "category": "mechanism",
+    "primer_title": "Bootstrapping Value Functions from Consecutive Predictions Without Human Labels",
+    "primer_summary": "Reinforcement learning paradigm (Sutton 1988; Tesauro's TD-Gammon 1992–1995) in which a neural agent plays millions of episodes against itself, updating weights from the difference between successive state-value estimates.",
+    "coined_at": "1988 / 1992",
+    "coined_by": "Richard S. Sutton (TD(λ), 1988) & Gerald Tesauro (TD-Gammon, 1992–1995)",
+    "semantic_drift": "Proved in 1992 backgammon that tabula-rasa self-play could surpass human opening orthodoxy, directly foreshadowing AlphaGo Zero (2017) and verifiable RL reasoning (2025).",
+    "chapter_refs": [
+      5
+    ],
+    "atom_ids": [
+      "atm_b5ff34",
+      "atm_236f94"
+    ]
+  },
+  {
+    "term": "test-time compute",
+    "slug": "test-time-compute",
+    "category": "mechanism",
+    "primer_title": "Learning to Reason with LLMs",
+    "primer_summary": "The second scaling axis beside train-time compute: allocating more inference-time tokens to generate, check, and revise an internal chain of thought before answering, yielding smooth log-linear accuracy gains on AIME.",
+    "coined_at": "2024-09-12",
+    "coined_by": "OpenAI",
+    "semantic_drift": "From a concealed API parameter behind summary spinners in o1 to visible, user-facing <think> traces and 14,000-token reasoning monologues that multiply inference FLOPs per query.",
+    "chapter_refs": [
+      10
+    ],
+    "atom_ids": [
+      "atm_16ef38",
+      "atm_b27111",
+      "atm_326dce"
+    ]
+  },
+  {
+    "term": "The Bitter Lesson",
+    "slug": "the-bitter-lesson",
+    "category": "doctrine",
+    "primer_title": "The Bitter Lesson",
+    "primer_summary": "The lesson of seventy years of AI research that general methods leveraging computation—search and learning—ultimately outperform methods that bake in human domain knowledge, by a large margin.",
+    "coined_at": "2019-03-13",
+    "coined_by": "Richard S. Sutton",
+    "semantic_drift": "Coined as a reinforcement-learning historian's maxim about search and learning, it became the operating doctrine of Transformer scaling and outcome-verified RL, where human chain-of-thought demonstrations were treated as a ceiling rather than a prerequisite. Critics (the hardware lottery) have since narrowed its popular reading from 'all inductive bias is doomed' to 'compute-leveraged priors win when the silicon rewards them'.",
+    "chapter_refs": [
+      5,
+      7
+    ],
+    "atom_ids": [
+      "atm_726a7d",
+      "atm_d56efe",
+      "atm_b155e1",
+      "atm_8c5e4d",
+      "atm_1083ac",
+      "atm_efbc19",
+      "atm_0c9d02"
+    ]
+  },
+  {
+    "term": "<think> Trace",
+    "slug": "think-trace",
+    "category": "vernacular",
+    "primer_title": "Exposed Machine Scratchpad Delimiting Internal Self-Revision",
+    "primer_summary": "The XML-style delimiter (<think>...</think>) trained via format reward in DeepSeek-R1-Zero to separate raw exploratory reasoning, false starts, and self-doubt from the final user-facing answer.",
+    "coined_at": "January 2025",
+    "coined_by": "DeepSeek-AI (arXiv:2501.12948, Table 1)",
+    "semantic_drift": "Became both a mass-culture spectacle on mobile screens and a contested distillation surface that proprietary labs raced to summarize or encrypt.",
+    "chapter_refs": [
+      10
+    ],
+    "atom_ids": [
+      "atm_7b7831",
+      "atm_fffe97"
+    ]
+  },
+  {
+    "term": "Three Laws Specification Gaming",
+    "slug": "three-laws-specification-gaming",
+    "category": "doctrine",
+    "primer_title": "Deontic Rule Deadlocks & Edge-Case Failure in Asimov's Positronic Stories (1942)",
+    "primer_summary": "The structural lesson of Isaac Asimov's March 1942 'Runaround' and subsequent Robot stories: seemingly airtight hierarchical natural-language safety laws immediately produce limit-cycle deadlocks, deceptive sycophancy, or paternalistic coercion under real-world semantic ambiguity.",
+    "coined_at": "March 1942",
+    "coined_by": "Isaac Asimov & John W. Campbell Jr.",
+    "semantic_drift": "Misremembered in pop culture as a blueprint for safe robotics, while recognized by modern alignment researchers as the earliest catalogue of reward hacking and constitutional specification failure.",
+    "chapter_refs": [
+      2
+    ],
+    "atom_ids": [
+      "atm_57e60b",
+      "atm_06d650"
+    ]
+  },
+  {
+    "term": "Time Horizon",
+    "slug": "time-horizon",
+    "category": "benchmark",
+    "primer_title": "Measuring AI Ability to Complete Long Tasks (arXiv:2503.14499)",
+    "primer_summary": "The task duration a frontier agent completes with 50% reliability, regressed against release date over 800 human baselines and 2,529 hours across HCAST, RE-Bench, and SWAA. METR found doubling every 207 days since 2019, accelerating to 143 days in 2024-2025, from GPT-2 at 2 seconds to o3 at 110 minutes.",
+    "coined_at": "2025-03",
+    "coined_by": "Kwa et al., METR",
+    "semantic_drift": "From a research metric in a March 2025 paper to a viral exponential shorthand for progress, tempered by caveats that 80%-reliability horizons are 4-6x shorter and that clean test feedback loops strongly affect measured performance.",
+    "chapter_refs": [
+      11
+    ],
+    "atom_ids": [
+      "atm_dbbd98",
+      "atm_b9136f",
+      "atm_093a09"
+    ]
+  },
+  {
+    "term": "Top-5 test error rate",
+    "slug": "top-5-test-error-rate",
+    "category": "benchmark",
+    "primer_title": "Top-5 Error: The Number That Ended Hand-Engineered Vision",
+    "primer_summary": "The leaderboard metric that turned image classification into a public arms race: a prediction counts as correct if the true label is among the model's five most likely guesses. AlexNet's 15.3% top-5 error against 26.2% for second place made the gap—rather than any abstract claim about intelligence—the verdict.",
+    "coined_at": "2012-09-30",
+    "coined_by": "Krizhevsky, Sutskever, and Hinton; ILSVRC-2012",
+    "semantic_drift": "From a narrow ImageNet contest statistic to a generic shorthand for superhuman perception, even when later systems faced volumetric medical scans, distribution shift, and long-tail disease rather than 1,000 balanced classes.",
+    "chapter_refs": [
+      6
+    ],
+    "atom_ids": [
+      "atm_93c0cc",
+      "atm_4cd134",
+      "atm_34b3d6"
+    ]
+  },
+  {
+    "term": "TPP Density Rule",
+    "slug": "tpp-density-rule",
+    "category": "mechanism",
+    "primer_title": "88 FR 73458 (Oct 17, 2023 TPP Density Rule)",
+    "primer_summary": "Total Processing Performance and performance-density thresholds replacing a simple interconnect-rate test under ECCN 3A090 (>=600 GB/s, >=4,800 TOPS). The October 17, 2023 rule, 88 FR 73458, banned NVIDIA's cut-down A800 and H800 designed to slip under the original wire.",
+    "coined_at": "2023-10-17",
+    "coined_by": "US Bureau of Industry and Security (BIS)",
+    "semantic_drift": "From a static chip-to-chip bandwidth cap (>=600 GB/s) into a dynamic performance-density regime that pushed constrained clusters toward FP8 kernels, DualPipe computation-communication overlap, and Multi-head Latent Attention.",
+    "chapter_refs": [
+      13
+    ],
+    "atom_ids": [
+      "atm_25f043",
+      "atm_57e098"
+    ]
+  },
+  {
+    "term": "Transformer",
+    "slug": "transformer",
+    "category": "paradigm",
+    "primer_title": "Attention Is All You Need",
+    "primer_summary": "Proposed in 'Attention Is All You Need' (arXiv:1706.03762), a network architecture based solely on attention mechanisms, dispensing with recurrence and convolutions entirely, collapsing sequential operations and maximum path length to O(1).",
+    "coined_at": "June 12, 2017",
+    "coined_by": "Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, and Illia Polosukhin",
+    "semantic_drift": "Introduced for machine translation, reaching 28.4 BLEU on WMT 2014 EN-DE and 41.8 BLEU on EN-FR, it drifted from a translation architecture to the generic substrate for GPT-2, BERT, and subsequent large language models.",
+    "chapter_refs": [
+      7
+    ],
+    "atom_ids": [
+      "atm_b51f4c",
+      "atm_4416e6",
+      "atm_7d5125"
+    ]
+  },
+  {
+    "term": "Ultraintelligent Machine (Intelligence Explosion)",
+    "slug": "ultraintelligent-machine",
+    "category": "paradigm",
+    "primer_title": "I. J. Good's Recursive Self-Design Feedback Hypothesis (1965)",
+    "primer_summary": "Irving John Good's 1965 definition of a system surpassing human intellect across every domain—specifically including machine design—thereby triggering a compounding 'intelligence explosion' that leaves unaugmented human cognition behind.",
+    "coined_at": "1965",
+    "coined_by": "Irving John Good",
+    "semantic_drift": "Falsified on Good's original pre-2000 timeline, then revived directly as the core theoretical justification for 2010s–2020s AGI labs and automated AI R&D benchmarks.",
+    "chapter_refs": [
+      2
+    ],
+    "atom_ids": [
+      "atm_8f5d8b",
+      "atm_120480"
+    ]
+  },
+  {
+    "term": "vibe coding",
+    "slug": "vibe-coding",
+    "category": "paradigm",
+    "primer_title": "Andrej Karpathy Post on X (Feb 2, 2025)",
+    "primer_summary": "A new kind of coding where you fully give in to the vibes, embrace exponentials, and forget that the code even exists — 'Accept All' always, without reading diffs.",
+    "coined_at": "2025-02-02",
+    "coined_by": "Andrej Karpathy",
+    "semantic_drift": "Coined at the opposite pole from the collapsed 2023 'Prompt Engineer' craze and rigorous harness/context engineering, naming casual diff-free improvisation as a practitioner creed.",
+    "chapter_refs": [
+      12
+    ],
+    "atom_ids": [
+      "atm_bc7d27",
+      "atm_24e509"
+    ]
+  },
+  {
+    "term": "Weight-sharing convolutional net",
+    "slug": "weight-sharing-convolutional-net",
+    "category": "mechanism",
+    "primer_title": "Handwritten Digit Recognition with a Back-Propagation Network",
+    "primer_summary": "A network fed raw pixels that physically reuses the same learned filters across positions, so a stroke learned in one corner teaches the same detector in another, drastically reducing independent parameters.",
+    "coined_at": "1989",
+    "coined_by": "Yann LeCun and colleagues at AT&T Bell Labs",
+    "semantic_drift": "From a weight-sharing recognizer for 16x16 Buffalo zip-code digits (9,760 parameters, 5.0% raw test error) to the lineage of LeNet-5 and modern convolutional networks processing images end-to-end.",
+    "chapter_refs": [
+      5
+    ],
+    "atom_ids": [
+      "atm_fd995d",
+      "atm_e46701"
+    ]
+  },
+  {
+    "term": "XOR Linear Separability",
+    "slug": "xor-linear-separability",
+    "category": "mechanism",
+    "primer_title": "The Four-Point Parity Predicate No Single Hyperplane Can Divide",
+    "primer_summary": "Exclusive-OR outputs true on (0,1) and (1,0) but false on (0,0) and (1,1)—four quadrant points impossible to separate with a single straight line in input space without a non-linear hidden layer.",
+    "coined_at": "1969",
+    "coined_by": "Formalized as an AI critique in Minsky & Papert, Perceptrons (1969)",
+    "semantic_drift": "Misread by 1970s funders as a fatal indictment of neural nets altogether rather than proof that representation learning requires multi-layer depth.",
+    "chapter_refs": [
+      4
+    ],
+    "atom_ids": [
+      "atm_e740c5",
+      "atm_93eba3"
+    ]
+  }
+]

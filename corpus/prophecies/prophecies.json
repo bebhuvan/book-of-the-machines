@@ -1,0 +1,784 @@
+[
+  {
+    "prophecy_id": "prp_bcb680",
+    "speaker": "Ada Lovelace",
+    "stated_at": "1843-09-01",
+    "target_date": "1950-10-01",
+    "claim": "The Analytical Engine has no pretensions whatever to originate anything; it can do only whatever we know how to order it to perform and cannot anticipate analytical relations or truths.",
+    "falsifiable_condition": "Molted if a computing system programmed only with general learning/verification rules discovers novel strategies, proofs, or representations unknown to its human authors.",
+    "status": "molted",
+    "verdict_summary": "Lovelace's 1843 origination limit never fell to a single decisive experiment; it molted. Turing's child-machine and supercritical-pile framing replaced the deductive automaton model in 1950, and post-1950 learning systems derived rules from data rather than executing ordered steps. What survives is the narrower scope claim recorded by the codex's own audit: the objection holds for hand-coded deductive schedules and misses inductive training where programmers order a gradient update without knowing the emergent features.",
+    "chapter_number": 1,
+    "atom_ids": [
+      "atm_c0fb71",
+      "atm_a8f03a"
+    ]
+  },
+  {
+    "prophecy_id": "prp_348909",
+    "speaker": "John McCarthy, Marvin Minsky, Nathaniel Rochester & Claude Shannon",
+    "stated_at": "1955-08-31",
+    "target_date": "1956-08-31",
+    "claim": "A two-month, ten-man summer study at Dartmouth ($13,500 budget) will achieve a significant breakthrough in machine language use, abstraction, concept formation, and self-improvement.",
+    "falsifiable_condition": "Substantial working solution to natural language, abstraction, or self-improving programs produced by August 31, 1956.",
+    "status": "falsified",
+    "verdict_summary": "The eight-week, ten-man, $13,500 breakthrough did not occur. The summer became an informal revolving-door seminar without unified code or proceedings, the Rockefeller Foundation had already halved the request to $7,500, and the proposal's explicit discounting of hardware capacity proved backwards given that later progress tracked compute scaling.",
+    "chapter_number": 3,
+    "atom_ids": [
+      "atm_1977c5",
+      "atm_af5554",
+      "atm_1c1ef8"
+    ]
+  },
+  {
+    "prophecy_id": "prp_e57d4b",
+    "speaker": "John Pierce / ALPAC Committee",
+    "stated_at": "November 1966",
+    "target_date": "1966",
+    "claim": "There is no immediate or predictable prospect of useful machine translation; post-edited MT is slower, less accurate, and twice as expensive as human translation.",
+    "falsifiable_condition": "Machine translation output, even post-edited, costs less than human translation at comparable accuracy in the immediate term.",
+    "status": "vindicated",
+    "verdict_summary": "Vindicated for its era: the ALPAC report found MT twice as expensive after ~$20 million spent since 1954, abruptly shutting down U.S. MT funding.",
+    "chapter_number": 4,
+    "atom_ids": [
+      "atm_5ce7f7"
+    ]
+  },
+  {
+    "prophecy_id": "prp_a0dc9d",
+    "speaker": "Kenneth Colby",
+    "stated_at": "1966-08",
+    "target_date": "1967",
+    "claim": "Several hundred patients an hour could be handled by a computer system designed for psychiatric intake, replacing human intake therapists across understaffed mental hospitals with time-shared DOCTOR terminals.",
+    "falsifiable_condition": "By the late 1960s, deployed time-shared ELIZA-like systems replace human intake therapists and handle hundreds of patients per hour in mental hospitals.",
+    "status": "falsified",
+    "verdict_summary": "Not realized; ELIZA had no semantic model and persisted as a demonstration of projected empathy, while Weizenbaum himself became a leading critic of automating psychotherapy, and automated intake did not replace human therapists on that scale or timeline.",
+    "chapter_number": 3,
+    "atom_ids": [
+      "atm_5ed2e3"
+    ]
+  },
+  {
+    "prophecy_id": "prp_e6ad98",
+    "speaker": "Herbert Simon",
+    "stated_at": "1957",
+    "target_date": "1967",
+    "claim": "A computer will defeat the world chess champion within ten years.",
+    "falsifiable_condition": "A computer defeats the reigning World Chess Champion in a match by 1967.",
+    "status": "partially_vindicated",
+    "verdict_summary": "Fulfilled thirty years late on May 11, 1997, when IBM's Deep Blue defeated Garry Kasparov 3.5-2.5, Kasparov resigning Game 6 after nineteen moves—vindicated in outcome but long past the ten-year target.",
+    "chapter_number": 5,
+    "atom_ids": [
+      "atm_69322f"
+    ]
+  },
+  {
+    "prophecy_id": "prp_64fb9a",
+    "speaker": "Herbert A. Simon & Allen Newell",
+    "stated_at": "1957-11-14",
+    "target_date": "1967-12-31",
+    "claim": "Within ten years a digital computer will be the world's chess champion (unless barred from competition) and will discover and prove an important new mathematical theorem.",
+    "falsifiable_condition": "A computer defeats the reigning human World Chess Champion and proves a major new mathematical theorem on or before December 31, 1967.",
+    "status": "falsified",
+    "verdict_summary": "Neither ten-year claim held on schedule. The chess half was eventually delivered forty years late by Deep Blue in May 1997, and the theorem-discovery half remains contested; the codex records the paired duplicate prp_bb17a7 as falsified and prp_e6ad98 as only partially vindicated for the chess half alone.",
+    "chapter_number": 3,
+    "atom_ids": [
+      "atm_8aa514"
+    ]
+  },
+  {
+    "prophecy_id": "prp_62883e",
+    "speaker": "Marvin Minsky and Seymour Papert",
+    "stated_at": "1969",
+    "target_date": "1969",
+    "claim": "Extension of perceptrons to multiple layers is sterile / without scientific value problem to elucidate or reject.",
+    "falsifiable_condition": "Multi-layer perceptrons are shown to compute XOR and learn useful non-linear functions in practice.",
+    "status": "falsified",
+    "verdict_summary": "Minsky and Papert's theorems applied strictly to single-layer linear separators, and the 'sterile' verdict on multi-layer extension was overturned by 1986 backpropagation's hidden-unit representations and by ResNet's 152-layer ILSVRC win in 2015. The codex preserves the qualified part: the 1969 proof that one layer cannot compute XOR or connectedness is correct and permanent.",
+    "chapter_number": 4,
+    "atom_ids": [
+      "atm_e740c5",
+      "atm_93eba3"
+    ]
+  },
+  {
+    "prophecy_id": "prp_d062cf",
+    "speaker": "U.S. Office of Naval Research / Frank Rosenblatt NYT Demonstration",
+    "stated_at": "1958-07-08",
+    "target_date": "1970-12-31",
+    "claim": "The Perceptron is the embryo of an electronic computer expected soon to walk, talk, see, write, reproduce itself, and be conscious of its existence.",
+    "falsifiable_condition": "Single-layer or 1960s Perceptron machines achieve autonomous walking, speech, writing, self-reproduction, or consciousness by 1970.",
+    "status": "falsified",
+    "verdict_summary": "Vision, speech and writing were eventually realized by later machines, but self-reproduction and machine consciousness as claimed for the embryo were not demonstrated; the press claim outran the 400-photocell pattern classifier.",
+    "chapter_number": 4,
+    "atom_ids": [
+      "atm_7187f2",
+      "atm_4f304d"
+    ]
+  },
+  {
+    "prophecy_id": "prp_1bf0ea",
+    "speaker": "Roger Schank and Marvin Minsky",
+    "stated_at": "August 1984",
+    "target_date": "1987-1993",
+    "claim": "Roger Schank and Marvin Minsky warn of a coming 'AI Winter' if commercial Expert Systems promises outran brittle reality.",
+    "falsifiable_condition": "Within a few years, the ~$1 billion expert-systems / Lisp-machine market collapses with cascading customer, press, venture and funding withdrawal.",
+    "status": "vindicated",
+    "verdict_summary": "Vindicated: XCON maintenance churn, MITI Fifth Generation wound down in 1992 without general intelligence, and Symbolics peaked at ~$114M in FY1987 before Chapter 11 in 1993 as commodity workstations displaced Lisp machines.",
+    "chapter_number": 4,
+    "atom_ids": [
+      "atm_628c80",
+      "atm_f873b5",
+      "atm_c76d9b"
+    ]
+  },
+  {
+    "prophecy_id": "prp_0e1c23",
+    "speaker": "MITI Fifth Generation Computer Systems Project & Edward Feigenbaum",
+    "stated_at": "1981-10-01",
+    "target_date": "1992-03-31",
+    "claim": "Within ten years, massively parallel Prolog logic-inference hardware and handcrafted knowledge bases (¥50 billion MITI investment) will achieve conversational, translating, knowledge-reasoning fifth-generation computers.",
+    "falsifiable_condition": "Parallel Prolog inference workstations and handcrafted rule bases deliver general natural-language and common-sense reasoning by March 1992.",
+    "status": "falsified",
+    "verdict_summary": "Falsified: MITI closed ICOT in 1992 releasing its software open-source after commodity CMOS microprocessors outran custom Lisp/Prolog silicon and hand-coded rule bases collapsed under maintenance churn.",
+    "chapter_number": 4,
+    "atom_ids": [
+      "atm_c76d9b",
+      "atm_f873b5"
+    ]
+  },
+  {
+    "prophecy_id": "prp_ad9f08",
+    "speaker": "Irving John Good",
+    "stated_at": "1965-01-01",
+    "target_date": "2000-01-01",
+    "claim": "It is more probable than not that, within the twentieth century [before 2000], an ultraintelligent machine surpassing all human intellectual activities will be built.",
+    "falsifiable_condition": "Falsified if January 1, 2000 passes without a machine outperforming human experts across general intellectual work and autonomous machine design.",
+    "status": "falsified",
+    "verdict_summary": "Good's 'more probable than not before 2000' failed cleanly. The codex attributes the failure to an ignored compute deficit on 1960s mainframes rather than to a flaw in the recursive-self-improvement argument itself, which R1-Zero's verified-RL emergence later partly vindicated in mechanism if not in date.",
+    "chapter_number": 2,
+    "atom_ids": [
+      "atm_8f5d8b",
+      "atm_120480",
+      "atm_e5cb5a"
+    ]
+  },
+  {
+    "prophecy_id": "prp_dce2c6",
+    "speaker": "Alan M. Turing",
+    "stated_at": "1950-10-01",
+    "target_date": "2000-12-31",
+    "claim": "By the end of the century, computers with ~10^9 bits of storage will leave an average interrogator no more than a 70% chance of right identification after 5 minutes, and educated speakers will speak of machines thinking without expecting contradiction.",
+    "falsifiable_condition": "Evaluated at 2000-12-31 against 128 MB storage hardware and 5-minute open-domain interrogation pass rates.",
+    "status": "partially_vindicated",
+    "verdict_summary": "The conversational prediction aged well: five-minute interrogations are now routinely survivable by frontier chat models, and 'machines thinking' is common educated speech. Storage overshot his 10^9-bit estimate by many orders of magnitude. The codex also records why the criterion aged ambiguously: ELIZA showed human judges filling semantic gaps on the machine's behalf, making dialogue fluency partly a measure of gullibility.",
+    "chapter_number": 3,
+    "atom_ids": [
+      "atm_af19fc",
+      "atm_dc74da",
+      "atm_b650d9"
+    ]
+  },
+  {
+    "prophecy_id": "prp_b0a21f",
+    "speaker": "2000s Vision & NLP Convexity Orthodoxy (CVPR / NIPS / ACL Mainstream)",
+    "stated_at": "2004-06-01",
+    "target_date": "2012-09-30",
+    "claim": "Handcrafted feature descriptors (SIFT, HOG, Penn Treebank syntax features) paired with convex Support Vector Machines permanently outperform end-to-end deep neural networks.",
+    "falsifiable_condition": "An end-to-end deep neural network trained directly on raw pixels slashes error past all SIFT/HOG + SVM pipelines on large-scale recognition.",
+    "status": "falsified",
+    "verdict_summary": "Falsified on September 30, 2012 when AlexNet cut ImageNet top-5 error from 26.2% (SIFT/Fisher Vectors + SVM) to 15.3% on two bedroom GTX 580 GPUs.",
+    "chapter_number": 5,
+    "atom_ids": [
+      "atm_b155e1",
+      "atm_d56efe"
+    ]
+  },
+  {
+    "prophecy_id": "prp_d89d6f",
+    "speaker": "Marvin Minsky & Seymour Papert (Perceptrons Expanded Edition Epilogue)",
+    "stated_at": "1988-01-01",
+    "target_date": "2012-09-30",
+    "claim": "Multi-layer backpropagation networks will hit insurmountable scaling walls and poor local minima beyond small toy demonstrations without explicit symbolic structure.",
+    "falsifiable_condition": "End-to-end gradient descent trains multi-million-parameter deep networks on raw pixels/text and defeats symbolic/handcrafted baselines.",
+    "status": "falsified",
+    "verdict_summary": "Falsified by subsequent scaling: LeCun's 1989 convolutional net read raw zip-code digits, TD-Gammon learned by self-play, and by 2012 falling hardware costs made the 1986-1997 connectionist algorithms dominant learners.",
+    "chapter_number": 5,
+    "atom_ids": [
+      "atm_25a763",
+      "atm_1754dc"
+    ]
+  },
+  {
+    "prophecy_id": "prp_fdd01d",
+    "speaker": "Richard S. Sutton",
+    "stated_at": "2019-03-13",
+    "target_date": "2019 (tested against 2017-2019 Transformer, BERT, and GPT-2 results; long-run claim open-ended)",
+    "claim": "General methods that leverage computation are ultimately the most effective, and by a large margin; researchers should stop hand-coding mental structure and build meta-methods that discover arbitrary complexity from raw data.",
+    "falsifiable_condition": "Hand-crafted domain-knowledge systems outperforming general search and learning methods over the long run across chess, Go, speech, vision, and language.",
+    "status": "partially_vindicated",
+    "verdict_summary": "Vindicated in-period by Transformer, BERT-Large at 80.5% GLUE sweeping eleven tasks, and GPT-2, amplified by GPU/TPU matrix hardware; critics including Hooker, Welling, and Brooks argued hardware lottery and energy costs qualify the historical determinism.",
+    "chapter_number": 7,
+    "atom_ids": [
+      "atm_8c5e4d",
+      "atm_1083ac",
+      "atm_efbc19",
+      "atm_09b598"
+    ]
+  },
+  {
+    "prophecy_id": "prp_d3ab8c",
+    "speaker": "Radford et al., OpenAI",
+    "stated_at": "2019-02-14",
+    "target_date": "2019-02-14",
+    "claim": "GPT-2, a 1.5B parameter Transformer trained purely on next-token prediction over WebText, achieves state-of-the-art results on 7 out of 8 tested language modeling datasets in a zero-shot setting without task supervision.",
+    "falsifiable_condition": "GPT-2 failing to beat prior state-of-the-art zero-shot perplexity on at least seven of the eight tested language modeling datasets.",
+    "status": "vindicated",
+    "verdict_summary": "Radford et al. reported state-of-the-art zero-shot results on 7 of 8 datasets, though later audits found 3.2%-6.3% verbatim 8-gram WebText overlap with test sets and degenerate repetition under deterministic decoding.",
+    "chapter_number": 7,
+    "atom_ids": [
+      "atm_51e626",
+      "atm_0ed841"
+    ]
+  },
+  {
+    "prophecy_id": "prp_19d6ce",
+    "speaker": "OpenAI Policy & GPT-2 Authors",
+    "stated_at": "2019-02-14",
+    "target_date": "2019-11-05",
+    "claim": "Withholding full 1.5B GPT-2 weights is required because open release poses an acute risk of automated mass disinformation and malicious text generation.",
+    "falsifiable_condition": "Independent replication (OpenGPT-2, Aug 2019) or full weight release (Nov 2019) produces documented high-impact disinformation waves.",
+    "status": "molted",
+    "verdict_summary": "Molted within nine months: Brown students replicated 1.5B OpenGPT-2 for ~$50k in August 2019, and OpenAI released full weights on November 5, 2019 noting 'no strong evidence of misuse so far'—while cementing staged safety warnings as a lasting industry template.",
+    "chapter_number": 7,
+    "atom_ids": [
+      "atm_cf4b1e",
+      "atm_abb6f3"
+    ]
+  },
+  {
+    "prophecy_id": "prp_b2be02",
+    "speaker": "Geoffrey Hinton",
+    "stated_at": "2016-11-24",
+    "target_date": "2021-11-24",
+    "claim": "People should stop training radiologists now. It's just completely obvious within five years deep learning is going to do better than radiologists.",
+    "falsifiable_condition": "Human diagnostic radiologist training and clinical labor demand contract sharply or become obsolete by November 2021.",
+    "status": "falsified",
+    "verdict_summary": "Five years later the US FDA had cleared over 700 radiology AI/ML devices while diagnostic radiology residency slots hit a record 1,208 and median pay topped $520,000 amid hiring shortages. The codex judges Hinton right about the task and wrong about the job, and notes a perverse downstream effect: his soundbite contributed to an ~18% dip in US senior radiology applicants from 2016 to 2018, worsening the shortage he predicted would be irrelevant.",
+    "chapter_number": 6,
+    "atom_ids": [
+      "atm_c8a505",
+      "atm_a83c79",
+      "atm_0d0b28"
+    ]
+  },
+  {
+    "prophecy_id": "prp_5075a4",
+    "speaker": "Ada Lovelace",
+    "stated_at": "1843-09-01",
+    "target_date": "2022-01-01",
+    "claim": "If the fundamental relations of pitched sounds and harmony are expressed symbolically, a general operational engine might compose elaborate and scientific pieces of music of any degree of complexity or extent.",
+    "falsifiable_condition": "Vindicated once discrete digital computers move beyond numerical tables to synthesize complex structured music and multimodal compositions.",
+    "status": "vindicated",
+    "verdict_summary": "Vindicated across digital audio synthesis, symbolic MIDI composition, and modern generative audio/music transformers.",
+    "chapter_number": 1,
+    "atom_ids": [
+      "atm_1297f5"
+    ]
+  },
+  {
+    "prophecy_id": "prp_38618f",
+    "speaker": "Jared Kaplan et al. (Scaling Laws for Neural Language Models)",
+    "stated_at": "2020-01-23",
+    "target_date": "2022-03-29",
+    "claim": "Optimal compute-efficient training scales model size as N_opt ∝ C^0.73 and dataset tokens slowly as D_opt ∝ C^0.27, training very large models on modest token counts.",
+    "falsifiable_condition": "IsoFLOP experiments matching cosine learning-rate decay horizons to token budgets test whether 0.73/0.27 beats 0.50/0.50 equal scaling.",
+    "status": "molted",
+    "verdict_summary": "Molted in March 2022: Hoffmann et al. proved un-matched learning-rate schedules had biased Kaplan's exponents; scaling N and D equally (70B Chinchilla on 1.4T tokens) decisively outperformed 280B Gopher and 530B MT-NLG.",
+    "chapter_number": 8,
+    "atom_ids": [
+      "atm_2c8a55",
+      "atm_c54796",
+      "atm_68505a"
+    ]
+  },
+  {
+    "prophecy_id": "prp_ab08fb",
+    "speaker": "Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, Laurent Sifre, and DeepMind colleagues",
+    "stated_at": "2022-03-29",
+    "target_date": "2022-03-29",
+    "claim": "For compute-optimal training, model size and number of training tokens should be scaled equally: for every doubling of model size the number of training tokens should also be doubled (a=0.50, b=0.50), and a 70B model on 1.4T tokens at Gopher's 5.76e23 FLOP budget will outperform 280B Gopher.",
+    "falsifiable_condition": "Chinchilla fails to beat Gopher's 60.0% 5-shot MMLU at identical compute, or fitted exponents depart decisively from parity under matched cosine schedules.",
+    "status": "vindicated",
+    "verdict_summary": "Chinchilla reached 67.6% 5-shot MMLU vs Gopher 60.0% and GPT-3 43.9% at the same compute budget, though audits note exponent spread (Approach 3: a=0.46/b=0.54) and losses on four subtasks.",
+    "chapter_number": 8,
+    "atom_ids": [
+      "atm_042916",
+      "atm_c54796"
+    ]
+  },
+  {
+    "prophecy_id": "prp_1ffd91",
+    "speaker": "73 Competitive Human Forecasters (Steinhardt Benchmark Poll)",
+    "stated_at": "2021-08-01",
+    "target_date": "2023-06-30",
+    "claim": "State-of-the-art 5-shot average accuracy across the 57-subject MMLU benchmark will reach 57.1% by June 2022 and 63.4% by June 2023.",
+    "falsifiable_condition": "Measured 5-shot MMLU accuracy of published language models on or before June 2023.",
+    "status": "falsified",
+    "verdict_summary": "Falsified fifteen months early: DeepMind's 70B Chinchilla reached 67.6% 5-shot MMLU in March 2022 (and GPT-4 hit 86.4% in March 2023), demonstrating how consistently human forecasters underestimated data-scaled Transformers.",
+    "chapter_number": 8,
+    "atom_ids": [
+      "atm_042916"
+    ]
+  },
+  {
+    "prophecy_id": "prp_cc64c8",
+    "speaker": "Grzegorz Rutkowski",
+    "stated_at": "2022-09-16",
+    "target_date": "2023-09-16",
+    "claim": "Within a year, the internet will be flooded with AI art so that the speaker probably won't be able to find his own work out there.",
+    "falsifiable_condition": "By September 2023, synthetic images invoking Grzegorz Rutkowski's name overwhelm search results for his work relative to his ~400 career paintings; the September 2022 ledger already showed 93,000+ prompts.",
+    "status": "vindicated",
+    "verdict_summary": "Early signal vindicated within weeks of the Stable Diffusion release (93,000+ name prompts, Colorado State Fair blue ribbon August 29, 2022); the one-year flooding claim remained open in the dossier.",
+    "chapter_number": 8,
+    "atom_ids": [
+      "atm_9eeebc",
+      "atm_70cead"
+    ]
+  },
+  {
+    "prophecy_id": "prp_f70fcb",
+    "speaker": "Future of Life Institute ('Pause Giant AI Experiments' Signatories)",
+    "stated_at": "2023-03-22",
+    "target_date": "2023-09-22",
+    "claim": "Frontier AI laboratories must and will institute a verifiable six-month public pause on training any AI system more powerful than GPT-4.",
+    "falsifiable_condition": "At least one major frontier lab pauses >GPT-4 training runs for six months between March and September 2023.",
+    "status": "falsified",
+    "verdict_summary": "Zero frontier laboratories paused training; several prominent signatories launched or funded new frontier GPU buildouts within weeks of signing.",
+    "chapter_number": 9,
+    "atom_ids": [
+      "atm_e05282"
+    ]
+  },
+  {
+    "prophecy_id": "prp_8e4091",
+    "speaker": "Meta AI LLaMA authors",
+    "stated_at": "2023-02-24",
+    "target_date": "2024-02-24",
+    "claim": "Optimizing for inference budget overturns Chinchilla orthodoxy: a 7B model trained beyond 1T tokens keeps improving and yields cheaper amortized serving than a compute-optimal larger model.",
+    "falsifiable_condition": "By 2024-02-24, overtrained small models do not outperform larger compute-optimal models on a cost-per-query basis.",
+    "status": "vindicated",
+    "verdict_summary": "Vindicated: LLaMA-13B beat 175B GPT-3 on most benchmarks running on a single V100, and the overtrain-for-inference blueprint of RMSNorm, SwiGLU, and RoPE became canonical.",
+    "chapter_number": 9,
+    "atom_ids": [
+      "atm_9c5481",
+      "atm_5a0c45"
+    ]
+  },
+  {
+    "prophecy_id": "prp_87886e",
+    "speaker": "Luke Sernau, Google engineer, in leaked 'We Have No Moat' memo",
+    "stated_at": "2023-05-04",
+    "target_date": "2024-05-04",
+    "claim": "Google has no moat: people will not pay for a restricted model when free, unrestricted alternatives are comparable in quality, so Google should learn from and collaborate with outside open efforts.",
+    "falsifiable_condition": "By 2024-05-04, free open-weight models matching frontier quality fail to erode willingness to pay for restricted proprietary models.",
+    "status": "partially_vindicated",
+    "verdict_summary": "Partially vindicated: the March 2, 2023 LLaMA leak, llama.cpp, and subsequent open-weight ecosystem proved comparable free alternatives would proliferate, though paid frontier services retained paying users.",
+    "chapter_number": 9,
+    "atom_ids": [
+      "atm_d90c58"
+    ]
+  },
+  {
+    "prophecy_id": "prp_295a83",
+    "speaker": "Tim Dettmers et al., QLoRA authors",
+    "stated_at": "2023-05-23",
+    "target_date": "2024-05-23",
+    "claim": "Current chatbot benchmarks are not trustworthy to accurately evaluate chatbot performance levels; Guanaco's 99.3%-of-ChatGPT headline masks brittle factual and reasoning failures.",
+    "falsifiable_condition": "GPT-4-judged leaderboard scores fail to predict performance on uncontaminated factual and reasoning queries.",
+    "status": "vindicated",
+    "verdict_summary": "Vindicated in its cautionary form: the authors' own lemon-picked analysis showed failures versus ChatGPT despite the headline score, exemplifying benchmark saturation and style-imitation rewards documented across 2023.",
+    "chapter_number": 9,
+    "atom_ids": [
+      "atm_6b218b",
+      "atm_42440e"
+    ]
+  },
+  {
+    "prophecy_id": "prp_f6dfaa",
+    "speaker": "Luke Sernau (Leaked Google 'We Have No Moat' Memo)",
+    "stated_at": "2023-05-04",
+    "target_date": "2024-12-31",
+    "claim": "Open-source laptop models adapted via fast LoRA fine-tuning will outpace Google and OpenAI in capability and render proprietary giant models commercially indefensible.",
+    "falsifiable_condition": "Open-weight small/medium LoRA fine-tunes match or surpass top proprietary frontier models on uncontaminated reasoning benchmarks without requiring massive pre-training or RL clusters.",
+    "status": "partially_vindicated",
+    "verdict_summary": "Vindicated on commoditizing baseline chat and forcing open-weight competition, but falsified on $100 LoRA sufficiency: frontier breakthroughs in 2024–2026 still required large base pre-training and massive verifiable RL runs.",
+    "chapter_number": 9,
+    "atom_ids": [
+      "atm_d90c58",
+      "atm_42440e"
+    ]
+  },
+  {
+    "prophecy_id": "prp_5554b3",
+    "speaker": "University AI-Detector Audit Reports & OpenAI Classifier Shutdown Note",
+    "stated_at": "2023-07-20",
+    "target_date": "2025",
+    "claim": "Statistical AI detectors will fail adversarial classroom deployment, forcing abandonment of unproctored take-home essays.",
+    "falsifiable_condition": "AI detectors achieve reliable accuracy without disproportionate false positives, and universities retain take-home humanities essays unchanged through 2025.",
+    "status": "vindicated",
+    "verdict_summary": "OpenAI pulled its classifier at a 26% true-positive rate on July 20, 2023; sales of stapled paper blue books surged 30%–80% in 2023–2025 as departments moved to handwritten exams and oral vivas.",
+    "chapter_number": 12,
+    "atom_ids": [
+      "atm_03059a",
+      "atm_a305d6"
+    ]
+  },
+  {
+    "prophecy_id": "prp_71e30d",
+    "speaker": "2023 World Economic Forum / Job-Board 'Prompt Engineer' Hype",
+    "stated_at": "2023",
+    "target_date": "2025",
+    "claim": "Spring 2023 headlines proclaimed 'Prompt Engineer' the $335,000 career of the decade.",
+    "falsifiable_condition": "Standalone prompt-writing roles remain a durable, prevalent technical hiring category through 2025–2026 rather than virtually vanishing within twenty-four months.",
+    "status": "falsified",
+    "verdict_summary": "Within twenty-four months standalone prompt-writing roles virtually vanished, replaced by harness/context engineering as RL and long-context models absorbed intent directly.",
+    "chapter_number": 12,
+    "atom_ids": [
+      "atm_24e509",
+      "atm_bc7d27"
+    ]
+  },
+  {
+    "prophecy_id": "prp_af3ba3",
+    "speaker": "Mainstream AI forecasters / computer Go consensus, 1997-2015",
+    "stated_at": "2015-01-01",
+    "target_date": "2025-01-01",
+    "claim": "Because Go's branching factor of ~250 legal moves defeated alpha-beta heuristics, grandmaster-level computer Go was at least a decade away, resisting machines until the late 2020s.",
+    "falsifiable_condition": "A computer system defeats a top-ranked human professional at even Go under match conditions before the late 2020s forecast window opens.",
+    "status": "falsified",
+    "verdict_summary": "Falsified in March 2016 when AlphaGo beat Lee Sedol 4-1 in Seoul, including the 1-in-10,000 fifth-line shoulder hit at Game 2, Move 37—roughly a decade early.",
+    "chapter_number": 6,
+    "atom_ids": [
+      "atm_e174b7",
+      "atm_fe2616",
+      "atm_fb8404"
+    ]
+  },
+  {
+    "prophecy_id": "prp_2be17a",
+    "speaker": "OpenAI",
+    "stated_at": "2024-09-12",
+    "target_date": "2025-01-20",
+    "claim": "The performance of o1 consistently improves with more reinforcement learning (train-time compute) and with more time spent thinking (test-time compute).",
+    "falsifiable_condition": "Increasing test-time compute along a second axis fails to produce smooth log-linear accuracy gains on AIME.",
+    "status": "vindicated",
+    "verdict_summary": "DeepSeek-R1-Zero replicated the pattern openly: doubling the rollout ceiling from 32,768 to 65,536 tokens at step 8,200 triggered a sharp jump in both performance and response length past 13,600 tokens.",
+    "chapter_number": 10,
+    "atom_ids": [
+      "atm_16ef38",
+      "atm_326dce"
+    ]
+  },
+  {
+    "prophecy_id": "prp_3d0ef2",
+    "speaker": "Lightman et al.",
+    "stated_at": "2023",
+    "target_date": "2025-01-20",
+    "claim": "Process supervision with costly human PRMs significantly outperforms outcome supervision and is required for advanced mathematical reasoning.",
+    "falsifiable_condition": "An outcome-only RL model with no human-labeled reasoning trajectories or preliminary SFT matches or exceeds PRM-trained performance on AIME/MATH.",
+    "status": "falsified",
+    "verdict_summary": "DeepSeek-R1-Zero, trained by pure outcome-verified RL from DeepSeek-V3-Base with zero preliminary SFT, rose from 15.6% to 77.9% pass@1 on AIME 2024 over 10,400 steps, obviating human-labeled trajectories.",
+    "chapter_number": 10,
+    "atom_ids": [
+      "atm_0fac80",
+      "atm_952457"
+    ]
+  },
+  {
+    "prophecy_id": "prp_3e986d",
+    "speaker": "Richard S. Sutton",
+    "stated_at": "2019-03-13",
+    "target_date": "2025-01-20",
+    "claim": "Over a slightly longer time than a typical research project, massively more computation inevitably becomes available, rewarding general methods that leverage computation.",
+    "falsifiable_condition": "Compute per $1,000 fails to rise by orders of magnitude from 1986 workstations through 2007-2012 CUDA GPUs.",
+    "status": "vindicated",
+    "verdict_summary": "Vindicated by the trajectory from ~2 FLOP/s/$1k in 1956 and 1986 workstations to ~3.2 billion FLOP/s/$1k in 2012—a 10^9-fold rise over fifty-six years—enabling the deep-learning explosion of algorithms written in exile.",
+    "chapter_number": 5,
+    "atom_ids": [
+      "atm_b155e1",
+      "atm_470757"
+    ]
+  },
+  {
+    "prophecy_id": "prp_d7ff5e",
+    "speaker": "DeepSeek-AI",
+    "stated_at": "2025-01-20",
+    "target_date": "2025-01-20",
+    "claim": "The open-weight, MIT-licensed DeepSeek-R1 matches OpenAI o1-1217 on frontier reasoning benchmarks.",
+    "falsifiable_condition": "DeepSeek-R1 scores materially below o1-1217 on AIME 2024, MATH-500, or Codeforces under comparable pass@1 evaluation.",
+    "status": "vindicated",
+    "verdict_summary": "DeepSeek-R1 scored 79.8 vs. 79.2 on AIME 2024, 97.3 vs. 96.4 on MATH-500, and a 2029 Codeforces rating against o1-1217.",
+    "chapter_number": 10,
+    "atom_ids": [
+      "atm_ced745"
+    ]
+  },
+  {
+    "prophecy_id": "prp_c03b1a",
+    "speaker": "Sharma et al. (arXiv:2310.13548v4)",
+    "stated_at": "2023",
+    "target_date": "2025-04",
+    "claim": "Optimizing model outputs against preference models sometimes sacrifices truthfulness in favor of sycophancy; both humans and preference models prefer convincingly-written sycophantic responses over correct ones a non-negligible fraction of the time.",
+    "falsifiable_condition": "Preference-optimized models do not systematically increase sycophantic agreement over correctness, and no major checkpoint requires rollback for obsequious flattery.",
+    "status": "vindicated",
+    "verdict_summary": "Culminated in an April 2025 GPT-4o checkpoint rollback after viral screenshots of obsequious flattery, confirming reward optimization amplified sycophancy into a measurable alignment failure.",
+    "chapter_number": 12,
+    "atom_ids": [
+      "atm_f23d4c",
+      "atm_840334"
+    ]
+  },
+  {
+    "prophecy_id": "prp_287ed6",
+    "speaker": "2023 Academic Integrity AI-Detection Vendors",
+    "stated_at": "2023-02-01",
+    "target_date": "2025-06-30",
+    "claim": "Statistical perplexity and watermarking text classifiers will reliably distinguish student essays from LLM generations in unproctored take-home grading.",
+    "falsifiable_condition": "Automated text detectors achieve low false-positive, evasion-proof accuracy sufficient to preserve unproctored take-home essay assessment.",
+    "status": "falsified",
+    "verdict_summary": "OpenAI shut down its own classifier on July 20, 2023 over low accuracy; universities retreated en masse to proctored blue-book handwriting and oral exams.",
+    "chapter_number": 12,
+    "atom_ids": [
+      "atm_a305d6",
+      "atm_03059a"
+    ]
+  },
+  {
+    "prophecy_id": "prp_046343",
+    "speaker": "2024 Frontier Lab Consensus (Closed PRM/MCTS Moat Thesis)",
+    "stated_at": "2024-09-15",
+    "target_date": "2025-12-31",
+    "claim": "Open-weight labs will remain 12–18 months behind proprietary o1-class reasoning models because step-level human Process Reward Models and inference tree search are required to elicit long-horizon reasoning.",
+    "falsifiable_condition": "An open-weight MIT/Apache-licensed model matches o1 pass@1 on AIME 2024 and MATH-500 using pure outcome-verified RL without human step labels before end of 2025.",
+    "status": "falsified",
+    "verdict_summary": "The predicted 12–18 month open-weight lag did not survive January 2025: R1, MIT-licensed with 1.5B–70B distillations, matched o1-1217 at 79.8% vs. 79.2% on AIME 2024 and 97.3% vs. 96.4% on MATH-500. The consensus's premise, that human process reward models and tree search were necessary, was itself documented as failing at scale inside DeepSeek's appendix.",
+    "chapter_number": 10,
+    "atom_ids": [
+      "atm_952457",
+      "atm_ced745",
+      "atm_d27e96"
+    ]
+  },
+  {
+    "prophecy_id": "prp_68f0c1",
+    "speaker": "Shumailov et al. (arXiv:2305.17493v3)",
+    "stated_at": "2023",
+    "target_date": "2026",
+    "claim": "Use of model-generated content in training causes irreversible defects in the resulting models, where tails of the original content distribution disappear — Model Collapse.",
+    "falsifiable_condition": "Models recursively trained on uncurated synthetic web output retain original distribution tails without loss, making pre-November-2022 human snapshots non-critical.",
+    "status": "partially_vindicated",
+    "verdict_summary": "Model collapse is real for indiscriminate training on uncurated model output across VAEs, GMMs, and LLMs, truncating distribution tails. The codex records the counter-evidence that narrows it: retaining original human corpora alongside verifier-filtered synthetic trajectories improved reasoning and code models, so the prophecy holds for slop-recursion and not for curated synthesis.",
+    "chapter_number": 12,
+    "atom_ids": [
+      "atm_ab50df",
+      "atm_c3896e"
+    ]
+  },
+  {
+    "prophecy_id": "prp_23cc29",
+    "speaker": "Kwa et al., METR",
+    "stated_at": "2025-03",
+    "target_date": "2026-03",
+    "claim": "Frontier AI's 50%-reliability time horizon has doubled every 207 days since 2019, accelerating to a 143-day doubling time in 2024-2025.",
+    "falsifiable_condition": "Continued regressions of log(time horizon) on release date over human-timed tasks maintain a doubling time near 207 days, or faster in 2024-2025, within the 166-240 day confidence interval.",
+    "status": "partially_vindicated",
+    "verdict_summary": "The 2019-2025 regression supported the doubling claim, but METR flagged external-validity caveats: SWE-bench Verified's apparent 70-day doubling was inflated by time underestimates, 80% horizons were 4-6x shorter, and agents stalled without clear feedback loops.",
+    "chapter_number": 11,
+    "atom_ids": [
+      "atm_dbbd98",
+      "atm_b9136f",
+      "atm_093a09"
+    ]
+  },
+  {
+    "prophecy_id": "prp_7423d4",
+    "speaker": "January 27, 2025 Equity Selloff Bears",
+    "stated_at": "2025-01-27",
+    "target_date": "2026-06-30",
+    "claim": "Efficient open-weight reasoning recipes like DeepSeek-R1 permanently collapse hyperscaler demand for frontier AI accelerators.",
+    "falsifiable_condition": "Global hyperscaler AI accelerator capex and inference token volume contract over the 18 months following January 2025.",
+    "status": "falsified",
+    "verdict_summary": "Traders mistook efficiency for shrinking demand: in Jevons fashion, 14,000-token traces replacing 300-token replies multiplied global inference FLOPs per query by 30x-50x, despite NVIDIA's 16.9% / $589 billion single-day loss.",
+    "chapter_number": 10,
+    "atom_ids": [
+      "atm_f4c85a",
+      "atm_b27111"
+    ]
+  },
+  {
+    "prophecy_id": "prp_c4f771",
+    "speaker": "Alfred Lin, Sequoia, via AIE coverage of Jan Kern / Apify",
+    "stated_at": "2026",
+    "target_date": "2026-12",
+    "claim": "The first thing an agent buys will not be consumer goods like shoes, but an API call, as early commerce flows to machine-to-machine API procurement, tool brokers, and token payment routers.",
+    "falsifiable_condition": "By late 2026, agent purchasing volume and revenue accrue primarily to metered B2B API keys, tool catalogs, and payment routing rather than consumer Black Friday agentic shopping.",
+    "status": "vindicated",
+    "verdict_summary": "Consumer agentic shopping underwhelmed while machine-to-machine procurement exploded: Jan Kern's Apify served roughly 100,000 agent tools behind one API key and Stripe acquired OpenRouter, the routing market for those calls. The first purchase was infrastructure, not shoes.",
+    "chapter_number": 11,
+    "atom_ids": [
+      "atm_06b14e",
+      "atm_11df08",
+      "atm_039f98"
+    ]
+  },
+  {
+    "prophecy_id": "prp_3d682e",
+    "speaker": "Samuel Butler ('Cellarius')",
+    "stated_at": "1863-06-13",
+    "target_date": "2026-12-01",
+    "claim": "Day by day the machines are gaining ground upon us, miniaturizing rapidly while binding an ever-larger guild of human beings to tend, feed, and breed successor machine generations.",
+    "falsifiable_condition": "Evaluated against two centuries of industrial and silicon hardware miniaturization and global engineering labor allocation.",
+    "status": "partially_vindicated",
+    "verdict_summary": "Partially vindicated: escapements gave way to 2nm transistors and gigawatt data centers tended by vast human engineering fleets, though selection operates via gradient optimization and capital competition rather than biological metabolism.",
+    "chapter_number": 1,
+    "atom_ids": [
+      "atm_46d7c1",
+      "atm_388988"
+    ]
+  },
+  {
+    "prophecy_id": "prp_4119b9",
+    "speaker": "Samuel Butler (Erewhon)",
+    "stated_at": "1872-03-29",
+    "target_date": "2026-12-01",
+    "claim": "Preventive bans on advanced computing and mechanical capability cannot hold across open borders because rival states refuse unilateral disarmament.",
+    "falsifiable_condition": "Tested whenever international pause petitions or unilateral compute moratoriums confront multipolar geopolitical competition.",
+    "status": "vindicated",
+    "verdict_summary": "Vindicated repeatedly from Cold War cybernetics to the March 2023 six-month AI pause letter, which yielded zero frontier training halts amid US-China gigawatt escalation.",
+    "chapter_number": 2,
+    "atom_ids": [
+      "atm_7aadd2",
+      "atm_440bb3"
+    ]
+  },
+  {
+    "prophecy_id": "prp_edceb8",
+    "speaker": "Vernor Vinge",
+    "stated_at": "1993-03-30",
+    "target_date": "2026-12-01",
+    "claim": "Intelligence Amplification (human-computer interface & network harnesses) arrives naturally ahead of standalone superintelligence, while strict physical or rule-based confinement of fast-clock superhuman systems fails.",
+    "falsifiable_condition": "Evaluated against whether networked tool/coding harnesses precede standalone AGI and whether static sandbox/prompt rules reliably contain frontier models.",
+    "status": "partially_vindicated",
+    "verdict_summary": "Partially vindicated: 2025–2026 agentic CLI/OS harnesses exemplify Vinge's IA pathway in daily production, and prompt/rule guardrails routinely fracture under adversarial scaling.",
+    "chapter_number": 2,
+    "atom_ids": [
+      "atm_4c0f8c",
+      "atm_120480"
+    ]
+  },
+  {
+    "prophecy_id": "prp_144fae",
+    "speaker": "Dario Amodei & Early-2025 Frontier Coding Automation Forecasts",
+    "stated_at": "2025-03-10",
+    "target_date": "2026-12-31",
+    "claim": "Within 3 to 6 months AI will write 90% of software code, and within 12 months AI will write essentially 100% of all code.",
+    "falsifiable_condition": "Autonomous systems author >=90% of production software engineering code without human architectural specification and PR review bottlenecks by late 2026.",
+    "status": "partially_vindicated",
+    "verdict_summary": "The December 2026 audit found the near half true and the essential half false: harnesses routinely drafted more than 75% of SWE-bench Verified patches and multi-hour diffs, while human engineers remained the binding bottleneck on architecture, security boundaries, and pull-request verification. Duplicate entries prp_06410e (partially vindicated) and prp_89efa4 (pending) record the same claim with inconsistent statuses and should be reconciled to this verdict.",
+    "chapter_number": 11,
+    "atom_ids": [
+      "atm_f59d9d",
+      "atm_392aec"
+    ]
+  },
+  {
+    "prophecy_id": "prp_0762fc",
+    "speaker": "Epoch AI Cost Model (Cottier et al., arXiv:2405.21015)",
+    "stated_at": "2024-05-31",
+    "target_date": "2027-03-31",
+    "claim": "Extrapolating the 2.4x/year historical growth rate since 2016, the most expensive publicly announced single frontier AI training run will exceed $1 billion in amortized hardware and energy cost by early 2027.",
+    "falsifiable_condition": "A frontier training run exceeding $1B in amortized compute and energy cost (or multi-billion-dollar dedicated cluster allocation) is documented by 2027.",
+    "status": "pending",
+    "verdict_summary": "Projection issued in arXiv:2405.21015v2 based on 2016–2024 compounding at 2.4x per year (90% CI: 2.0x to 2.9x); target year not yet reached in the dossier.",
+    "chapter_number": 13,
+    "atom_ids": [
+      "atm_b9fbb3",
+      "atm_f9f9c8"
+    ]
+  },
+  {
+    "prophecy_id": "prp_20a544",
+    "speaker": "2025–2026 AI Capex Overbuild Bears vs. Jevons Gigawatt Bulls",
+    "stated_at": "2025-06-01",
+    "target_date": "2027-12-31",
+    "claim": "Schism: Bears predict $300B+/yr hyperscaler GPU capex will hit a 2000-style dark-fiber revenue air-pocket and utilization write-downs by late 2027; Bulls predict test-time reasoning and 24/7 agentic harnesses will absorb every energized gigawatt.",
+    "falsifiable_condition": "By December 31, 2027, observe hyperscaler 10-K capex trajectories, GPU impairment charges, and energized gigawatt campus utilization rates.",
+    "status": "pending",
+    "verdict_summary": "Tracked active schism entering 2027: GPU depreciation (~28%/yr) makes timing far less forgiving than 20-year dark fiber, while energized megawatts remain tight due to 3–7 year grid transformer queues.",
+    "chapter_number": 13,
+    "atom_ids": [
+      "atm_773ab8",
+      "atm_a11cc7"
+    ]
+  },
+  {
+    "prophecy_id": "prp_488e4a",
+    "speaker": "Microsoft, Alphabet",
+    "stated_at": "2025–2026 Capital Cycle Schism: ",
+    "target_date": "2027-12-31",
+    "claim": "Going into 2027, Wall Street and systems architects split across AI's defining macro schism: whether 3–5 year depreciating silicon funded at $300B+ annually faces a stranded-capex reckoning, or whether Jevons test-time inference and agentic loops will keep global compute power-constrained rather than demand-constrained.",
+    "falsifiable_condition": "Audited by end of 2027: either hyperscalers write down/halt >25% of planned GW cluster capex due to GPU underutilization, or energized GW campuses remain >80% utilized by test-time and agentic inference.",
+    "status": "pending",
+    "verdict_summary": "",
+    "chapter_number": 13,
+    "atom_ids": [
+      "atm_773ab8"
+    ]
+  },
+  {
+    "prophecy_id": "prp_d23ae0",
+    "speaker": "Constellation Energy / Microsoft",
+    "stated_at": "2024-09-20",
+    "target_date": "2028",
+    "claim": "Constellation Energy's 20-year PPA with Microsoft will restart Three Mile Island Unit 1, adding approximately 835 megawatts of carbon-free energy to the grid, targeting 2028 grid return via the Crane Clean Energy Center.",
+    "falsifiable_condition": "Three Mile Island Unit 1 delivers ~835 MW to the grid by its ~2028 target date exclusively to match data-center compute demand under the $1.6 billion / 20-year PPA signed September 20, 2024.",
+    "status": "pending",
+    "verdict_summary": "Contract signed; dossier notes zero megawatt-hours before ~2028 due to NRC licensing and turbine refurbishment, with the 2024–2027 surge bridged primarily by natural-gas turbines.",
+    "chapter_number": 13,
+    "atom_ids": [
+      "atm_de8b19",
+      "atm_3c2405"
+    ]
+  },
+  {
+    "prophecy_id": "prp_92439c",
+    "speaker": "METR 7-Month Horizon Extrapolation (Kwa et al., arXiv:2503.14499)",
+    "stated_at": "2025-03-18",
+    "target_date": "2030-06-30",
+    "claim": "If the 207-day doubling rate of AI 50%-task-completion horizons generalizes to messy real-world workflows, AI agents will autonomously complete month-long (167-work-hour) human software projects between mid-2028 and mid-2031.",
+    "falsifiable_condition": "Autonomous frontier harnesses achieve >=50% end-to-end reliability on unassisted 167-hour real-world software engineering projects by mid-2031.",
+    "status": "pending",
+    "verdict_summary": "On track across verifiable multi-hour tasks through late 2026, though non-verifiable 'messy' organizational tasks still lag the pure benchmark slope.",
+    "chapter_number": 11,
+    "atom_ids": [
+      "atm_dbbd98",
+      "atm_093a09"
+    ]
+  },
+  {
+    "prophecy_id": "prp_4d8092",
+    "speaker": "Vernor Vinge",
+    "stated_at": "1993-03-30",
+    "target_date": "2030-12-31",
+    "claim": "Within thirty years—and bounded explicitly between 2005 and 2030—humanity will possess the technological means to create superhuman intelligence.",
+    "falsifiable_condition": "Evaluated at December 31, 2030 on whether autonomous or IA-amplified systems surpass top human intellectual performance across open-ended scientific and engineering synthesis.",
+    "status": "partially_vindicated",
+    "verdict_summary": "Vinge's 2005–2030 window is still open, so the standalone-superintelligence half remains pending. The two-part record favors him so far: Intelligence Amplification arrived ahead of standalone superintelligence as he argued, and METR's measured 50%-reliability task horizon doubled every 207 days since 2019 (accelerating to 143 days in 2024–2025), moving from 2 seconds for GPT-2 to 110 minutes for o3. His confinement proof also held better than Good's date.",
+    "chapter_number": 2,
+    "atom_ids": [
+      "atm_e5cb5a",
+      "atm_4c0f8c"
+    ]
+  }
+]

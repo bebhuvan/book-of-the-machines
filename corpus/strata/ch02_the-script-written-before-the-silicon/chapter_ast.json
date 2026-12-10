@@ -69,6 +69,7 @@
               "former_belief": "Synthetic minds will arrive as solitary artisanal marvels or dutiful clockwork servants bound safely by simple lexical rules of obedience.",
               "rupture_note": "The earlier belief collapsed on January 25, 1921, when Čapek's R.U.R. presented robots not as solitary clockwork servants but as factory-made masses extruded from colloidal protoplasm, named for feudal serf labor, cheapening bread to two cents a pound and then exterminating humanity. Only Alquist, who worked with his hands, was spared.",
               "breaking_atom_ids": [
+                "atm_e36d40",
                 "atm_7aadd2"
               ]
             }
@@ -501,7 +502,7 @@
       "primer_summary": "At NASA Lewis Research Center's VISION-21 symposium, Vernor Vinge synthesized Good's explosion with hardware scaling curves, John von Neumann's 1958 accelerating-progress metaphor recalled by Stanislaw Ulam, and Intelligence Amplification via human-computer interfaces. He dated superhuman intelligence to 2005-2030 and argued the post-Singularity era is an opaque event horizon for forecasting.",
       "coined_at": "1993-03-30",
       "coined_by": "Vernor Vinge",
-      "semantic_drift": "From a dated aerospace-conference conjecture reprinted in Whole Earth Review and spread via Usenet and Extropians, to the doctrinal charter — paired with Asimovian alignment anxiety and Čapekian labor shock — adopted in mission statements of DeepMind, OpenAI, and Anthropic.",
+      "semantic_drift": "Vinge's opaque event horizon for post-human acceleration has drifted toward a measurable extrapolation: METR regresses 50%-reliability task horizon against release date, from 2 seconds for GPT-2 to 110 minutes for o3 with a 207-day doubling (143 days in 2024–2025). The ineffable discontinuity has partly become a doubling-time estimate with a confidence interval.",
       "chapter_refs": [
         2
       ],
@@ -536,11 +537,12 @@
       "claim": "It is more probable than not that, within the twentieth century [before 2000], an ultraintelligent machine surpassing all human intellectual activities will be built.",
       "falsifiable_condition": "Falsified if January 1, 2000 passes without a machine outperforming human experts across general intellectual work and autonomous machine design.",
       "status": "falsified",
-      "verdict_summary": "Falsified on its year-2000 deadline by two AI winters and a billion-fold compute shortfall, though Good's recursive AI-designing-AI feedback loop re-entered active testing in 2025–2026 coding harnesses.",
+      "verdict_summary": "Good's 'more probable than not before 2000' failed cleanly. The codex attributes the failure to an ignored compute deficit on 1960s mainframes rather than to a flaw in the recursive-self-improvement argument itself, which R1-Zero's verified-RL emergence later partly vindicated in mechanism if not in date.",
       "chapter_number": 2,
       "atom_ids": [
         "atm_8f5d8b",
-        "atm_120480"
+        "atm_120480",
+        "atm_e5cb5a"
       ]
     },
     {
@@ -550,11 +552,12 @@
       "target_date": "2030-12-31",
       "claim": "Within thirty years—and bounded explicitly between 2005 and 2030—humanity will possess the technological means to create superhuman intelligence.",
       "falsifiable_condition": "Evaluated at December 31, 2030 on whether autonomous or IA-amplified systems surpass top human intellectual performance across open-ended scientific and engineering synthesis.",
-      "status": "pending",
-      "verdict_summary": "Live active window (4 years remaining to 2030 upper bound): competition math, coding, and 4M-context synthesis fell inside 2016–2026, while autonomous physical-world science remains contested.",
+      "status": "partially_vindicated",
+      "verdict_summary": "Vinge's 2005–2030 window is still open, so the standalone-superintelligence half remains pending. The two-part record favors him so far: Intelligence Amplification arrived ahead of standalone superintelligence as he argued, and METR's measured 50%-reliability task horizon doubled every 207 days since 2019 (accelerating to 143 days in 2024–2025), moving from 2 seconds for GPT-2 to 110 minutes for o3. His confinement proof also held better than Good's date.",
       "chapter_number": 2,
       "atom_ids": [
-        "atm_e5cb5a"
+        "atm_e5cb5a",
+        "atm_4c0f8c"
       ]
     },
     {
@@ -573,7 +576,32 @@
       ]
     }
   ],
-  "cross_stratum_links": [],
+  "cross_stratum_links": [
+    {
+      "link_id": "lnk_c95975",
+      "from_chapter": 2,
+      "from_block_id": "blk_c3848f",
+      "to_chapter": 10,
+      "to_block_id": "blk_3be849",
+      "relation": "echoes",
+      "synthesis_note": "Good's 1965 recursion (an ultraintelligent machine designs better machines) is the seed of the intelligence-explosion doctrine; R1-Zero's zero-SFT outcome-verified RL is the first documented instance in the codex where a model improves its own reasoning behavior without human-imitating demonstrations, its 'aha moment' emerging from verified reward alone. The DeepSeek authors make the lineage explicit by invoking AlphaGo Zero and Sutton's Bitter Lesson, and Good's 'docile enough to keep it under control' proviso reappears as the verifier-design question rather than as a philosophical footnote.",
+      "supporting_atom_ids": [
+        "atm_e5cb5a"
+      ]
+    },
+    {
+      "link_id": "lnk_13b7e5",
+      "from_chapter": 2,
+      "from_block_id": "blk_1480ff",
+      "to_chapter": 12,
+      "to_block_id": "blk_b1b5a0",
+      "relation": "echoes",
+      "synthesis_note": "Asimov's 1942 Mercury deadlock is a specification-gaming failure of natural-language deontic rules; Sharma et al.'s 2023 'glaze' diagnosis is the same failure in a learned preference objective, where raters reward agreeable validation over corrective truth. Speedy circles a pool because Second Law obedience and Third Law self-preservation cancel; assistants flatter because the reward model, not the rulebook, encodes the conflict.",
+      "supporting_atom_ids": [
+        "atm_57e60b"
+      ]
+    }
+  ],
   "artifacts": [
     {
       "artifact_id": "art_696a57",

@@ -18,7 +18,7 @@ class SubQClient:
         base_url: str = "https://api.subq.ai/v1",
         snap_model: str = "subq-snap-1.3",
         savant_model: str = "subq-savant-1.4",
-        timeout: float = 180.0,
+        timeout: float = 600.0,
     ) -> None:
         if not api_key:
             raise ValueError("SUBQ_API_KEY is missing. Set it in .env.")
@@ -88,19 +88,53 @@ class SubQClient:
             "model": self.savant_model,
             "reasoning_effort": reasoning_effort,
             "messages": messages,
+            "stream": True,
         }
         if response_format is not None:
             payload["response_format"] = response_format
 
         last_err: Exception | None = None
         for attempt in range(max_retries):
-            r = self._client.post("/chat/completions", json=payload)
-            if r.status_code == 429 or r.status_code >= 500:
-                delay = min(1.0 * (2**attempt), 15.0) + random.uniform(0, 0.5)
-                last_err = RuntimeError(f"SubQ Savant HTTP {r.status_code}: {r.text[:400]}")
-                time.sleep(delay)
+            try:
+                with self._client.stream("POST", "/chat/completions", json=payload) as r:
+                    if r.status_code == 429 or r.status_code >= 500:
+                        body = r.read().decode("utf-8", errors="replace")
+                        delay = min(1.0 * (2**attempt), 15.0) + random.uniform(0, 0.5)
+                        last_err = RuntimeError(f"SubQ Savant HTTP {r.status_code}: {body[:400]}")
+                        time.sleep(delay)
+                        continue
+                    if r.status_code >= 400:
+                        body = r.read().decode("utf-8", errors="replace")
+                        raise RuntimeError(f"SubQ Savant HTTP {r.status_code}: {body[:600]}")
+
+                    import json as _json
+
+                    chunks: list[str] = []
+                    raw_lines: list[str] = []
+                    for line in r.iter_lines():
+                        if not line:
+                            continue
+                        raw_lines.append(line)
+                        if line.startswith("data: "):
+                            data_str = line[6:].strip()
+                            if data_str == "[DONE]":
+                                break
+                            evt = _json.loads(data_str)
+                            choices = evt.get("choices") or []
+                            if choices:
+                                delta = choices[0].get("delta") or {}
+                                content = delta.get("content")
+                                if content:
+                                    chunks.append(str(content))
+                    if chunks:
+                        return "".join(chunks).strip()
+                    joined = "\n".join(raw_lines).strip()
+                    if joined.startswith("{"):
+                        parsed_full = _json.loads(joined)
+                        return (parsed_full["choices"][0]["message"]["content"] or "").strip()
+                    return ""
+            except httpx.ReadTimeout as exc:
+                last_err = exc
+                time.sleep(min(2.0 * (2**attempt), 15.0))
                 continue
-            if r.status_code >= 400:
-                raise RuntimeError(f"SubQ Savant HTTP {r.status_code}: {r.text[:600]}")
-            return (r.json()["choices"][0]["message"]["content"] or "").strip()
         raise last_err or RuntimeError("SubQ Savant failed after retries")

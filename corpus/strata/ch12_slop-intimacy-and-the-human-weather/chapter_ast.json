@@ -565,21 +565,6 @@
   ],
   "prophecies": [
     {
-      "prophecy_id": "prp_e465c8",
-      "speaker": "Spring 2023 Enterprise & Media 'Prompt Engineer' Boom",
-      "stated_at": "2023-04-15",
-      "target_date": "2025-12-31",
-      "claim": "Standalone 'Prompt Engineering' ($250k–$335k salaries crafting natural-language prompt phrasing) will become a permanent mass white-collar profession.",
-      "falsifiable_condition": "Standalone non-coding 'Prompt Engineer' job postings expand as a share of technical hiring through 2025–2026.",
-      "status": "falsified",
-      "verdict_summary": "Collapsed within 24 months: reasoning models eliminated fragile phrasing tricks, and hiring consolidated around software/context/harness engineering.",
-      "chapter_number": 12,
-      "atom_ids": [
-        "atm_bc7d27",
-        "atm_24e509"
-      ]
-    },
-    {
       "prophecy_id": "prp_287ed6",
       "speaker": "2023 Academic Integrity AI-Detection Vendors",
       "stated_at": "2023-02-01",
@@ -632,7 +617,7 @@
       "claim": "Use of model-generated content in training causes irreversible defects in the resulting models, where tails of the original content distribution disappear — Model Collapse.",
       "falsifiable_condition": "Models recursively trained on uncurated synthetic web output retain original distribution tails without loss, making pre-November-2022 human snapshots non-critical.",
       "status": "partially_vindicated",
-      "verdict_summary": "Vindicated for indiscriminate uncurated recursion, but molted/qualified: accumulation plus deterministic verifier filtering avoids tail collapse and can improve reasoning/code models.",
+      "verdict_summary": "Model collapse is real for indiscriminate training on uncurated model output across VAEs, GMMs, and LLMs, truncating distribution tails. The codex records the counter-evidence that narrows it: retaining original human corpora alongside verifier-filtered synthetic trajectories improved reasoning and code models, so the prophecy holds for slop-recursion and not for curated synthesis.",
       "chapter_number": 12,
       "atom_ids": [
         "atm_ab50df",
@@ -661,7 +646,7 @@
       "from_chapter": 12,
       "from_block_id": "blk_591605",
       "to_chapter": 3,
-      "to_block_id": "",
+      "to_block_id": "blk_fda044",
       "relation": "echoes",
       "synthesis_note": "2024–2026 companion-app emotional dependency industrialized at massive scale the anthropomorphic projection Joseph Weizenbaum first witnessed around ELIZA in Stratum I.",
       "supporting_atom_ids": [

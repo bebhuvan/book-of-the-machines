@@ -94,11 +94,14 @@
           ],
           "fossils": [
             {
-              "superseded_edition": "2024.03",
+              "superseded_edition": "2024.03 · Stateless Prompt-Chain Agent Assumption",
               "former_belief": "Early agent builders assumed autonomy meant chaining stateless prompt templates and vector-database RAG pipelines inside web wrappers—before SWE-bench's 1.96% collapse and 2025–2026 CLI harnesses proved that persistent OS sandboxes, compiler/test verifiers, and multi-million-token state loops were the true organism.",
-              "rupture_note": "The earlier belief fell when SWE-bench showed non-interactive RAG baselines resolving only 1.96% with Claude 2 and 1.31% with GPT-4-turbo, while Yang et al.'s stateful ACI—bash navigation, lint-guarded editing, and live tests—raised pass@1 more than sixfold to 12.5% with the same model, proving the interactive harness, not stateless prompt chaining, carried the capability.",
+              "rupture_note": "SWE-bench's 2,294 real issues across repositories averaging 3,010 files and 438,000 lines resolved only 1.96% with Claude 2 and 1.31% with GPT-4-turbo under non-interactive RAG. Yang et al.'s stateful Agent-Computer Interface, using the same model with bash navigation, lint-guarded editing, and live tests, raised pass@1 more than sixfold to 12.5%; BM25 retrieval had missed every ground-truth file in nearly half of 27k-token windows. METR's reliability breakdown adds the surviving constraint: an 80%-success horizon shrinks 4x–6x without deterministic compiler and test gates.",
               "breaking_atom_ids": [
-                "atm_941107"
+                "atm_941107",
+                "atm_ca3206",
+                "atm_949173",
+                "atm_b9136f"
               ]
             }
           ],
@@ -496,7 +499,7 @@
       "primer_summary": "An open standard introduced in November 2024 that replaced N×M custom tool integrations with a uniform client-server protocol exposing local filesystems, databases, browsers, and SaaS APIs to any agentic harness.",
       "coined_at": "November 25, 2024",
       "coined_by": "Anthropic",
-      "semantic_drift": "Grew from a desktop assistant connector into the de facto USB-C port for machine-to-machine API commerce across 100,000+ hosted endpoints by 2026.",
+      "semantic_drift": "Introduced in November 2024 as a uniform client-server spec to replace N×M custom tool integrations, it has become the connective substrate of terminal-native agent organisms coupling million-to-four-million-token planners to parallel worker fleets in OS sandboxes. The codex currently carries this term twice (model-context-protocol and model-context-protocol-mcp), a duplication that should be merged.",
       "chapter_refs": [
         11
       ],
@@ -600,7 +603,7 @@
       "claim": "Within 3 to 6 months AI will write 90% of software code, and within 12 months AI will write essentially 100% of all code.",
       "falsifiable_condition": "Autonomous systems author >=90% of production software engineering code without human architectural specification and PR review bottlenecks by late 2026.",
       "status": "partially_vindicated",
-      "verdict_summary": "Audited in Dec 2026: multi-hour harnesses draft a majority of candidate boilerplate and feature diffs in AI-native teams, but '100% code automation' missed the binding human bottleneck in specification, messy unverified environments, and diff auditing.",
+      "verdict_summary": "The December 2026 audit found the near half true and the essential half false: harnesses routinely drafted more than 75% of SWE-bench Verified patches and multi-hour diffs, while human engineers remained the binding bottleneck on architecture, security boundaries, and pull-request verification. Duplicate entries prp_06410e (partially vindicated) and prp_89efa4 (pending) record the same claim with inconsistent statuses and should be reconciled to this verdict.",
       "chapter_number": 11,
       "atom_ids": [
         "atm_f59d9d",
@@ -620,21 +623,6 @@
       "atom_ids": [
         "atm_dbbd98",
         "atm_093a09"
-      ]
-    },
-    {
-      "prophecy_id": "prp_06410e",
-      "speaker": "Frontier executive, CFR CEO Speaker Series",
-      "stated_at": "2025-03-10",
-      "target_date": "2026-03-10",
-      "claim": "AI will be writing 90% of code in three to six months, and in 12 months essentially all code.",
-      "falsifiable_condition": "By September 2025 to March 2026, verifiably at least 90%, then essentially 100%, of production software code is autonomously written by AI.",
-      "status": "partially_vindicated",
-      "verdict_summary": "By December 2026 harnesses routinely drafted >75% of SWE-bench Verified patches and multi-hour diffs, but human engineers remained the binding bottleneck on architecture, security boundaries, and PR verification; generating 90% of candidate lines was not automating 90% of software engineering.",
-      "chapter_number": 11,
-      "atom_ids": [
-        "atm_f59d9d",
-        "atm_392aec"
       ]
     },
     {
@@ -661,26 +649,12 @@
       "claim": "The first thing an agent buys will not be consumer goods like shoes, but an API call, as early commerce flows to machine-to-machine API procurement, tool brokers, and token payment routers.",
       "falsifiable_condition": "By late 2026, agent purchasing volume and revenue accrue primarily to metered B2B API keys, tool catalogs, and payment routing rather than consumer Black Friday agentic shopping.",
       "status": "vindicated",
-      "verdict_summary": "Consumer agentic shopping underwhelmed while machine-to-machine procurement exploded, exemplified by Apify serving ~100,000 agent tools behind one API key and Stripe's acquisition of OpenRouter, paralleling 1995 internet revenue accruing first to rails and infrastructure.",
+      "verdict_summary": "Consumer agentic shopping underwhelmed while machine-to-machine procurement exploded: Jan Kern's Apify served roughly 100,000 agent tools behind one API key and Stripe acquired OpenRouter, the routing market for those calls. The first purchase was infrastructure, not shoes.",
       "chapter_number": 11,
       "atom_ids": [
         "atm_06b14e",
         "atm_11df08",
         "atm_039f98"
-      ]
-    },
-    {
-      "prophecy_id": "prp_89efa4",
-      "speaker": "Dario Amodei, Anthropic",
-      "stated_at": "CFR CEO Speaker Series (Mar 10, ",
-      "target_date": "2026-03-10",
-      "claim": "In March 2025, frontier executives predicted AI would autonomously write 90%–100% of software code within 6 to 12 months; by December 2026, harnesses routinely drafted >75% of SWE-bench Verified patches and multi-hour diffs, yet human engineers remained the binding bottleneck on architecture, security boundaries, and PR verification.",
-      "falsifiable_condition": "90% to 100% of production software engineering code across industry is written autonomously without human architectural authoring or review bottlenecks by March–December 2026.",
-      "status": "pending",
-      "verdict_summary": "",
-      "chapter_number": 11,
-      "atom_ids": [
-        "atm_f59d9d"
       ]
     }
   ],
@@ -690,7 +664,7 @@
       "from_chapter": 11,
       "from_block_id": "blk_587244",
       "to_chapter": 10,
-      "to_block_id": "",
+      "to_block_id": "blk_3be849",
       "relation": "lineage",
       "synthesis_note": "Verifiable test-time RL from Ch. 10 supplied the self-correcting planning policies that enabled Ch. 11's multi-hour POSIX/MCP harnesses to recover from tool errors instead of looping.",
       "supporting_atom_ids": [

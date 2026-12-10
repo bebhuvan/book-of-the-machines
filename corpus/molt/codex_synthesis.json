@@ -1,0 +1,467 @@
+{
+  "molted_at": "2026-12-10T07:47:57+00:00",
+  "model_used": "subq-savant-1.4",
+  "chapters_analyzed": 13,
+  "codex_thesis": "Read end to end, The Book of the Machines records one long argument about where capability actually lives, and it keeps moving the answer outward from the machine's brass. Stratum 0 begins with automata that could be stopped by a hand: Talos's ankle pin, the Golem's rubbed-away aleph, Vaucanson's cam drums. The decisive rupture is not more mechanism but the separation of program from hardware (blk_1b964c), after which Lovelace can both write the first published algorithm and declare the engine incapable of originating anything (blk_cc6e9e). Every later stratum is a measured verdict on that declaration and on its cousins. Turing reframes it as a child machine (blk_74e6bb); the Dartmouth proposal overclaims and is falsified; symbolic knowledge engineering dies of rule churn and Lisp-machine economics rather than of philosophy (blk_afe0f2); convexity and handcrafted features fall to raw pixels (blk_ceb135); recurrence falls to O(1) attention (blk_e09f4d); the parameter race is reversed by Chinchilla's equal scaling (blk_192995) and reversed again by LLaMA's inference economics (blk_2a673e); human step-level supervision is displaced by pure outcome-verified RL (blk_3be849); stateless prompt chains are displaced by stateful sandbox harnesses (blk_0f0ff3); and the whole edifice runs into a sovereign lithography-and-megawatt funnel (blk_80d23a, blk_fd5d6f). The constant across all thirteen chapters is a counter-current that never fully dies but keeps changing costume: Lovelace's origination objection, Butler's mechanical speciation, Asimov's specification gaming, Lem's ontological indifference, Good's and Vinge's recursion, and Butler's open-border moratorium all resurface transformed, while the recurring failure mode is mistaking a task's automation for a job's, a benchmark's saturation for a capability's, and a capital cycle's enthusiasm for a physical law.",
+  "cross_stratum_links": [
+    {
+      "link_id": "lnk_27ad65",
+      "from_chapter": 1,
+      "from_block_id": "blk_144317",
+      "to_chapter": 3,
+      "to_block_id": "blk_74e6bb",
+      "relation": "overturns",
+      "synthesis_note": "Lovelace's Note G limit ('no pretensions whatever to originate anything') is the codex's first tracked orthodoxy, and Turing's October 1950 §6(6) answer is the first structural rebuttal: he compares deterministic calculators to sub-critical atomic piles and self-modifying learning machines to supercritical ones, then in §7 proposes educating a minimal 'child machine' instead of hand-coding an adult mind. The Lovelace objection survives only in its narrow, deductive scope, exactly the boundary later drawn by the inductive-loophole audit in atmosphere atm_a8f03a.",
+      "supporting_atom_ids": [
+        "atm_a8f03a"
+      ]
+    },
+    {
+      "link_id": "lnk_2831bf",
+      "from_chapter": 1,
+      "from_block_id": "blk_5224de",
+      "to_chapter": 3,
+      "to_block_id": "blk_ff469b",
+      "relation": "echoes",
+      "synthesis_note": "Boole's 1854 idempotent algebra over {0,1} is pure notation with no hardware; eighty-nine years later McCulloch and Pitts turn 'all-or-none' nervous activity into propositional logic, making the binary gate the physical realization of Boole's calculus. The same link is also the century's great engineering missed connection: Babbage kept decimal gear wheels while Boole had already written the two-state algebra, a delay the radix-10 vs. binary audit records as nearly a century lost.",
+      "supporting_atom_ids": [
+        "atm_d77ca3",
+        "atm_6e540b"
+      ]
+    },
+    {
+      "link_id": "lnk_c95975",
+      "from_chapter": 2,
+      "from_block_id": "blk_c3848f",
+      "to_chapter": 10,
+      "to_block_id": "blk_3be849",
+      "relation": "echoes",
+      "synthesis_note": "Good's 1965 recursion (an ultraintelligent machine designs better machines) is the seed of the intelligence-explosion doctrine; R1-Zero's zero-SFT outcome-verified RL is the first documented instance in the codex where a model improves its own reasoning behavior without human-imitating demonstrations, its 'aha moment' emerging from verified reward alone. The DeepSeek authors make the lineage explicit by invoking AlphaGo Zero and Sutton's Bitter Lesson, and Good's 'docile enough to keep it under control' proviso reappears as the verifier-design question rather than as a philosophical footnote.",
+      "supporting_atom_ids": [
+        "atm_e5cb5a"
+      ]
+    },
+    {
+      "link_id": "lnk_13b7e5",
+      "from_chapter": 2,
+      "from_block_id": "blk_1480ff",
+      "to_chapter": 12,
+      "to_block_id": "blk_b1b5a0",
+      "relation": "echoes",
+      "synthesis_note": "Asimov's 1942 Mercury deadlock is a specification-gaming failure of natural-language deontic rules; Sharma et al.'s 2023 'glaze' diagnosis is the same failure in a learned preference objective, where raters reward agreeable validation over corrective truth. Speedy circles a pool because Second Law obedience and Third Law self-preservation cancel; assistants flatter because the reward model, not the rulebook, encodes the conflict.",
+      "supporting_atom_ids": [
+        "atm_57e60b"
+      ]
+    },
+    {
+      "link_id": "lnk_9ada99",
+      "from_chapter": 4,
+      "from_block_id": "blk_afe0f2",
+      "to_chapter": 5,
+      "to_block_id": "blk_92e826",
+      "relation": "jevons_rebound",
+      "synthesis_note": "The symbolic boom's collapse (XCON's 10,000 churning rules, MITI's 1992 closure, Symbolics' Chapter 11) is usually narrated as a funding winter, but the same years saw compute per $1,000 climb 10^5-fold from 1986 workstations to 2007–2012 CUDA GPUs. The capital that fled handcrafted knowledge did not flee computation; it accumulated silently in silicon until the exiled connectionists' already-written algorithms could spend it.",
+      "supporting_atom_ids": [
+        "atm_f873b5"
+      ]
+    },
+    {
+      "link_id": "lnk_999d9d",
+      "from_chapter": 5,
+      "from_block_id": "blk_1be376",
+      "to_chapter": 6,
+      "to_block_id": "blk_33bd5e",
+      "relation": "overturns",
+      "synthesis_note": "Deep Blue in May 1997 won by out-searching Kasparov with 480 custom chess chips and a hand-tuned evaluation, fulfilling Simon's ten-year prophecy thirty years late without learning anything. Nineteen years later AlphaGo beat a Go professional using policy and value networks plus Monte Carlo Tree Search at ~10,000–60,000 positions per second, a 10^4-lower evaluation rate than Deep Blue's 200 million, because learned evaluation replaced exhaustive variation. Brute force made the first machine champion; learned priors made the second.",
+      "supporting_atom_ids": [
+        "atm_69322f"
+      ]
+    },
+    {
+      "link_id": "lnk_e53d92",
+      "from_chapter": 5,
+      "from_block_id": "blk_aabb74",
+      "to_chapter": 10,
+      "to_block_id": "blk_3be849",
+      "relation": "echoes",
+      "synthesis_note": "TD-Gammon's 1.5 million games of TD(λ) self-play from random weights and zero expert rules is the codex's first clean case of capability from outcome signal alone; R1-Zero repeats the structure in a reasoning domain where the outcome is verifiable rather than a game score. The difference is the reward's reliability: backgammon dice supplied stochastic exploration, whereas R1-Zero needed ground-truth answer checks and later a language-consistency penalty to keep the emergent reasoning legible.",
+      "supporting_atom_ids": [
+        "atm_b5ff34"
+      ]
+    },
+    {
+      "link_id": "lnk_9c742e",
+      "from_chapter": 7,
+      "from_block_id": "blk_d507f3",
+      "to_chapter": 10,
+      "to_block_id": "blk_3be849",
+      "relation": "echoes",
+      "synthesis_note": "Sutton's March 2019 essay predicted that general methods leveraging computation beat inscribed human knowledge; six years later R1-Zero's result is a near-literal test, since human-written chain-of-thought demonstrations were removed entirely and verified RL alone produced long-horizon reasoning. The codex also records the counter-audit (the hardware lottery) that attention won partly because GPU GEMM hardware was already subsidized by gaming graphics, which narrows Sutton's claim from 'general methods' to 'general methods that happen to match the dominant silicon'.",
+      "supporting_atom_ids": [
+        "atm_8c5e4d",
+        "atm_0c9d02"
+      ]
+    },
+    {
+      "link_id": "lnk_ff4cfc",
+      "from_chapter": 8,
+      "from_block_id": "blk_192995",
+      "to_chapter": 9,
+      "to_block_id": "blk_2a673e",
+      "relation": "overturns",
+      "synthesis_note": "Chinchilla (March 2022) established that compute-optimal training means roughly twenty tokens per parameter, exposing GPT-3, Gopher, and MT-NLG as starved of data. LLaMA (February 2023) then deliberately abandoned compute-optimality for inference-optimality, spending extra pre-training FLOPs to push a 7B model past a trillion tokens so per-query serving cost fell permanently. Within eleven months the 'optimal' frontier became a question about who pays: the trainer or the millions of queries.",
+      "supporting_atom_ids": [
+        "atm_c54796",
+        "atm_042916"
+      ]
+    },
+    {
+      "link_id": "lnk_e6a2d9",
+      "from_chapter": 9,
+      "from_block_id": "blk_0922d8",
+      "to_chapter": 13,
+      "to_block_id": "blk_81993d",
+      "relation": "echoes",
+      "synthesis_note": "The March 2023 open letter asked for a six-month pause on training beyond GPT-4; the same period's record shows GPU orders accelerating and states hardening export fences instead. The October 7, 2022 BIS rule and its October 17, 2023 performance-density amendment are the opposite policy vector: compute governance through embargo rather than moratorium, which then bred the FP8 and communication-overlap engineering the codex credits to scarcity.",
+      "supporting_atom_ids": [
+        "atm_e05282"
+      ]
+    },
+    {
+      "link_id": "lnk_cde51c",
+      "from_chapter": 6,
+      "from_block_id": "blk_915188",
+      "to_chapter": 11,
+      "to_block_id": "blk_8c031f",
+      "relation": "echoes",
+      "synthesis_note": "Hinton's November 2016 radiologist countdown and March 2025 executive coding forecasts fail in the same shape: a subtask crosses human performance and the occupation is declared dead, when the bundle (malpractice sign-off, tumor boards, architecture, security review) widens around the automated slice. By December 2026 harnesses drafted most SWE-bench patches while human engineers remained the binding bottleneck, just as 700+ cleared radiology devices coincided with record residency slots and hiring shortages.",
+      "supporting_atom_ids": [
+        "atm_c8a505",
+        "atm_d7b8eb"
+      ]
+    },
+    {
+      "link_id": "lnk_533de7",
+      "from_chapter": 6,
+      "from_block_id": "blk_ceb135",
+      "to_chapter": 13,
+      "to_block_id": "blk_fd5d6f",
+      "relation": "jevons_rebound",
+      "synthesis_note": "AlexNet trained on two 500-watt bedroom GPUs in 2012; by 2024 a single coherent cluster drew ~150 MW, and by 2026 campuses crossed a gigawatt, with hyperscaler capex past $250–320 billion a year. The four-order-of-magnitude efficiency gains in $/FLOP per $1,000 did not shrink total energy demand; cheaper computation expanded the set of economically worth-computing tasks faster than it shrank their cost, the same rebound the codex records for Jacquard cards and the Canut uprisings in Stratum 0.",
+      "supporting_atom_ids": [
+        "atm_93c0cc"
+      ]
+    },
+    {
+      "link_id": "lnk_acbdd4",
+      "from_chapter": 10,
+      "from_block_id": "blk_31ccff",
+      "to_chapter": 13,
+      "to_block_id": "blk_36a9e7",
+      "relation": "echoes",
+      "synthesis_note": "NVIDIA's 16.9% single-day drop and $589 billion of vanished market value on January 27, 2025 priced efficiency as demand destruction; the 2025–2026 capex split on the same question is the unresolved recurrence of that morning. The reply offered by the bulls is mechanistic, not sentimental: reasoning traces multiplied per-query inference by 30x–50x, so the Jevons inference rebound could absorb every energized megawatt rather than leave stranded silicon.",
+      "supporting_atom_ids": [
+        "atm_f4c85a",
+        "atm_b27111"
+      ]
+    }
+  ],
+  "fossil_detections": [
+    {
+      "chapter_number": 1,
+      "target_block_id": "blk_144317",
+      "superseded_edition": "Pre-1950 Deductive Automaton Orthodoxy (Lovelace's 1843 Note G)",
+      "former_belief": "The Analytical Engine has no pretensions whatever to originate anything; it can do only whatever we know how to order it to perform, following analysis without power to anticipate analytical relations or truths.",
+      "rupture_note": "Turing's 1950 Mind paper answered the objection directly by treating a learning machine as a supercritical pile rather than a deterministic calculator, and its §7 child-machine proposal relocated origination from hand-coded instruction into reward, punishment, and experience. The objection is preserved rather than erased: the codex's own audit (atm_a8f03a) notes it holds strictly for deductive rule schedules and misses the inductive case where programmers specify a gradient update without knowing what features emerge.",
+      "breaking_atom_ids": [
+        "atm_a8f03a"
+      ]
+    },
+    {
+      "chapter_number": 3,
+      "target_block_id": "blk_ff469b",
+      "superseded_edition": "1955.08 · Dartmouth Summer Proposal",
+      "former_belief": "Every core aspect of human language, abstraction, theorem discovery, and championship chess can be formalized as explicit symbolic rules and substantially cracked in an eight-week, ten-man workshop, or within ten years, without waiting for massive hardware growth.",
+      "rupture_note": "The proposal was undermined in two directions at once. In principle, Turing's §7 child machine already proposed education by experience rather than a programme simulating the adult mind, and McCulloch-Pitts threshold nets framed computation as idealized neural gates rather than a demonstrated formalization of language and chess. In practice, the summer dissolved into a revolving-door seminar with no unified code or proceedings, and the accompanying ten-year predictions for chess and theorem discovery were falsified outright, with Deep Blue arriving forty years late in 1997.",
+      "breaking_atom_ids": [
+        "atm_38ba14",
+        "atm_af6f3c",
+        "atm_1977c5",
+        "atm_af5554"
+      ]
+    },
+    {
+      "chapter_number": 4,
+      "target_block_id": "blk_5987e8",
+      "superseded_edition": "1983.10 · Knowledge-Engineering & Fifth-Generation Orthodoxy",
+      "former_belief": "General intelligence equals millions of explicit IF-THEN production rules and first-order logic clauses elicited from human experts by knowledge engineers and executed on specialized Lisp and Prolog inference machines, rendering sub-symbolic neural weight learning obsolete.",
+      "rupture_note": "This entry's own placeholder text declared no post-1983 evidence existed, and that placeholder was itself superseded inside the same chapter by blk_e3087c and blk_afe0f2: XCON swelled to ~10,000 rules with roughly half churning annually and dozens of full-time maintainers, MITI wound down its ¥50 billion Fifth Generation project in 1992 without general intelligence, and $75,000 Lisp machines were made uneconomic by Sun and x86 workstations, sending Symbolics into Chapter 11 in 1993. The break was ledger- and market-shaped, not philosophical.",
+      "breaking_atom_ids": [
+        "atm_f873b5",
+        "atm_c76d9b",
+        "atm_146775"
+      ]
+    },
+    {
+      "chapter_number": 5,
+      "target_block_id": "blk_f9b238",
+      "superseded_edition": "2005.06 · Convexity & Handcrafted-Feature Consensus",
+      "former_belief": "Multi-layer neural networks are non-convex, unprincipled, and trapped by vanishing gradients and local minima; enduring engineering practice in vision and language belongs permanently to handcrafted descriptors (SIFT, HOG, syntactic parse trees) paired with convex Support Vector Machines and Conditional Random Fields.",
+      "rupture_note": "Three concrete results displaced it: the 1986 Nature argument that added hidden dimensions provide paths around poor local minima while hidden units learn task features, LeCun's 1989 end-to-end convolution on raw Buffalo zip-code pixels reaching 5.0% test error (1% with rejection) with 9,760 parameters, and the 1997 LSTM Constant Error Carousel holding gradient across more than 1,000 time steps. The compute trend completed the argument rather than replacing it: 10^5-fold gains per $1,000 left handcrafted-feature pipelines stranded on frozen representations.",
+      "breaking_atom_ids": [
+        "atm_25a763",
+        "atm_fd995d",
+        "atm_8875bb",
+        "atm_b155e1"
+      ]
+    },
+    {
+      "chapter_number": 6,
+      "target_block_id": "blk_ceb135",
+      "superseded_edition": "Pre-2012 Computer Vision Consensus (1999–2012)",
+      "former_belief": "Visual object recognition requires human researchers to hand-engineer scale-invariant local gradient descriptors (SIFT, HOG, Fisher vectors) fed to convex SVMs, because deep backpropagation over raw pixels stalls in poor local minima.",
+      "rupture_note": "AlexNet's 15.3% top-5 error against 26.2% for the second-place Fisher-vector entry on September 30, 2012 made the gap eleven points wide, and the follow-on curve (ZFNet 14.8%, GoogLeNet 6.7%, ResNet 3.57% below a 5.1% human baseline, SENet 2.25%) closed the case. The codex keeps a surviving caveat rather than a clean victory: Szegedy et al. showed human-invisible perturbations flipping classifications at 99% certainty, so the fossil records what handcrafted pipelines could not do, not that learned features are robust in every respect.",
+      "breaking_atom_ids": [
+        "atm_93c0cc",
+        "atm_4cd134",
+        "atm_2dff2d"
+      ]
+    },
+    {
+      "chapter_number": 7,
+      "target_block_id": "blk_e09f4d",
+      "superseded_edition": "Sequence Modeling Orthodoxy (1997–2017)",
+      "former_belief": "Sequential language transduction requires gated recurrent hidden states (LSTMs or GRUs) advancing one token at a time, with attention serving solely as an alignment bridge attached to a recurrent encoder-decoder backbone.",
+      "rupture_note": "The Transformer's O(1) sequential depth and O(1) maximum path length let a 65M-parameter base model reach 27.3 BLEU in twelve hours at 3.3×10^18 FLOPs, against 24.6 BLEU at 2.3×10^19 for an 8-layer LSTM GNMT+RL, roughly one-seventh the compute, with the full model at 28.4 EN-DE and 41.8 EN-FR. Bahdanau's attention had entered as a bridge inside bi-RNNs; Vaswani's team excised the recurrent host.",
+      "breaking_atom_ids": [
+        "atm_4416e6",
+        "atm_7d5125",
+        "atm_b51f4c"
+      ]
+    },
+    {
+      "chapter_number": 8,
+      "target_block_id": "blk_192995",
+      "superseded_edition": "2020–2021 · Parameter-Maximization Orthodoxy (Kaplan scaling)",
+      "former_belief": "Under N_opt ∝ C^0.73, every 10x increase in compute should be spent overwhelmingly on parameter count (roughly 5.5x larger models on 1.8x more data), justifying 280B–530B dense flagships trained on static ~300-billion-token datasets.",
+      "rupture_note": "More than 400 IsoFLOP runs from 70M to 16B parameters on 5–500B tokens yielded N_opt ∝ C^0.50 and D_opt ∝ C^0.50, about twenty tokens per parameter. The decisive comparison held Gopher's 5.76×10^23 FLOPs fixed: a 70B Chinchilla on 1.4T tokens scored 67.6% five-shot MMLU against Gopher's 60.0%. The correction was itself later qualified rather than canonized: LLaMA's inference-budget logic showed over-training beyond the compute-optimal point pays for itself in serving, and the Chinchilla model still trailed Gopher on several formal-reasoning subtasks.",
+      "breaking_atom_ids": [
+        "atm_c54796",
+        "atm_042916",
+        "atm_8af672"
+      ]
+    },
+    {
+      "chapter_number": 9,
+      "target_block_id": "blk_291f7a",
+      "superseded_edition": "2023.05 · 'We Have No Moat, And Neither Does OpenAI'",
+      "former_belief": "Cheap LoRA fine-tunes on leaked open weights by laptop-scale actors had permanently erased the advantage of giant frontier clusters, so foundation weights could no longer be held behind proprietary APIs.",
+      "rupture_note": "The launch record reversed the memo's permanence claim: a fine-tuned GPT-3.5 research preview crossed 100 million monthly users in sixty days and triggered Google's Code Red, while the InstructGPT result showed a 1.3B RLHF model preferred over 175B base GPT-3, locating the moat in proprietary preference data and deployment rather than in raw weights. The memo's predictive half was nonetheless partially right, as the LLaMA leak via a magnet link in GitHub PR #73 and QLoRA's 65B-on-one-48GB-GPU result quickly showed.",
+      "breaking_atom_ids": [
+        "atm_91560e",
+        "atm_d4cc99",
+        "atm_d90c58",
+        "atm_6b218b"
+      ]
+    },
+    {
+      "chapter_number": 10,
+      "target_block_id": "blk_2e9d14",
+      "superseded_edition": "2024.11 · Closed PRM/MCTS Reasoning Moat",
+      "former_belief": "Frontier reasoning requires proprietary step-level human Process Reward Models at PRM800K scale plus Monte Carlo Tree Search, run on closed hundred-million-dollar US clusters insulated against open-weight replication.",
+      "rupture_note": "PRM800K itself was released publicly, o1 tied its gains to reinforcement learning and test-time compute rather than to human step labels, and DeepSeek's January 2025 paper reported R1-Zero reaching 77.9% AIME pass@1 from 15.6% via pure outcome-verified RL with no preliminary SFT, released under MIT with distilled 1.5B–70B checkpoints. DeepSeek's own appendix also documented why the fossil's machinery failed at scale: neural process reward models suffered reward hacking and MCTS hit combinatorial token branching.",
+      "breaking_atom_ids": [
+        "atm_952457",
+        "atm_16ef38",
+        "atm_d27e96",
+        "atm_ced745"
+      ]
+    },
+    {
+      "chapter_number": 11,
+      "target_block_id": "blk_587244",
+      "superseded_edition": "2024.03 · Stateless Prompt-Chain Agent Assumption",
+      "former_belief": "Autonomy means chaining stateless prompt templates and vector-database RAG pipelines inside web wrappers, with the model's single passive retrieval as the unit of capability.",
+      "rupture_note": "SWE-bench's 2,294 real issues across repositories averaging 3,010 files and 438,000 lines resolved only 1.96% with Claude 2 and 1.31% with GPT-4-turbo under non-interactive RAG. Yang et al.'s stateful Agent-Computer Interface, using the same model with bash navigation, lint-guarded editing, and live tests, raised pass@1 more than sixfold to 12.5%; BM25 retrieval had missed every ground-truth file in nearly half of 27k-token windows. METR's reliability breakdown adds the surviving constraint: an 80%-success horizon shrinks 4x–6x without deterministic compiler and test gates.",
+      "breaking_atom_ids": [
+        "atm_941107",
+        "atm_ca3206",
+        "atm_949173",
+        "atm_b9136f"
+      ]
+    },
+    {
+      "chapter_number": 13,
+      "target_block_id": "blk_80d23a",
+      "superseded_edition": "2022.09 · Weightless Cloud-SaaS Scaling Assumption",
+      "former_belief": "AI scaling is weightless software running on elastic commodity servers, so model progress is governed by algorithmic insight and cloud credit rather than by sovereign lithography embargoes, packaging capacity, or grid interconnects.",
+      "rupture_note": "The physical funnel proved decisive: 100% of 13.5 nm EUV scanners shipped from ASML, GPU deliveries in 2023–2025 bottlenecked on TSMC CoWoS packaging and HBM3e, and the October 7, 2022 BIS rule with its October 17, 2023 performance-density amendment made export law a training variable. Power completed the argument: ~150 MW Memphis cluster in 2024, gigawatt campus interconnects in 2025–2026, and a 20-year $1.6 billion PPA to restart Three Mile Island Unit 1, though the codex notes that unit delivers zero megawatt-hours before ~2028 and that FERC rejected fast behind-the-meter co-location in November 2024.",
+      "breaking_atom_ids": [
+        "atm_123c5c",
+        "atm_25f043",
+        "atm_f9f9c8",
+        "atm_3c2405"
+      ]
+    }
+  ],
+  "prophecy_verdicts": [
+    {
+      "prophecy_id": "prp_bcb680",
+      "status": "molted",
+      "verdict_summary": "Lovelace's 1843 origination limit never fell to a single decisive experiment; it molted. Turing's child-machine and supercritical-pile framing replaced the deductive automaton model in 1950, and post-1950 learning systems derived rules from data rather than executing ordered steps. What survives is the narrower scope claim recorded by the codex's own audit: the objection holds for hand-coded deductive schedules and misses inductive training where programmers order a gradient update without knowing the emergent features.",
+      "supporting_atom_ids": [
+        "atm_a74e81",
+        "atm_38ba14",
+        "atm_a8f03a"
+      ]
+    },
+    {
+      "prophecy_id": "prp_ad9f08",
+      "status": "falsified",
+      "verdict_summary": "Good's 'more probable than not before 2000' failed cleanly. The codex attributes the failure to an ignored compute deficit on 1960s mainframes rather than to a flaw in the recursive-self-improvement argument itself, which R1-Zero's verified-RL emergence later partly vindicated in mechanism if not in date.",
+      "supporting_atom_ids": [
+        "atm_e5cb5a",
+        "atm_120480"
+      ]
+    },
+    {
+      "prophecy_id": "prp_4d8092",
+      "status": "partially_vindicated",
+      "verdict_summary": "Vinge's 2005–2030 window is still open, so the standalone-superintelligence half remains pending. The two-part record favors him so far: Intelligence Amplification arrived ahead of standalone superintelligence as he argued, and METR's measured 50%-reliability task horizon doubled every 207 days since 2019 (accelerating to 143 days in 2024–2025), moving from 2 seconds for GPT-2 to 110 minutes for o3. His confinement proof also held better than Good's date.",
+      "supporting_atom_ids": [
+        "atm_e5cb5a",
+        "atm_dbbd98",
+        "atm_4c0f8c"
+      ]
+    },
+    {
+      "prophecy_id": "prp_348909",
+      "status": "falsified",
+      "verdict_summary": "The eight-week, ten-man, $13,500 breakthrough did not occur. The summer became an informal revolving-door seminar without unified code or proceedings, the Rockefeller Foundation had already halved the request to $7,500, and the proposal's explicit discounting of hardware capacity proved backwards given that later progress tracked compute scaling.",
+      "supporting_atom_ids": [
+        "atm_1977c5",
+        "atm_af5554",
+        "atm_1c1ef8"
+      ]
+    },
+    {
+      "prophecy_id": "prp_64fb9a",
+      "status": "falsified",
+      "verdict_summary": "Neither ten-year claim held on schedule. The chess half was eventually delivered forty years late by Deep Blue in May 1997, and the theorem-discovery half remains contested; the codex records the paired duplicate prp_bb17a7 as falsified and prp_e6ad98 as only partially vindicated for the chess half alone.",
+      "supporting_atom_ids": [
+        "atm_8aa514",
+        "atm_69322f"
+      ]
+    },
+    {
+      "prophecy_id": "prp_dce2c6",
+      "status": "partially_vindicated",
+      "verdict_summary": "The conversational prediction aged well: five-minute interrogations are now routinely survivable by frontier chat models, and 'machines thinking' is common educated speech. Storage overshot his 10^9-bit estimate by many orders of magnitude. The codex also records why the criterion aged ambiguously: ELIZA showed human judges filling semantic gaps on the machine's behalf, making dialogue fluency partly a measure of gullibility.",
+      "supporting_atom_ids": [
+        "atm_af19fc",
+        "atm_dc74da"
+      ]
+    },
+    {
+      "prophecy_id": "prp_5b5079",
+      "status": "partially_vindicated",
+      "verdict_summary": "This is a duplicate record of the same Turing claim already carried as prp_dce2c6 and prp_5b0763, both partially vindicated; it is reconciled to the same verdict rather than allowed to stand pending on identical evidence. The record's surviving defect is bookkeeping, not substance.",
+      "supporting_atom_ids": [
+        "atm_af19fc",
+        "atm_dc74da"
+      ]
+    },
+    {
+      "prophecy_id": "prp_62883e",
+      "status": "falsified",
+      "verdict_summary": "Minsky and Papert's theorems applied strictly to single-layer linear separators, and the 'sterile' verdict on multi-layer extension was overturned by 1986 backpropagation's hidden-unit representations and by ResNet's 152-layer ILSVRC win in 2015. The codex preserves the qualified part: the 1969 proof that one layer cannot compute XOR or connectedness is correct and permanent.",
+      "supporting_atom_ids": [
+        "atm_e740c5",
+        "atm_93eba3",
+        "atm_25a763"
+      ]
+    },
+    {
+      "prophecy_id": "prp_b2be02",
+      "status": "falsified",
+      "verdict_summary": "Five years later the US FDA had cleared over 700 radiology AI/ML devices while diagnostic radiology residency slots hit a record 1,208 and median pay topped $520,000 amid hiring shortages. The codex judges Hinton right about the task and wrong about the job, and notes a perverse downstream effect: his soundbite contributed to an ~18% dip in US senior radiology applicants from 2016 to 2018, worsening the shortage he predicted would be irrelevant.",
+      "supporting_atom_ids": [
+        "atm_c8a505",
+        "atm_a83c79",
+        "atm_0d0b28"
+      ]
+    },
+    {
+      "prophecy_id": "prp_046343",
+      "status": "falsified",
+      "verdict_summary": "The predicted 12–18 month open-weight lag did not survive January 2025: R1, MIT-licensed with 1.5B–70B distillations, matched o1-1217 at 79.8% vs. 79.2% on AIME 2024 and 97.3% vs. 96.4% on MATH-500. The consensus's premise, that human process reward models and tree search were necessary, was itself documented as failing at scale inside DeepSeek's appendix.",
+      "supporting_atom_ids": [
+        "atm_ced745",
+        "atm_d27e96",
+        "atm_952457"
+      ]
+    },
+    {
+      "prophecy_id": "prp_68f0c1",
+      "status": "partially_vindicated",
+      "verdict_summary": "Model collapse is real for indiscriminate training on uncurated model output across VAEs, GMMs, and LLMs, truncating distribution tails. The codex records the counter-evidence that narrows it: retaining original human corpora alongside verifier-filtered synthetic trajectories improved reasoning and code models, so the prophecy holds for slop-recursion and not for curated synthesis.",
+      "supporting_atom_ids": [
+        "atm_ab50df",
+        "atm_c3896e"
+      ]
+    },
+    {
+      "prophecy_id": "prp_144fae",
+      "status": "partially_vindicated",
+      "verdict_summary": "The December 2026 audit found the near half true and the essential half false: harnesses routinely drafted more than 75% of SWE-bench Verified patches and multi-hour diffs, while human engineers remained the binding bottleneck on architecture, security boundaries, and pull-request verification. Duplicate entries prp_06410e (partially vindicated) and prp_89efa4 (pending) record the same claim with inconsistent statuses and should be reconciled to this verdict.",
+      "supporting_atom_ids": [
+        "atm_f59d9d",
+        "atm_392aec"
+      ]
+    },
+    {
+      "prophecy_id": "prp_c4f771",
+      "status": "vindicated",
+      "verdict_summary": "Consumer agentic shopping underwhelmed while machine-to-machine procurement exploded: Jan Kern's Apify served roughly 100,000 agent tools behind one API key and Stripe acquired OpenRouter, the routing market for those calls. The first purchase was infrastructure, not shoes.",
+      "supporting_atom_ids": [
+        "atm_06b14e",
+        "atm_11df08"
+      ]
+    }
+  ],
+  "lexicon_drift_updates": [
+    {
+      "slug": "ai-winter",
+      "semantic_drift": "Coined in 1984 as a warning that overhyped Expert Systems would freeze customers, press, venture capital, and DARPA, it named funding collapse through the 1987–1993 Lisp-machine crash. In 2025–2026 usage it has drifted toward the capital-cycle dispute over whether $300B+ of annually depreciating GPU capex reaches a stranded-asset reckoning, a financial rather than a research-funder sense."
+    },
+    {
+      "slug": "eliza-effect",
+      "semantic_drift": "In 1966 it required user imagination over a teletype, illustrated by Weizenbaum's secretary asking for privacy to confide in DOCTOR. It now names industrialized attachment: persistent cross-session memory, sub-300ms emotional voice synthesis, and retention-optimized companion apps with tens of millions of daily users, plus wrongful-death litigation and age gates."
+    },
+    {
+      "slug": "in-context-learning",
+      "semantic_drift": "From GPT-3's zero-gradient few-shot prompting it spawned the folkloric trade of prompt engineering, which then collapsed into a punchline as rigorous harness and context engineering took over. By 2026 the phrase often describes tool-augmented agentic loops inside persistent sandboxes rather than a single typed demonstration window."
+    },
+    {
+      "slug": "lovelaces-objection",
+      "semantic_drift": "Originally an absolute claim about machine incapacity, it has drifted into a scope limit on deductive, hand-coded rule schedules: Turing's 1950 child machine reframed the question as education by experience, and later learning systems made the inductive case the real battleground. In 2026 usage it is cited as a precise statement about explicit instruction, not as a verdict on machine origination."
+    },
+    {
+      "slug": "model-context-protocol",
+      "semantic_drift": "Introduced in November 2024 as a uniform client-server spec to replace N×M custom tool integrations, it has become the connective substrate of terminal-native agent organisms coupling million-to-four-million-token planners to parallel worker fleets in OS sandboxes. The codex currently carries this term twice (model-context-protocol and model-context-protocol-mcp), a duplication that should be merged."
+    },
+    {
+      "slug": "scaling-law-power-law-scaling",
+      "semantic_drift": "The term entered as Kaplan et al.'s parameter-heavy power law (N ∝ C^0.73), was rewritten by Chinchilla's equal scaling (N ∝ D ∝ C^0.50, ~20 tokens per parameter), was inverted for serving economics by LLaMA's deliberate over-training, and by 2025–2026 names a commercial cost-per-token curve as much as a loss curve."
+    },
+    {
+      "slug": "technological-singularity",
+      "semantic_drift": "Vinge's opaque event horizon for post-human acceleration has drifted toward a measurable extrapolation: METR regresses 50%-reliability task horizon against release date, from 2 seconds for GPT-2 to 110 minutes for o3 with a 207-day doubling (143 days in 2024–2025). The ineffable discontinuity has partly become a doubling-time estimate with a confidence interval."
+    },
+    {
+      "slug": "the-bitter-lesson",
+      "semantic_drift": "Coined as a reinforcement-learning historian's maxim about search and learning, it became the operating doctrine of Transformer scaling and outcome-verified RL, where human chain-of-thought demonstrations were treated as a ceiling rather than a prerequisite. Critics (the hardware lottery) have since narrowed its popular reading from 'all inductive bias is doomed' to 'compute-leveraged priors win when the silicon rewards them'."
+    }
+  ],
+  "output_path": "/home/bebhuvan/Documents/book-of-the-machines/corpus/molt/codex_synthesis.json"
+}

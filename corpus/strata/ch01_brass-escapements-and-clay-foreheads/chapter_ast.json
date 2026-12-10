@@ -499,7 +499,7 @@
       "primer_summary": "Ada Lovelace's September 1843 caveat in Note G declaring that the Analytical Engine 'has no pretensions whatever to originate anything' and cannot anticipate truths beyond explicit human instruction.",
       "coined_at": "September 1843",
       "coined_by": "Ada Lovelace",
-      "semantic_drift": "Re-christened 'Lady Lovelace's Objection' by Alan Turing in 1950 (§6.6); deductively true for hand-coded symbolic programs, but molted once gradient learning and RL enabled emergence from simple loss rules.",
+      "semantic_drift": "Originally an absolute claim about machine incapacity, it has drifted into a scope limit on deductive, hand-coded rule schedules: Turing's 1950 child machine reframed the question as education by experience, and later learning systems made the inductive case the real battleground. In 2026 usage it is cited as a precise statement about explicit instruction, not as a verdict on machine origination.",
       "chapter_refs": [
         1
       ],
@@ -587,7 +587,7 @@
       "claim": "The Analytical Engine has no pretensions whatever to originate anything; it can do only whatever we know how to order it to perform and cannot anticipate analytical relations or truths.",
       "falsifiable_condition": "Molted if a computing system programmed only with general learning/verification rules discovers novel strategies, proofs, or representations unknown to its human authors.",
       "status": "molted",
-      "verdict_summary": "Held strictly across deterministic symbolic software, but molted under Turing's 1950 learning-machine counterargument and empirical self-play breakthroughs (TD-Gammon 1992, AlphaGo Move 37 2016, DeepSeek-R1-Zero 2025).",
+      "verdict_summary": "Lovelace's 1843 origination limit never fell to a single decisive experiment; it molted. Turing's child-machine and supercritical-pile framing replaced the deductive automaton model in 1950, and post-1950 learning systems derived rules from data rather than executing ordered steps. What survives is the narrower scope claim recorded by the codex's own audit: the objection holds for hand-coded deductive schedules and misses inductive training where programmers order a gradient update without knowing the emergent features.",
       "chapter_number": 1,
       "atom_ids": [
         "atm_c0fb71",
@@ -624,7 +624,33 @@
       ]
     }
   ],
-  "cross_stratum_links": [],
+  "cross_stratum_links": [
+    {
+      "link_id": "lnk_27ad65",
+      "from_chapter": 1,
+      "from_block_id": "blk_144317",
+      "to_chapter": 3,
+      "to_block_id": "blk_74e6bb",
+      "relation": "overturns",
+      "synthesis_note": "Lovelace's Note G limit ('no pretensions whatever to originate anything') is the codex's first tracked orthodoxy, and Turing's October 1950 §6(6) answer is the first structural rebuttal: he compares deterministic calculators to sub-critical atomic piles and self-modifying learning machines to supercritical ones, then in §7 proposes educating a minimal 'child machine' instead of hand-coding an adult mind. The Lovelace objection survives only in its narrow, deductive scope, exactly the boundary later drawn by the inductive-loophole audit in atmosphere atm_a8f03a.",
+      "supporting_atom_ids": [
+        "atm_a8f03a"
+      ]
+    },
+    {
+      "link_id": "lnk_2831bf",
+      "from_chapter": 1,
+      "from_block_id": "blk_5224de",
+      "to_chapter": 3,
+      "to_block_id": "blk_ff469b",
+      "relation": "echoes",
+      "synthesis_note": "Boole's 1854 idempotent algebra over {0,1} is pure notation with no hardware; eighty-nine years later McCulloch and Pitts turn 'all-or-none' nervous activity into propositional logic, making the binary gate the physical realization of Boole's calculus. The same link is also the century's great engineering missed connection: Babbage kept decimal gear wheels while Boole had already written the two-state algebra, a delay the radix-10 vs. binary audit records as nearly a century lost.",
+      "supporting_atom_ids": [
+        "atm_d77ca3",
+        "atm_6e540b"
+      ]
+    }
+  ],
   "artifacts": [
     {
       "artifact_id": "art_ac4ccb",

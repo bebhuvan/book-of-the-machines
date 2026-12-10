@@ -50,6 +50,13 @@ VALID_PROPHECY_STATUSES = {
 }
 
 
+def _coerce_chapter_int(val: Any) -> int:
+    if isinstance(val, int):
+        return val
+    m = re.search(r"\d+", str(val or ""))
+    return int(m.group(0)) if m else 0
+
+
 def _parse_json_object(raw_text: str) -> dict[str, Any]:
     """Parse a JSON object cleanly even if wrapped in markdown fences."""
     s = (raw_text or "").strip()
@@ -717,8 +724,10 @@ def run_molt(
     validated_links: list[CrossStratumLink] = []
     seen_link_ids: set[str] = set()
     for row in parsed.get("cross_stratum_links") or []:
-        f_ch = int(row.get("from_chapter") or 0)
-        t_ch = int(row.get("to_chapter") or 0)
+        if not isinstance(row, dict):
+            continue
+        f_ch = _coerce_chapter_int(row.get("from_chapter"))
+        t_ch = _coerce_chapter_int(row.get("to_chapter"))
         if f_ch not in bundles_by_ch or t_ch not in bundles_by_ch:
             continue
         f_blocks = blocks_by_ch.get(f_ch) or []
@@ -761,7 +770,9 @@ def run_molt(
     # Validate & normalize Fossil Detections
     validated_fossils: list[dict[str, Any]] = []
     for row in parsed.get("fossil_detections") or []:
-        ch_num = int(row.get("chapter_number") or 0)
+        if not isinstance(row, dict):
+            continue
+        ch_num = _coerce_chapter_int(row.get("chapter_number"))
         if ch_num not in bundles_by_ch:
             continue
         ch_blocks = blocks_by_ch.get(ch_num) or []
@@ -793,7 +804,9 @@ def run_molt(
     # Validate & normalize Prophecy Verdicts
     validated_verdicts: list[dict[str, Any]] = []
     for row in parsed.get("prophecy_verdicts") or []:
-        pid = str(row.get("prophecy_id") or "")
+        if not isinstance(row, dict):
+            continue
+        pid = str(row.get("prophecy_id") or "").strip().strip("[]")
         if pid not in all_prophecies:
             continue
         st = str(row.get("status") or "pending")
@@ -812,7 +825,9 @@ def run_molt(
 
     drift_map: dict[str, str] = {}
     for row in parsed.get("lexicon_drift_updates") or []:
-        sl = str(row.get("slug") or "").strip()
+        if not isinstance(row, dict):
+            continue
+        sl = str(row.get("slug") or "").strip().strip("[]")
         dr = str(row.get("semantic_drift") or "").strip()
         if sl and dr:
             drift_map[sl] = dr
