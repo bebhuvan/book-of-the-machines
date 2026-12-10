@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.venv/
+state/*.db
+state/*.db-*
+scratch/
+dist/
+*.egg-info/

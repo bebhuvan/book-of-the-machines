@@ -1,0 +1,59 @@
+# The Four Geological Strata of The Book of the Machines
+
+strata:
+  - id: stratum_0_dreaming
+    roman: "0"
+    title: "The Dreaming"
+    subtitle: "Automata, Mechanical Logic, and the Speculative Script"
+    span: "Antiquity – 1942"
+    resolution: "bedrock"
+    target_chapters: 2
+    anchor_themes:
+      - "Mythic automata (Talos, the Golem of Prague, al-Jazari, Vaucanson) as humanity's oldest mirror"
+      - "Combinatorial & symbolic reason: Llull's Ars Magna, Leibniz's Calculemus, Boole's laws of thought"
+      - "Babbage's Analytical Engine and Ada Lovelace's 1843 Note G ('no pretensions whatever to originate anything')"
+      - "Samuel Butler's 'Darwin Among the Machines' (1863) & Erewhon's 'Book of the Machines' (1872): machine speciation predicted"
+      - "The speculative blueprint: Čapek's R.U.R. (1920) to early pulp/literary sci-fi pre-writing Silicon Valley's subconscious"
+
+  - id: stratum_1_winters
+    roman: "I"
+    title: "The Winters & The Bitter Lesson"
+    subtitle: "Cybernetics, Symbolic Pride, and the Connectionist Underground"
+    span: "1943 – 2011"
+    resolution: "forensic_fossil_bed"
+    target_chapters: 3
+    anchor_themes:
+      - "McCulloch-Pitts (1943), Wiener's Cybernetics, Shannon's chess/Theseus, and Turing's 1950 Imitation Game"
+      - "Dartmouth 1956 & Simon/Newell's 1958 ten-year prophecy: the birth of AI's recurring timeline hubris"
+      - "First schism: Rosenblatt's Mark I Perceptron (1958) vs. Minsky & Papert's Perceptrons (1969)"
+      - "The 1973 Lighthill freeze, the 1980s Expert Systems & Fifth Generation boom-and-crash"
+      - "Survival in exile (1986–2011): Backprop, Hopfield, ConvNets, LSTMs, TD-Gammon, Deep Blue, and the seeds of Sutton's Bitter Lesson"
+      - "Mid-century sci-fi feedback loop: Asimov, Clarke/Kubrick's HAL 9000, Stanisław Lem's Golem XIV, Vinge's Singularity (1993)"
+
+  - id: stratum_2_ignition
+    roman: "II"
+    title: "The Ignition"
+    subtitle: "GPUs, Attention, and the Scaling Discovery"
+    span: "2012 – October 2022"
+    resolution: "chronological_molts"
+    target_chapters: 4
+    anchor_themes:
+      - "AlexNet (2012) and the accidental repurposing of gaming silicon for representation learning"
+      - "Deep reinforcement learning & AlphaGo's Move 37 (2016): intuition without human templates"
+      - "Attention Is All You Need (2017): killing recurrence so sequence modeling could saturate parallel hardware"
+      - "GPT-1/2/3, Kaplan & Chinchilla scaling laws, and the surprise of in-context emergence"
+      - "Latent diffusion and the first cultural tremors over synthetic imagery (mid-2022)"
+
+  - id: stratum_3_canopy
+    roman: "III"
+    title: "The Living Canopy"
+    subtitle: "The Unfolding Rupture in Real Time"
+    span: "November 2022 – Ongoing"
+    resolution: "living_high_frequency"
+    target_chapters: null  # Open-ended, grows and molts continuously
+    anchor_themes:
+      - "November 30, 2022: ChatGPT turns a research checkpoint into a mass civilizational event"
+      - "The open-weight counter-reformation (LLaMA leak -> Mistral -> Qwen -> DeepSeek) vs. frontier lab closure"
+      - "From pre-training orthodoxy to verifiable RL, test-time compute, and exposed chains of thought"
+      - "Coding agents, harnesses, tool loops, and subquadratic/long-context architectures"
+      - "The human weather: labor displacement, synthetic intimacy, 'slop' backlash, copyright wars, silicon geopolitics"

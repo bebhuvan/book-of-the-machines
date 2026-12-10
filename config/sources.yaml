@@ -1,0 +1,69 @@
+# Continuous Forage Source Registry (Cursor-Driven)
+# Each entry tracks its own cursor_state in state/ledger.db so daily runs pick up seamlessly.
+
+sources:
+  # --- Research & Technical Preprints ---
+  - id: arxiv_ai_cl_lg
+    kind: arxiv_api
+    uri: "https://export.arxiv.org/api/query?search_query=cat:cs.AI+OR+cat:cs.CL+OR+cat:cs.LG"
+    filter_signal: "crossref_hf_daily_or_hn_points>=40"
+    poll_interval_hours: 12
+    trust_tier: primary_technical
+
+  - id: hf_daily_papers
+    kind: json_api
+    uri: "https://huggingface.co/api/daily_papers"
+    poll_interval_hours: 12
+    trust_tier: curated_technical
+
+  # --- Frontier & Open Lab Releases ---
+  - id: anthropic_news
+    kind: web_feed
+    uri: "https://www.anthropic.com/news"
+    poll_interval_hours: 12
+    trust_tier: primary_lab
+
+  - id: openai_news
+    kind: rss
+    uri: "https://openai.com/news/rss.xml"
+    poll_interval_hours: 12
+    trust_tier: primary_lab
+
+  - id: deepmind_blog
+    kind: rss
+    uri: "https://deepmind.google/blog/rss.xml"
+    poll_interval_hours: 12
+    trust_tier: primary_lab
+
+  - id: meta_ai_research
+    kind: web_feed
+    uri: "https://ai.meta.com/blog/"
+    poll_interval_hours: 12
+    trust_tier: primary_lab
+
+  # --- Long-Form Oral History (Podcasts & Interviews) ---
+  - id: latent_space_podcast
+    kind: podcast_rss
+    uri: "https://api.substack.com/feed/podcast/1084089.rss"
+    poll_interval_hours: 24
+    trust_tier: oral_primary
+
+  - id: dwarkesh_podcast
+    kind: podcast_rss
+    uri: "https://api.substack.com/feed/podcast/69345.rss"
+    poll_interval_hours: 24
+    trust_tier: oral_primary
+
+  # --- Practitioner & Cultural Discourse ---
+  - id: hn_ai_frontpage
+    kind: hn_algolia
+    uri: "https://hn.algolia.com/api/v1/search_by_date?tags=story&numericFilters=points>120"
+    poll_interval_hours: 12
+    trust_tier: community_pulse
+
+  # --- Human Taste Override ---
+  - id: founder_inbox
+    kind: local_inbox
+    uri: "inbox/"
+    poll_interval_hours: 1
+    trust_tier: curated_high_signal

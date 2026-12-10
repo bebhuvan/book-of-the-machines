@@ -1,0 +1,45 @@
+# Functional Forensic Workers & Interpretive Lenses
+
+forensic_workers:
+  - id: primary_miner
+    role: "Extracts verbatim quotes, hard metrics, physical/temporal locators, and primary figures into Scene & Fact Dossiers."
+  - id: retcon_hunter
+    role: "Diffs new statements against the cached multi-stratum ledger to surface silent pivots and extinct topics."
+  - id: prophecy_and_lexicon_clerk
+    role: "Logs dated falsifiable predictions with due dates, and tracks first-seen coinages and semantic drift."
+
+spine:
+  id: chronicler
+  name: "The Chronicler"
+  mandate: >-
+    Writes the primary literary Narrative Spine from the verified Scene & Fact Dossier.
+    Concrete, vivid, unhurried, and zero-fluff—in the lineage of Richard Rhodes and John McPhee.
+
+lenses:
+  - id: systems_builder
+    label: "SYSTEMS"
+    name: "The Systems Builder"
+    mandate: >-
+      Interrogates mechanism, hardware bottlenecks, training recipes, token economics,
+      and evaluation reality beneath lab announcements.
+
+  - id: long_duree_historian
+    label: "HISTORY"
+    name: "The Long-Durée Historian"
+    mandate: >-
+      Connects unfolding ruptures to receipts from Strata 0–II (1843 Lovelace, 1863 Butler,
+      1956 Dartmouth, 1973 Lighthill, 1990s winters) and broader histories of capital, science, and infrastructure.
+
+  - id: ethnographer
+    label: "ETHNOGRAPHY"
+    name: "The Ethnographer"
+    mandate: >-
+      Documents grounded, real-world human experience outside AI labs—workers, students, artists,
+      subcultures, emerging slang, grief, adaptation, and moral panics—strictly from primary testimony.
+
+  - id: adversarial_auditor
+    label: "AUDIT"
+    name: "The Adversarial Auditor"
+    mandate: >-
+      Examines missing ablations, benchmark contamination, reward hacking, cherry-picked baselines,
+      and the gap between claimed generality and measured performance.

@@ -1,0 +1,132 @@
+[
+  {
+    "block_id": "blk_608484",
+    "prose": "In the winter of 2025, in a training run logged step by step on DeepSeek-V3-Base, with no preliminary supervised fine-tuning to teach it the shape of an answer, DeepSeek-R1-Zero was set loose on mathematics by rule-based reinforcement learning alone, GRPO rewarding only responses whose final answers could be verified deterministically against the problem. Over 10,400 steps the machine's pass@1 score on AIME 2024 \u2014 the share of difficult competition problems solved on a single attempt \u2014 climbed from 15.6% to 77.9%. No teacher had shown it the way. Its average response lengthened past 12,000 tokens as it learned to pause, check, and extend its own reasoning without human labels guiding each step.",
+    "bindings": [
+      {
+        "sentence": "In the winter of 2025, in a training run logged step by step on DeepSeek-V3-Base, with no preliminary supervised fine-tuning to teach it the shape of an answer, DeepSeek-R1-Zero was set loose on mathematics by rule-based reinforcement learning alone, GRPO rewarding only responses whose final answers could be verified deterministically against the problem.",
+        "atom_ids": [
+          "atm_585246"
+        ],
+        "grounded": true
+      },
+      {
+        "sentence": "Over 10,400 steps the machine's pass@1 score on AIME 2024 \u2014 the share of difficult competition problems solved on a single attempt \u2014 climbed from 15.6% to 77.9%.",
+        "atom_ids": [
+          "atm_585246"
+        ],
+        "grounded": true
+      },
+      {
+        "sentence": "No teacher had shown it the way.",
+        "atom_ids": [
+          "atm_585246"
+        ],
+        "grounded": true
+      },
+      {
+        "sentence": "Its average response lengthened past 12,000 tokens as it learned to pause, check, and extend its own reasoning without human labels guiding each step.",
+        "atom_ids": [
+          "atm_585246"
+        ],
+        "grounded": true
+      }
+    ],
+    "glosses": [
+      {
+        "lens_id": "systems_builder",
+        "label": "SYSTEMS",
+        "stance": "mechanism",
+        "headline": "The critic that GRPO deleted",
+        "body": "GRPO is a subtraction: no separate critic or value network learns how good an answer should be. For each question, the policy samples 16 rollouts, rewards verifiable answers, and normalizes within that group, cheap relative ranking instead of an expensive learned baseline. At step 8,200 DeepSeek doubled context from 32,768 to 65,536 tokens to contain swelling traces. Neural process reward models were abandoned for reward hacking; MCTS exploded combinatorially. Efficiency came from deleting machinery, not adding it.",
+        "atom_ids": [
+          "atm_de377f"
+        ],
+        "orthogonality_score": 0.998
+      },
+      {
+        "lens_id": "adversarial_auditor",
+        "label": "AUDIT",
+        "stance": "audit",
+        "headline": "The Teacher Returned Through the Back Door",
+        "body": "Pure RL bought reasoning at the cost of legibility. R1-Zero produced unreadable, bilingual traces \u2014 English and Chinese bleeding together \u2014 and remained weak outside narrow, verifiable reasoning tasks. The shipped R1 therefore quietly restored the teacher it claimed to transcend: thousands of curated cold-start SFT chains, two rejection-sampling SFT stages, then preference RL. Emergence was real, but production required supervised scaffolding to make the model speak coherently to humans.",
+        "atom_ids": [
+          "atm_55c071",
+          "atm_585246"
+        ],
+        "orthogonality_score": 0.998
+      }
+    ],
+    "fossils": [
+      {
+        "superseded_edition": "2024.11",
+        "former_belief": "Throughout 2024, consensus inside frontier labs held that multi-step reasoning required proprietary human-labeled process reward models, tree search, and closed hundred-million-dollar clusters.",
+        "rupture_note": "DeepSeek-R1-Zero overturned the 2024 consensus by reaching 77.9% on AIME 2024 from 15.6% over 10,400 steps of pure rule-based GRPO on DeepSeek-V3-Base with zero preliminary supervised fine-tuning, its responses lengthening past 12,000 tokens. The MIT-licensed DeepSeek-R1 then matched closed OpenAI o1-1217, 79.8% to 79.2% on AIME 2024 and 97.3% to 96.4% on MATH-500, hitting #1 on the US App Store on January 27, 2025 as NVIDIA lost roughly $589 billion in a day.",
+        "breaking_atom_ids": [
+          "atm_585246"
+        ]
+      }
+    ],
+    "quality_metrics": {
+      "synthetic_cadence": 0.017,
+      "concrete_density": 4.43
+    }
+  },
+  {
+    "block_id": "blk_804604",
+    "prose": "On January 27, 2025, that laboratory curiosity became a public release under the MIT license, and the full DeepSeek-R1, its weights freely downloadable by anyone, matched the closed OpenAI o1-1217 it was meant to chase: 79.8% on AIME 2024 against 79.2%, and 97.3% on MATH-500 against 96.4%. By the market close that same day it had risen to number one on the United States Apple App Store, while NVIDIA, the maker of the chips on which the old arithmetic of scarcity rested, shed roughly $589 billion in market value in a single brutal session of American trading. A table of scores had become a market verdict.",
+    "bindings": [
+      {
+        "sentence": "On January 27, 2025, that laboratory curiosity became a public release under the MIT license, and the full DeepSeek-R1, its weights freely downloadable by anyone, matched the closed OpenAI o1-1217 it was meant to chase: 79.8% on AIME 2024 against 79.2%, and 97.3% on MATH-500 against 96.4%.",
+        "atom_ids": [
+          "atm_cdb244"
+        ],
+        "grounded": true
+      },
+      {
+        "sentence": "By the market close that same day it had risen to number one on the United States Apple App Store, while NVIDIA, the maker of the chips on which the old arithmetic of scarcity rested, shed roughly $589 billion in market value in a single brutal session of American trading.",
+        "atom_ids": [
+          "atm_cdb244"
+        ],
+        "grounded": true
+      },
+      {
+        "sentence": "A table of scores had become a market verdict.",
+        "atom_ids": [],
+        "grounded": false
+      }
+    ],
+    "glosses": [
+      {
+        "lens_id": "long_duree_historian",
+        "label": "HISTORY",
+        "stance": "precedent",
+        "headline": "Jevons's Paradox, Repriced in Tokens",
+        "body": "Jevons warned in The Coal Question (1865) that Watt's efficient engine multiplied British coal use: 'It is wholly a confusion of ideas to suppose that the economical use of fuel is equivalent to a diminished consumption.' DeepSeek's January panic inverted him. Markets priced cheaper reasoning as less compute needed; Jevons predicts the rebound \u2014 MIT weights lower the price of inference, predictably expanding total demand far beyond the training bill that frightened investors.",
+        "atom_ids": [
+          "atm_5e411b",
+          "atm_cdb244"
+        ],
+        "orthogonality_score": 0.996
+      },
+      {
+        "lens_id": "ethnographer",
+        "label": "ETHNOGRAPHY",
+        "stance": "testimony",
+        "headline": "The Hesitation Goes Public",
+        "body": "Outside the lab, people did not meet a score; they met a hesitation. On phone screens in late January 2025, DeepSeek poured out its unedited think block in public, Wait, wait. Wait... self-corrections scrolling before any answer arrived. Where closed rivals hid deliberation behind a spinner, this exposed stutter became intimacy and spectator sport, turning twelve thousand tokens of private dithering into a shared, almost human performance of doubt.",
+        "atom_ids": [
+          "atm_1d2c5c",
+          "atm_cdb244",
+          "atm_585246"
+        ],
+        "orthogonality_score": 0.989
+      }
+    ],
+    "fossils": [],
+    "quality_metrics": {
+      "synthetic_cadence": 0.032,
+      "concrete_density": 4.25
+    }
+  }
+]

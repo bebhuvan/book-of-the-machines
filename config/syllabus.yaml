@@ -1,0 +1,314 @@
+# Master Chapter Syllabus — The Book of the Machines
+# Organized across 4 Geological Strata of increasing temporal resolution.
+
+chapters:
+  # =========================================================================
+  # STRATUM 0 — THE DREAMING (Antiquity – 1942)
+  # =========================================================================
+  - number: 1
+    slug: "brass-escapements-and-clay-foreheads"
+    stratum: "stratum_0_dreaming"
+    span: "Antiquity – 1863"
+    title: "Brass Escapements and Clay Foreheads"
+    subtitle: "From Mythic Automata and Lovelace's Note G to Butler's Machine Kingdom"
+    opening_anchor: >-
+      June 13, 1863, Christchurch, New Zealand: Samuel Butler mails a pseudonymous letter
+      ('Cellarius') to The Press comparing the rapid miniaturization of pocket-watch escapements
+      to Darwin's four-year-old theory of natural selection.
+    primary_sources:
+      - "Ada Lovelace, 'Notes on Sketch of the Analytical Engine by L.F. Menabrea', Note G (1843)"
+      - "Samuel Butler, 'Darwin Among the Machines', The Press, Christchurch (June 13, 1863)"
+      - "George Boole, 'An Investigation of the Laws of Thought' (1854)"
+      - "Gottfried Wilhelm Leibniz, 'Dissertatio de Arte Combinatoria' (1666) & Calculemus fragments"
+    fossil_or_prophecy:
+      kind: "foundational_objection"
+      note: "Lovelace's Objection (1843): 'The Analytical Engine has no pretensions whatever to originate anything. It can do whatever we know how to order it to perform.'"
+    planned_svg_plate: "FIG 01.1 — Punched Loom Cards to Symbolic Logic: Discrete Representation Milestones (1725–1863)"
+    frontispiece_brief: "Precision geometric escapement wheel fractured into binary punch-card perforations on stark white ground with one vermilion tooth"
+
+  - number: 2
+    slug: "the-script-written-before-the-silicon"
+    stratum: "stratum_0_dreaming"
+    span: "1872 – 1993"
+    title: "The Script Written Before the Silicon"
+    subtitle: "How Speculative Fiction Pre-Programmed Laboratory Ambition and Public Dread"
+    opening_anchor: >-
+      January 25, 1921, Prague National Theatre: Karel Čapek's R.U.R. introduces the Czech word
+      'robota' (corvée / serf labor), staging an industrial bio-synthetic workforce rebellion
+      thirty-five years before Dartmouth coined 'artificial intelligence'.
+    primary_sources:
+      - "Samuel Butler, Erewhon, Ch. 23–25: 'The Book of the Machines' (1872)"
+      - "Karel Čapek, R.U.R. (Rossum's Universal Robots) (1920/1921)"
+      - "Isaac Asimov, 'Runaround' (1942) — first formulation of the Three Laws as brittle specification gaming"
+      - "Stanisław Lem, Summa Technologiae (1964) & Golem XIV (1981)"
+      - "I.J. Good, 'Speculations Concerning the First Ultraintelligent Machine' (1965)"
+      - "Vernor Vinge, 'The Coming Technological Singularity', NASA VISION-21 Symposium (March 1993)"
+    fossil_or_prophecy:
+      kind: "prophecy"
+      speaker: "Vernor Vinge (1993)"
+      target_date: "2030-01-01"
+      claim: "Within thirty years [1993–2023, bounded 2005–2030], we will have the technological means to create superhuman intelligence."
+    planned_svg_plate: "FIG 02.1 — Speculative Genealogy DAG: Fictional Archetypes Mapped to Modern Lab Missions & Safety Frames"
+    frontispiece_brief: "Two intersecting black coordinate planes casting a single sharp vermilion geometric shadow across empty white space"
+
+  # =========================================================================
+  # STRATUM I — THE WINTERS & THE BITTER LESSON (1943 – 2011)
+  # =========================================================================
+  - number: 3
+    slug: "one-summer-in-hanover"
+    stratum: "stratum_1_winters"
+    span: "1943 – 1966"
+    title: "One Summer in Hanover"
+    subtitle: "Cybernetics, Turing's Child Machine, and the Ten-Man Summer Proposal"
+    opening_anchor: >-
+      August 31, 1955: McCarthy, Minsky, Rochester, and Shannon request $13,500 from the Rockefeller
+      Foundation for a two-month, ten-man Dartmouth summer study premised on solving core aspects of
+      language, abstraction, and self-improvement in eight weeks.
+    primary_sources:
+      - "McCulloch & Pitts, 'A Logical Calculus of the Ideas Immanent in Nervous Activity' (1943)"
+      - "Alan Turing, 'Computing Machinery and Intelligence', Mind (Oct 1950), especially §7 'Learning Machines'"
+      - "McCarthy, Minsky, Rochester, Shannon, 'A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence' (Aug 31, 1955)"
+      - "Herbert Simon & Allen Newell, Operations Research Society Address (Nov 1957 / published 1958)"
+      - "Joseph Weizenbaum, 'ELIZA—A Computer Program For the Study of Natural Language Communication' (Jan 1966)"
+    fossil_or_prophecy:
+      kind: "prophecy"
+      speaker: "Herbert Simon & Allen Newell (1957)"
+      target_date: "1967-12-31"
+      claim: "Within ten years a digital computer will be the world's chess champion (actual: 1997, +30 yrs) and discover/prove an important new mathematical theorem."
+    planned_svg_plate: "FIG 03.0 — The Dartmouth Horizon Error: Promised vs. Actual Milestones Across 70 Years"
+    frontispiece_brief: "Ten fine vertical black drafting lines converging toward an unreached horizon tick marked by a small vermilion square"
+
+  - number: 4
+    slug: "xor-and-the-cold-funding-freeze"
+    stratum: "stratum_1_winters"
+    span: "1958 – 1993"
+    title: "XOR and the Cold Funding Freeze"
+    subtitle: "Perceptrons, the Lighthill Report, and the Collapse of Handcrafted Knowledge"
+    opening_anchor: >-
+      July 8, 1958, page 25 of The New York Times: after a Navy demonstration of Frank Rosenblatt's
+      IBM 704 Perceptron, reporters print that the machine is the embryo of an electronic computer
+      expected to walk, talk, see, write, reproduce itself, and be conscious of its existence.
+    primary_sources:
+      - "Frank Rosenblatt, 'The Perceptron: A Probabilistic Model for Information Storage' (1958) & NYT July 8, 1958 report"
+      - "ALPAC Report, 'Language and Machines: Computers in Translation and Linguistics' (1966)"
+      - "Marvin Minsky & Seymour Papert, Perceptrons: An Introduction to Computational Geometry (1969)"
+      - "Sir James Lighthill, 'Artificial Intelligence: A General Survey' (UK Science Research Council, 1973)"
+    fossil_or_prophecy:
+      kind: "fossil"
+      note: "1980s Knowledge Engineering Orthodoxy: Intelligence equals millions of explicit IF-THEN rules extracted from human domain experts (CYC, MYCIN, XCON, Fifth Generation Prolog machines)."
+    planned_svg_plate: "FIG 04.1 — Anatomy of Two AI Winters: Public Funding & Lisp-Hardware Revenue (1958–1994)"
+    frontispiece_brief: "Four Quadrant XOR coordinate points—two black circles, two vermilion circles—divided by a broken straight line"
+
+  - number: 5
+    slug: "exile-in-the-basement"
+    stratum: "stratum_1_winters"
+    span: "1986 – 2011"
+    title: "Exile in the Basement"
+    subtitle: "Backpropagation, Self-Play, and the Quiet Law of Compute"
+    opening_anchor: >-
+      May 11, 1997, Equitable Center, Manhattan: Garry Kasparov walks off the stage after 19 moves
+      in Game 6 against IBM's 30-node RS/6000 Deep Blue, while a far quieter neural revolution—Bell Labs
+      check-readers, Tesauro's TD-Gammon, and Hochreiter & Schmidhuber's LSTM—survives largely ignored.
+    primary_sources:
+      - "Rumelhart, Hinton, Williams, 'Learning representations by back-propagating errors', Nature (Oct 1986)"
+      - "Yann LeCun et al., 'Backpropagation Applied to Handwritten Zip Code Recognition' (1989)"
+      - "Gerald Tesauro, 'Temporal Difference Learning and TD-Gammon', CACM (1995)"
+      - "Sepp Hochreiter & Jürgen Schmidhuber, 'Long Short-Term Memory', Neural Computation (1997)"
+    fossil_or_prophecy:
+      kind: "fossil"
+      note: "2000s NLP & Vision Consensus: Neural nets cannot scale or optimize deep hierarchies; feature engineering (SIFT, HOG, parse trees) plus convex SVMs/CRFs is permanent best practice."
+    planned_svg_plate: "FIG 05.1 — Price-Performance of Compute (FLOP/s per $1,000, Log Scale, 1956–2012)"
+    frontispiece_brief: "Stepped descending gradient staircase in ultra-thin black lines terminating at a deep vermilion minimum"
+
+  # =========================================================================
+  # STRATUM II — THE IGNITION (2012 – October 2022)
+  # =========================================================================
+  - number: 6
+    slug: "two-bedroom-gpus-in-toronto"
+    stratum: "stratum_2_ignition"
+    span: "2012 – 2016"
+    title: "Two Bedroom GPUs in Toronto"
+    subtitle: "AlexNet, Move 37, and the Radiologist Misread"
+    opening_anchor: >-
+      September 30, 2012, Florence, Italy: Alex Krizhevsky, Ilya Sutskever, and Geoffrey Hinton submit
+      an eight-layer convolutional network trained for six days across two consumer GTX 580 graphics cards
+      in Krizhevsky's bedroom, cutting ImageNet top-5 error from 26.2% to 15.3%.
+    primary_sources:
+      - "Krizhevsky, Sutskever, Hinton, 'ImageNet Classification with Deep Convolutional Neural Networks' (NIPS 2012)"
+      - "Silver et al., 'Mastering the game of Go with deep neural networks and tree search', Nature (Jan 2016) & Game 2 Move 37 record (March 10, 2016)"
+      - "Geoffrey Hinton, Machine Learning and the Market for Intelligence Conference remarks, Toronto (Nov 2016)"
+    fossil_or_prophecy:
+      kind: "prophecy"
+      speaker: "Geoffrey Hinton (Nov 2016)"
+      target_date: "2021-11-30"
+      claim: "'People should stop training radiologists now. It's just completely obvious within five years deep learning is going to do better than radiologists.' (Outcome: task benchmarks fell, yet US radiologist demand & pay hit record highs by 2025—a landmark lesson in task vs. job bundling.)"
+    planned_svg_plate: "FIG 06.1 — ImageNet Top-5 Error Collapse (2010–2017) vs. Human Visual Baseline (5.1%)"
+    frontispiece_brief: "19x19 minimalist Go grid intersection hairlines with one solitary vermilion stone at the fifth-line shoulder hit (Move 37)"
+
+  - number: 7
+    slug: "killing-recurrence"
+    stratum: "stratum_2_ignition"
+    span: "2017 – 2019"
+    title: "Killing Recurrence"
+    subtitle: "Transformers, Parallel Silicon, and the Bitter Lesson Written Down"
+    opening_anchor: >-
+      June 12, 2017: eight Google researchers post arXiv:1706.03762 ('Attention Is All You Need'),
+      discarding both recurrence and convolutions so every token in a passage attends directly to
+      every other token in a single parallel matrix multiply.
+    primary_sources:
+      - "Vaswani et al., 'Attention Is All You Need', arXiv:1706.03762 (June 2017)"
+      - "Radford et al., 'Language Models are Unsupervised Multitask Learners' (GPT-2) & OpenAI staged-release blog post (Feb 14, 2019)"
+      - "Richard Sutton, 'The Bitter Lesson' (March 13, 2019)"
+    fossil_or_prophecy:
+      kind: "fossil"
+      note: "February 2019 Staged-Release Panic: OpenAI withheld full 1.5B-parameter GPT-2 weights as 'too dangerous to release', establishing an early template of dual safety-warning and capability-marketing rhetoric."
+    planned_svg_plate: "FIG 07.1 — Architectural Vector Schematic: Sequential RNN Bottleneck vs. Parallel All-to-All Attention Matrix"
+    frontispiece_brief: "Bipartite array of fine black nodes connected by faint hairlines with one crisp vermilion attention chord"
+
+  - number: 8
+    slug: "power-laws-in-the-loss-curve"
+    stratum: "stratum_2_ignition"
+    span: "2020 – October 2022"
+    title: "Power Laws in the Loss Curve"
+    subtitle: "GPT-3, Chinchilla's Correction, and the First Artist Tremors"
+    opening_anchor: >-
+      January 2020: Jared Kaplan and colleagues plot cross-entropy test loss against compute across
+      seven orders of magnitude on a log-log chart, revealing a straight line smooth as planetary motion—
+      only for DeepMind's Chinchilla paper two years later to prove everyone had been starving models of data.
+    primary_sources:
+      - "Kaplan et al., 'Scaling Laws for Neural Language Models', arXiv:2001.08361 (Jan 2020)"
+      - "Brown et al., 'Language Models are Few-Shot Learners' (GPT-3), arXiv:2005.14165 (May 2020)"
+      - "Hoffmann et al., 'Training Compute-Optimal Large Language Models' (Chinchilla), arXiv:2203.15556 (March 2022)"
+      - "Rombach et al., 'High-Resolution Image Synthesis with Latent Diffusion Models', arXiv:2112.10752 & Aug 2022 Stable Diffusion weight release"
+    fossil_or_prophecy:
+      kind: "fossil"
+      note: "2020–2021 Parameter-Maximization Orthodoxy (Gopher 280B, Megatron-Turing 530B): overturned in March 2022 when Chinchilla (70B on 1.4T tokens) outperformed models 4–7x its parameter count."
+    planned_svg_plate: "FIG 08.1 — Log-Log Compute-Optimal Frontier: Kaplan (2020) vs. Chinchilla (2022) Parameter/Token Allocation"
+    frontispiece_brief: "Clean log-log grid with one straight diagonal vermilion power-law line descending across seven decades of scale"
+
+  # =========================================================================
+  # STRATUM III — THE LIVING CANOPY (November 2022 – Ongoing Real Time)
+  # =========================================================================
+  - number: 9
+    slug: "the-research-preview-that-escaped"
+    stratum: "stratum_3_canopy"
+    span: "November 2022 – December 2023"
+    title: "The Research Preview That Escaped"
+    subtitle: "ChatGPT, the LLaMA Leak, and the Year of Existential Theater"
+    opening_anchor: >-
+      November 30, 2022: OpenAI ships a fine-tuned GPT-3.5 checkpoint named ChatGPT as a free,
+      temporary 'low-key research preview' to gather user feedback—reaching 100 million monthly users
+      within sixty days and forcing emergency 'code red' war rooms across Silicon Valley.
+    primary_sources:
+      - "OpenAI, 'Introducing ChatGPT' blog post (Nov 30, 2022) & Ouyang et al. InstructGPT arXiv:2203.02155"
+      - "Kevin Roose, NYT transcript of Bing 'Sydney' two-hour conversation (Feb 16, 2023)"
+      - "Touvron et al., 'LLaMA: Open and Efficient Foundation Language Models' (Feb 24, 2023) & March 2, 2023 4chan magnet-link leak"
+      - "FLI 'Pause Giant AI Experiments' Open Letter (March 22, 2023) & Nov 17–22, 2023 OpenAI board crisis primary memos"
+    fossil_or_prophecy:
+      kind: "fossil"
+      note: "Early 2023 'We Have No Moat' vs. 'Closed Giants Win Forever' Whiplash: leaked May 2023 Google engineer memo predicting LoRA laptops would beat frontier labs within months—partially vindicated on distribution, falsified on frontier reasoning compute."
+    planned_svg_plate: "FIG 09.1 — Benchmark Half-Life Compression: Time from Benchmark Release to Human-Level Saturation (2018–2026)"
+    frontispiece_brief: "Minimalist terminal cursor rectangle in signal vermilion centered inside vast architectural white space"
+
+  - number: 10
+    slug: "when-reasoning-shed-its-human-scaffolding"
+    stratum: "stratum_3_canopy"
+    span: "2024 – Early 2025"
+    title: "When Reasoning Shed Its Human Scaffolding"
+    subtitle: "Test-Time Compute, Verifiable RL, and the $589 Billion Morning"
+    opening_anchor: >-
+      January 20, 2025: DeepSeek publishes arXiv:2501.12948 alongside MIT-licensed weights, documenting
+      how pure outcome-verified reinforcement learning pushed AIME accuracy from 15.6% to 77.9% while
+      unmasking raw chains of machine self-doubt to millions of smartphone users.
+    primary_sources:
+      - "OpenAI, 'Learning to Reason with LLMs' (o1 system & post-training scaling curve, Sept 12, 2024)"
+      - "DeepSeek-AI, 'DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning', arXiv:2501.12948 (Jan 2025)"
+      - "Jan 27, 2025 equity market & App Store primary records"
+    fossil_or_prophecy:
+      kind: "fossil"
+      note: "2024 Closed PRM/MCTS Consensus: overturned by simple group-normalized rule-based verification (GRPO) and open-weight distillation."
+    planned_svg_plate: "FIG 10.1 — Dual-Panel AIME 2024 Solve Rate & Emergent Thinking Token Trajectory (Already compiled in web/specimen/)"
+    frontispiece_brief: "Rigid black coordinate grid fracturing at step 8,200 into a single ascending vermilion trajectory"
+
+  - number: 11
+    slug: "the-harness-becomes-the-organism"
+    stratum: "stratum_3_canopy"
+    span: "2025 – 2026"
+    title: "The Harness Becomes the Organism"
+    subtitle: "Sandboxed Agents, Tool Loops, Multi-Million-Token Windows, and Tiered Swarms"
+    opening_anchor: >-
+      Across 2025 and 2026, the unit of intelligence quietly stopped being a single model checkpoint
+      answering a prompt in a browser tab and became a stateful loop: a reasoning planner, an OS sandbox,
+      a terminal, a multi-million-token memory, and cheap execution sub-agents running while humans slept.
+    primary_sources:
+      - "SWE-bench Verified & multi-hour coding/research agent technical reports (2025–2026)"
+      - "Model Context Protocol (MCP) & CLI harness specifications (Claude Code, Codex, Muse Code, Antigravity, SubQ Savant 4M-context architecture)"
+      - "Long-horizon Researcher & Founder podcast oral histories (Latent Space, Dwarkesh, No Priors 2025–2026)"
+    fossil_or_prophecy:
+      kind: "prophecy"
+      speaker: "2025–2026 Frontier CEO Coding Automation Claims"
+      target_date: "2026-12-31"
+      claim: "Tracked ledger of 2025 executive predictions claiming 90%–100% of software engineering code written autonomously within 6–12 months—audited against real developer adoption, review bottlenecks, and harness architectures in Dec 2026."
+    planned_svg_plate: "FIG 11.1 — Anatomy of an Agentic Harness: Planner (1M–4M Ctx) -> Sandboxed Tool Loop -> Parallel Sub-Agent Fanout"
+    frontispiece_brief: "Concentric nested geometric frames in hairline black ink with a single closed vermilion feedback loop"
+
+  - number: 12
+    slug: "slop-intimacy-and-the-human-weather"
+    stratum: "stratum_3_canopy"
+    span: "2023 – 2026"
+    title: "Slop, Intimacy, and the Human Weather"
+    subtitle: "Everyday Vernacular, Creative Grief, Synthetic Companions, and Classroom Collapse"
+    opening_anchor: >-
+      Somewhere between 2024 and 2025, ordinary internet users who had never read an ArXiv paper
+      minted a single four-letter monosyllable—'slop'—that did more cultural boundary-work than
+      every academic ethics panel of the preceding decade.
+    primary_sources:
+      - "Etymology & corpus frequency records for 'slop', 'vibe coding', 'stochastic parrot', 'glaze', and 'dead internet' (2021–2026)"
+      - "WGA & SAG-AFTRA 2023 contract AI clauses, NYT v. OpenAI complaint exhibits, and artist/illustrator oral testimonies"
+      - "University faculty senate reports on take-home essay abandonment & blue-book return (2023–2026)"
+      - "User forum & court records surrounding AI companion apps and synthetic intimacy"
+    fossil_or_prophecy:
+      kind: "lexicon_drift"
+      note: "Tracks how 'prompt engineer' went from $300k job-listing mania (Spring 2023) to punchline to 'context/harness engineering' inside 24 months."
+    planned_svg_plate: "FIG 12.1 — Vernacular Half-Lives: Relative Usage Trajectories of Key Cultural & Technical Coinages (2021–2026)"
+    frontispiece_brief: "Dense regular black dot-matrix pattern interrupted by one asymmetrical hand-drawn-style vermilion mark"
+
+  - number: 13
+    slug: "gigawatts-and-silicon-chokepoints"
+    stratum: "stratum_3_canopy"
+    span: "2022 – 2026"
+    title: "Gigawatts and Silicon Chokepoints"
+    subtitle: "EUV Lithography, Export Controls, Nuclear Restart Deals, and Compute Geopolitics"
+    opening_anchor: >-
+      September 20, 2024: twenty-eight months after ChatGPT launched as a web app, Constellation Energy
+      announces a twenty-year power agreement to restart Three Mile Island Unit 1—dedicated exclusively
+      to feeding data-center compute.
+    primary_sources:
+      - "US BIS October 7, 2022 & October 2023 advanced semiconductor export-control rules"
+      - "Constellation Energy / Microsoft Crane Clean Energy Center (Three Mile Island Unit 1) PPA filings (Sept 2024) & 2025–2026 gigawatt cluster filings"
+      - "Epoch AI & public capex filings on frontier training cluster power (MW -> GW) and Big Tech quarterly AI capex"
+    fossil_or_prophecy:
+      kind: "prophecy"
+      speaker: "2024–2026 Energy & Capex Overbuild Bulls vs. Bears"
+      target_date: "2027-12-31"
+      claim: "Tracked schism between 'stranded dark-fiber capex bubble' vs. 'inference Jevons demand absorbs every gigawatt built'."
+    planned_svg_plate: "FIG 13.1 — The Physical Footprint of Thought: Peak Frontier Cluster Power Draw (kW -> MW -> GW, 2012–2027)"
+    frontispiece_brief: "Austere architectural transmission busbars in razor-sharp black lines feeding a single solid vermilion core block"
+
+  - number: 14
+    slug: "the-open-edge-of-the-canopy"
+    stratum: "stratum_3_canopy"
+    span: "Late 2026 – Rolling Present"
+    title: "The Open Edge of the Canopy"
+    subtitle: "Interactive World Models, Native Multimodal Real-Time Streams, and Daily Spores"
+    opening_anchor: >-
+      Updated continuously every synthesis tick: tracks active spores before they harden into
+      permanent chapters—real-time interactive world simulation, native speech/video omni-models,
+      embodied robotics sim2real, and automated scientific verification.
+    primary_sources:
+      - "Rolling cursor-polled primary feeds from config/sources.yaml and inbox/"
+    fossil_or_prophecy:
+      kind: "living_frontier"
+      note: "Unsettled hypotheses actively scored by daily Forage & Synthesis ticks; graduates mature threads into Chapters 15, 16, ..."
+    planned_svg_plate: "FIG 14.1 — Live Spore-to-Thread Activity Heatmap & Prophecy Due-Date Horizon"
+    frontispiece_brief: "Open-ended fine black coordinate grid fading into pure white at the top edge with three active vermilion spore points"

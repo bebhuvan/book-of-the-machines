@@ -1,0 +1,28 @@
+{
+  "sessionId": "bench-podcast-01",
+  "transcript": "be a thing. I think it's one of the most divisive bets you can ever make going into 2027 and 28. Alfred Lin from Sequoia recently made the point that everybody dunking on Black Friday agentic commerce numbers is forgetting how reluctant we were to put our credit cards on the internet in the first place and obviously he would be the guy to know all about that and you should take that warning seriously when it comes from Alfred Lin. But I think we might be looking in the wrong place. What if the first thing your agent buys is a pair of shoes? What if it's an API call? Today we're continuing the AIE coverage with Jan Kern, co-founder and CEO of Apify who's spoken at AIE a number of times. His company is doing enormously well, surprisingly well, uh providing basically these kinds of services for agents. They provide about 100,000 tools with a single API key. And in the wake of the OpenRouter acquisition by Stripe",
+  "audioDurationMs": 45040,
+  "turns": [
+    {
+      "turnId": 0,
+      "startMs": 0,
+      "endMs": 21820,
+      "transcript": "be a thing. I think it's one of the most divisive bets you can ever make going into 2027 and 28. Alfred Lin from Sequoia recently made the point that everybody dunking on Black Friday agentic commerce numbers is forgetting how reluctant we were to put our credit cards on the internet in the first place and obviously he would be the guy to know all about that and you should take that warning seriously when it comes from Alfred Lin.",
+      "speaker": "A"
+    },
+    {
+      "turnId": 1,
+      "startMs": 21820,
+      "endMs": 38380,
+      "transcript": "But I think we might be looking in the wrong place. What if the first thing your agent buys is a pair of shoes? What if it's an API call? Today we're continuing the AIE coverage with Jan Kern, co-founder and CEO of Apify who's spoken at AIE a number of times. His company is doing enormously well, surprisingly well, uh providing basically these kinds of services for agents.",
+      "speaker": "A"
+    },
+    {
+      "turnId": 2,
+      "startMs": 38620,
+      "endMs": 44540,
+      "transcript": "They provide about 100,000 tools with a single API key. And in the wake of the OpenRouter acquisition by Stripe",
+      "speaker": "A"
+    }
+  ]
+}
