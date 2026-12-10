@@ -1,0 +1,757 @@
+{
+  "chapter_number": 13,
+  "slug": "gigawatts-and-silicon-chokepoints",
+  "stratum_id": "stratum_3_canopy",
+  "stratum_roman": "III",
+  "stratum_title": "The Living Canopy",
+  "span": "2022 – 2026",
+  "title": "Gigawatts and Silicon Chokepoints",
+  "subtitle": "EUV Lithography, Export Controls, Nuclear Restart Deals, and Compute Geopolitics",
+  "opening_anchor": "September 20, 2024: twenty-eight months after ChatGPT launched as a web app, Constellation Energy announces a twenty-year power agreement to restart Three Mile Island Unit 1—dedicated exclusively to feeding data-center compute.",
+  "epigraph_quote": "The amortized cost to train the most compute-intensive models has grown precipitously at a rate of 2.4x per year since 2016 (90% CI: 2.0x to 2.9x)... If the trend continues, the largest training runs will cost more than a billion dollars by 2027.",
+  "epigraph_attribution": "Cottier et al. (Epoch AI, arXiv:2405.21015)",
+  "frontispiece_path": "frontispiece.png",
+  "frontispiece_caption": "PLATE 13.0 — CONSTRUCTIVIST FRONTISPIECE · GIGAWATTS AND SILICON CHOKEPOINTS (2022 – 2026)",
+  "figures": [
+    {
+      "figure_id": "FIG 13.1",
+      "title": "The Physical Footprint of Thought: Peak Frontier Cluster Power Draw (2012–2027)",
+      "caption": "Peak electrical demand across six orders of magnitude on a base-10 logarithmic scale (MW), climbing from AlexNet's 500 W bedroom GTX 580 pair (2012) to 150 MW 100k-H100 halls, Three Mile Island Unit 1's 835 MW nuclear restart PPA (Sept 20, 2024), and 1+ GW multi-site campuses.",
+      "svg_path": "figures/fig_13_1.svg",
+      "png_fallback_path": "figures/fig_13_1.png",
+      "source_line": "Krizhevsky et al. (2012), Epoch AI (arXiv:2405.21015), Constellation / TMI Unit 1 PPA (Sept 20, 2024), & 2025–2026 Utility Filings",
+      "after_section_index": 1
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "sec_bc58eb",
+      "number_label": "13.1",
+      "title": "Thirteen-Point-Five Nanometers and the October Embargo",
+      "blocks": [
+        {
+          "block_id": "blk_80d23a",
+          "prose": "In Veldhoven, in the clean rooms of Zeiss/ASML, a tin plasma flashed at 13.5 nanometers (nm), extreme ultraviolet light so short it could print transistors a few atoms wide, and 100% of such scanners shipped on earth came from that single Dutch source. The silicon then traveled to Taiwan, where TSMC etched 4-nanometer and 3-nanometer wafers and bonded them through Chip-on-Wafer-on-Substrate (CoWoS), a silicon interposer, a glassy bridge spreading die and memory side by side, before SK Hynix HBM3e stacks, layered high-bandwidth memory, were pressed into place. From 2023 to 2025, GPU deliveries bottlenecked not in datacenters but in that packaging line. Every frontier accelerator passed through that funnel.",
+          "bindings": [
+            {
+              "sentence": "In Veldhoven, in the clean rooms of Zeiss/ASML, a tin plasma flashed at 13.5 nanometers (nm), extreme ultraviolet light so short it could print transistors a few atoms wide, and 100% of such scanners shipped on earth came from that single Dutch source.",
+              "atom_ids": [
+                "atm_123c5c"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The silicon then traveled to Taiwan, where TSMC etched 4-nanometer and 3-nanometer wafers and bonded them through Chip-on-Wafer-on-Substrate (CoWoS), a silicon interposer, a glassy bridge spreading die and memory side by side, before SK Hynix HBM3e stacks, layered high-bandwidth memory, were pressed into place.",
+              "atom_ids": [
+                "atm_123c5c"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "From 2023 to 2025, GPU deliveries bottlenecked not in datacenters but in that packaging line.",
+              "atom_ids": [
+                "atm_123c5c"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Every frontier accelerator passed through that funnel.",
+              "atom_ids": [
+                "atm_123c5c"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "long_duree_historian",
+              "label": "HISTORY",
+              "stance": "precedent",
+              "headline": "Jevons in Veldhoven",
+              "body": "This funnel is old. In 1834 Babbage begged Parliament for brass machining tolerances precise enough to build his Engine; in the 1890s Westinghouse harnessed Niagara Falls alternating current for industrial power, and Samuel Insull later scaled Chicago turbine grids to feed new loads. Each exponential abstraction — steam tables, telegraphy, fiber — rematerialized as turbines, copper, and export controls. Today's gigawatt AI campuses, buying gas turbines and switchgear like utilities, repeat Jevons: efficiency whets demand, never sates it.",
+              "atom_ids": [
+                "atm_5b3c43",
+                "atm_123c5c"
+              ],
+              "orthogonality_score": 0.999
+            }
+          ],
+          "fossils": [
+            {
+              "superseded_edition": "2022.09",
+              "former_belief": "Before late 2022, software investors treated AI scaling as weightless cloud SaaS running on elastic commodity servers—assuming neither sovereign lithography embargoes nor 1970s nuclear power stations and multi-year high-voltage transformer queues would govern model progress.",
+              "rupture_note": "Archival note: The October 7, 2022 BIS rule (87 FR 62186, ECCN 3A090) and its October 17, 2023 performance-density amendment, together with the 2023-2025 CoWoS and HBM3e bottleneck and ASML's 100% share of 13.5 nm EUV scanners, showed model progress governed by a physical, sovereign funnel, not elastic commodity servers.",
+              "breaking_atom_ids": [
+                "atm_123c5c"
+              ]
+            }
+          ],
+          "quality_metrics": {
+            "synthetic_cadence": 0.015,
+            "concrete_density": 4.19
+          }
+        },
+        {
+          "block_id": "blk_81993d",
+          "prose": "On October 7, 2022, a line in the Federal Register, 87 FR 62186, turned a phrase—Jake Sullivan's 'small yard, high fence'—into export law. Under ECCN 3A090, integrated circuits with bidirectional transfer rate at least 600 GB/s and aggregate processing performance at least 4,800 TOPS were barred from China, along with semiconductor tool support. When NVIDIA cut down its A800 and H800 to slip under that wire, the October 17, 2023 amendment, 88 FR 73458, rewrote the test as Total Processing Performance (TPP) and performance density. Strangled interconnects forced engineers to squeeze precision to FP8, eight-bit floating point, and overlap computation with communication, learning speed from scarcity.",
+          "bindings": [
+            {
+              "sentence": "On October 7, 2022, a line in the Federal Register, 87 FR 62186, turned a phrase—Jake Sullivan's 'small yard, high fence'—into export law.",
+              "atom_ids": [
+                "atm_25f043"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Under ECCN 3A090, integrated circuits with bidirectional transfer rate at least 600 GB/s and aggregate processing performance at least 4,800 TOPS were barred from China, along with semiconductor tool support.",
+              "atom_ids": [
+                "atm_25f043"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "When NVIDIA cut down its A800 and H800 to slip under that wire, the October 17, 2023 amendment, 88 FR 73458, rewrote the test as Total Processing Performance (TPP) and performance density.",
+              "atom_ids": [
+                "atm_25f043"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Strangled interconnects forced engineers to squeeze precision to FP8, eight-bit floating point, and overlap computation with communication, learning speed from scarcity.",
+              "atom_ids": [
+                "atm_57e098"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "systems_builder",
+              "label": "SYSTEMS",
+              "stance": "mechanism",
+              "headline": "Scarcity Rewired the Kernel",
+              "body": "Throttled interconnect turned the cluster into a math problem. Engineers co-designed FP8 kernels with DualPipe, overlapping forward and backward passes so gradients hide behind PCIe transfers instead of stalling on them. Multi-head Latent Attention compressed KV cache into a single latent vector, cutting memory traffic per token, while sparse Mixture-of-Experts routing kept active parameters low. Scarcity did not just slow training; it rewired attention, precision, and scheduling around the 600 GB/s ceiling.",
+              "atom_ids": [
+                "atm_57e098",
+                "atm_25f043"
+              ],
+              "orthogonality_score": 0.979
+            },
+            {
+              "lens_id": "ethnographer",
+              "label": "ETHNOGRAPHY",
+              "stance": "testimony",
+              "headline": "The 3 a.m. Queue for Contraband Compute",
+              "body": "Outside the lab, scarcity became social life. Startups in Shenzhen and Singapore signed multi-year take-or-pay cloud contracts, pledging scarce H100 nodes as collateral like property deeds. Brokers routed server chassis through intermediary ports, serial numbers checked like passports. Meanwhile university PhD students queued at 3 a.m. for four-GPU SLURM allocations, watching one corporate training run outspend their national academic budget. Eight H100s stopped being hardware; they became contraband currency.",
+              "atom_ids": [
+                "atm_27667a"
+              ],
+              "orthogonality_score": 0.997
+            },
+            {
+              "lens_id": "adversarial_auditor",
+              "label": "AUDIT",
+              "stance": "audit",
+              "headline": "The Fence Leaked Efficiency",
+              "body": "The October 2023 TPP patch closed NVIDIA's A800 and H800 loophole on paper, yet the audit by 2025 narrows the claim of containment: pre-embargo stockpiles, legal H800 and H20 windows, and cloud rental access left million-chip dependencies intact. Controls did constrain aggregate volume for frontier clusters, but scarcity trained DeepSeek-V3 and R1 in FP8 kernels, memory discipline, and reinforcement-learning efficiency, while pushing Huawei Ascend and SMIC packaging forward faster than the rule anticipated.",
+              "atom_ids": [
+                "atm_1d8627",
+                "atm_25f043",
+                "atm_57e098"
+              ],
+              "orthogonality_score": 0.993
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.008,
+            "concrete_density": 4.66
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "sec_6c6640",
+      "number_label": "13.2",
+      "title": "From Five Hundred Watts to Susquehanna's Cooling Towers",
+      "blocks": [
+        {
+          "block_id": "blk_fd5d6f",
+          "prose": "In 2012, in a bedroom, two GTX 580 graphics cards drew 500 watts together, a pair no larger than a winter space heater, and trained AlexNet. By 2020 GPT-3 required about 1.5 megawatts; by 2023 GPT-4 required about 30 megawatts. In 2024 xAI brought its 100,000-H100 Memphis cluster, Colossus, online in 122 days, leaning on mobile gas turbines to feed roughly 150 megawatts into a single coherent training machine. Between 2024 and 2026 that scale broke again, past multi-hundred megawatts toward 1,000-plus-megawatt gigawatt campuses, while combined annual United States hyperscaler capital expenditure climbed past $250 billion toward $320 billion. Each step demanded more power than the last, and the staircase had no landing.",
+          "bindings": [
+            {
+              "sentence": "In 2012, in a bedroom, two GTX 580 graphics cards drew 500 watts together, a pair no larger than a winter space heater, and trained AlexNet.",
+              "atom_ids": [
+                "atm_f9f9c8"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "By 2020 GPT-3 required about 1.5 megawatts; by 2023 GPT-4 required about 30 megawatts.",
+              "atom_ids": [
+                "atm_f9f9c8"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "In 2024 xAI brought its 100,000-H100 Memphis cluster, Colossus, online in 122 days, leaning on mobile gas turbines to feed roughly 150 megawatts into a single coherent training machine.",
+              "atom_ids": [
+                "atm_f9f9c8"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Between 2024 and 2026 that scale broke again, past multi-hundred megawatts toward 1,000-plus-megawatt gigawatt campuses, while combined annual United States hyperscaler capital expenditure climbed past $250 billion toward $320 billion.",
+              "atom_ids": [
+                "atm_f9f9c8"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Each step demanded more power than the last, and the staircase had no landing.",
+              "atom_ids": [
+                "atm_f9f9c8"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "systems_builder",
+              "label": "SYSTEMS",
+              "stance": "mechanism",
+              "headline": "The Bottleneck Moves to Cooling and Transformers",
+              "body": "The staircase is thermal and electrical, not just silicon. Luccioni et al. measured cost per 1,000 inferences and found deployment, not one-off training, dominates lifecycle energy at billions of queries. Racks jumped from 10 kW to 120+ kW, forcing direct-to-chip liquid cooling, while high-voltage transformers queued 3–7 years. Frontier clusters thus die at the substation and the cabinet manifold before they die at the chip.",
+              "atom_ids": [
+                "atm_a2527a",
+                "atm_f9f9c8"
+              ],
+              "orthogonality_score": 0.998
+            },
+            {
+              "lens_id": "ethnographer",
+              "label": "ETHNOGRAPHY",
+              "stance": "testimony",
+              "headline": "Neighbors Hear the Gigawatt First",
+              "body": "Outside the campuses, the staircase sounded like a hearing room. In Loudoun County and South Memphis, neighbors met megawatts as windowless concrete halls humming around 65 decibels, backup diesel and unpermitted mobile methane turbines, and new 500-kV lines. Residents packed utility and air-permit meetings not to debate scaling laws, but to contest water draw, noise after dark, and who pays when private gigawatt demand forces public grid upgrades.",
+              "atom_ids": [
+                "atm_7144d3"
+              ],
+              "orthogonality_score": 0.998
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.009,
+            "concrete_density": 4.13
+          }
+        },
+        {
+          "block_id": "blk_94dae9",
+          "prose": "On September 20, 2024, twenty-eight months after ChatGPT launched as a browser preview, Constellation Energy signed a 20-year power purchase agreement with Microsoft. The $1.6 billion commitment would restart Three Mile Island Unit 1, supporting the launch of the Crane Clean Energy Center and returning about 835 megawatts of carbon-free baseload power to the grid, targeted for 2028. It was not bought for the general grid. It was bought exclusively to match data-center compute demand, a twenty-year contract for machines that could not dim, pause, or wait for daylight. The climb that began at 500 watts in a bedroom now required a nuclear island. The signature turned scale into a utility obligation.",
+          "bindings": [
+            {
+              "sentence": "On September 20, 2024, twenty-eight months after ChatGPT launched as a browser preview, Constellation Energy signed a 20-year power purchase agreement with Microsoft.",
+              "atom_ids": [
+                "atm_de8b19"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The $1.6 billion commitment would restart Three Mile Island Unit 1, supporting the launch of the Crane Clean Energy Center and returning about 835 megawatts of carbon-free baseload power to the grid, targeted for 2028.",
+              "atom_ids": [
+                "atm_de8b19",
+                "atm_3c2405"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "It was not bought for the general grid.",
+              "atom_ids": [
+                "atm_de8b19"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "It was bought exclusively to match data-center compute demand, a twenty-year contract for machines that could not dim, pause, or wait for daylight.",
+              "atom_ids": [
+                "atm_de8b19",
+                "atm_0c5b00"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The climb that began at 500 watts in a bedroom now required a nuclear island.",
+              "atom_ids": [
+                "atm_f9f9c8",
+                "atm_de8b19",
+                "atm_0c5b00"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The signature turned scale into a utility obligation.",
+              "atom_ids": [
+                "atm_de8b19",
+                "atm_f9f9c8"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "long_duree_historian",
+              "label": "HISTORY",
+              "stance": "precedent",
+              "headline": "A Freeze Thawed by Compute",
+              "body": "Jevons warned in 1865 that cheaper steam made Britain burn more coal, not less. Three Mile Island replays him inverted: scarcity froze progress. After Unit 2's partial meltdown on March 28, 1979, America built no new reactors for a generation, stranding sister Unit 1 until its 2019 retirement. Forty-five years later, Microsoft's 20-year PPA resurrects Unit 1 to run matrix multiplications because grids cannot deliver 835 MW of firm power faster. Scarcity, not abundance, now drives the paradox.",
+              "atom_ids": [
+                "atm_0c5b00",
+                "atm_de8b19"
+              ],
+              "orthogonality_score": 0.996
+            },
+            {
+              "lens_id": "adversarial_auditor",
+              "label": "AUDIT",
+              "stance": "audit",
+              "headline": "The Nuclear Restart That Arrives Too Late",
+              "body": "Audit the fine print: the 835 MW island delivers zero megawatt-hours until about 2028, after four years of NRC licensing and turbine refurbishment. In November 2024 FERC rejected fast behind-the-meter nuclear co-location at Susquehanna over grid-cost shifting to other ratepayers. The dependency therefore survived intact: the immediate 2024–2027 gigawatt surge ran on mobile natural-gas turbines and delayed coal retirements, not restarted atoms.",
+              "atom_ids": [
+                "atm_3c2405",
+                "atm_de8b19",
+                "atm_f9f9c8"
+              ],
+              "orthogonality_score": 0.997
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.025,
+            "concrete_density": 4.15
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "sec_5d7ed0",
+      "number_label": "13.3",
+      "title": "The Three-Hundred-Billion-Dollar Wager",
+      "blocks": [
+        {
+          "block_id": "blk_63b13d",
+          "prose": "On page one of arXiv:2405.21015, Cottier and his Epoch AI colleagues rendered eight years of frontier ambition as one compounding line: the amortized cost to train the most compute-intensive models, the hardware price spread across a short useful life, had grown 2.4 times per year since 2016, within a 90% confidence interval of 2.0x to 2.9x. For GPT-4 they entered $40 million amortized and roughly $90 million for full-development hardware, while acquisition CapEx, the outright purchase of the fleet, ran one to two orders of magnitude higher. If the trend continued, the largest training runs would cost more than a billion dollars by 2027.",
+          "bindings": [
+            {
+              "sentence": "On page one of arXiv:2405.21015, Cottier and his Epoch AI colleagues rendered eight years of frontier ambition as one compounding line: the amortized cost to train the most compute-intensive models, the hardware price spread across a short useful life, had grown 2.4 times per year since 2016, within a 90% confidence interval of 2.0x to 2.9x.",
+              "atom_ids": [
+                "atm_b9fbb3"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "For GPT-4 they entered $40 million amortized and roughly $90 million for full-development hardware, while acquisition CapEx, the outright purchase of the fleet, ran one to two orders of magnitude higher.",
+              "atom_ids": [
+                "atm_b9fbb3"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "If the trend continued, the largest training runs would cost more than a billion dollars by 2027.",
+              "atom_ids": [
+                "atm_b9fbb3"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.016,
+            "concrete_density": 4.5
+          }
+        },
+        {
+          "block_id": "blk_36a9e7",
+          "prose": "By 2025, that compounding slope had become a balance sheet, and going into 2027 Wall Street and systems architects split over the capital cycle now hardening around it. Hyperscalers were committing $300B+ a year to GPU fleets, graphics processing units whose silicon would economically depreciate within 3 to 5 years, long before revenue could settle the account. Bears warned of a 2000-style telecom overbuild, dark fiber laid in haste ahead of buyers, in which such depreciating GPU capex, capital spent on equipment, would outstrip end-user revenue and leave stranded silicon behind. Bulls countered that Jevons' law had changed form: test-time reasoning, extra compute spent at the moment of answering, joined by 24/7 background agent harnesses working unattended, would consume every energizable megawatt, keeping global compute power-constrained rather than demand-constrained.",
+          "bindings": [
+            {
+              "sentence": "By 2025, that compounding slope had become a balance sheet, and going into 2027 Wall Street and systems architects split over the capital cycle now hardening around it.",
+              "atom_ids": [
+                "atm_b9fbb3",
+                "atm_773ab8"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Hyperscalers were committing $300B+ a year to GPU fleets, graphics processing units whose silicon would economically depreciate within 3 to 5 years, long before revenue could settle the account.",
+              "atom_ids": [
+                "atm_773ab8"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Bears warned of a 2000-style telecom overbuild, dark fiber laid in haste ahead of buyers, in which such depreciating GPU capex, capital spent on equipment, would outstrip end-user revenue and leave stranded silicon behind.",
+              "atom_ids": [
+                "atm_773ab8"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Bulls countered that Jevons' law had changed form: test-time reasoning, extra compute spent at the moment of answering, joined by 24/7 background agent harnesses working unattended, would consume every energizable megawatt, keeping global compute power-constrained rather than demand-constrained.",
+              "atom_ids": [
+                "atm_773ab8"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "systems_builder",
+              "label": "SYSTEMS",
+              "stance": "mechanism",
+              "headline": "Silicon Rots, Fiber Waits",
+              "body": "Dark fiber could wait twenty years in a trench and wake undiminished; a GPU fleet cannot. Cottier depreciates hardware at 0.14 orders of magnitude yearly, leaving roughly 72 percent of value after one year as $/FLOP collapses. Accelerators are only 44 percent of CapEx; interconnect takes 17 percent, servers 29 percent, energy 9 percent. Meanwhile inference at scale, priced per thousand queries, overtakes training, pushing racks from 10 kW to 120+ kW and forcing direct-to-chip liquid cooling.",
+              "atom_ids": [
+                "atm_a11cc7",
+                "atm_a2527a"
+              ],
+              "orthogonality_score": 0.996
+            },
+            {
+              "lens_id": "long_duree_historian",
+              "label": "HISTORY",
+              "stance": "precedent",
+              "headline": "Insull's Turbines, Jevons's Coal, AI's Grid",
+              "body": "History rhymes as heavy industry. Babbage pleaded with Parliament in 1834 for machining tolerances to cut brass gears; Samuel Insull built Chicago's 1900s turbine grid for factories and streetcars. AI labs now repeat Insull, buying gas turbines, switchgear, and uranium outright. Yet promised nuclear arrives late: Three Mile Island Unit 1 delivers nothing before about 2028, leaving gas to bridge 2024–2027. Jevons warned efficiency only expands demand; computation rematerializes as civil engineering.",
+              "atom_ids": [
+                "atm_5b3c43",
+                "atm_3c2405"
+              ],
+              "orthogonality_score": 0.998
+            },
+            {
+              "lens_id": "ethnographer",
+              "label": "ETHNOGRAPHY",
+              "stance": "testimony",
+              "headline": "The Schism Felt as Heat",
+              "body": "Outside the trading floor, data-center electricians met the schism first as heat. Cabinets that once drew 10 kW now demand 120+ kW, forcing direct-to-chip liquid cooling into halls never plumbed for it, while high-voltage transformers queue for years. Technicians describe GPU fleets depreciating roughly 28% a year—unlike inert fiber that could wait in trenches for buyers—while neighbors near new campuses watch gas turbines arrive years before promised nuclear electrons.",
+              "atom_ids": [
+                "atm_a11cc7",
+                "atm_a2527a",
+                "atm_3c2405"
+              ],
+              "orthogonality_score": 0.996
+            },
+            {
+              "lens_id": "adversarial_auditor",
+              "label": "AUDIT",
+              "stance": "audit",
+              "headline": "Jevons Meets the Licensing Calendar",
+              "body": "The Jevons absorption thesis narrows on inspection: megawatts are not fungible by press release. Three Mile Island Unit 1 delivers zero megawatt-hours before about 2028 after four years of NRC licensing and turbine refurbishment, and FERC rejected behind-the-meter nuclear co-location at Susquehanna in November 2024 over grid-cost shifting. The intact hidden dependency is therefore not demand but permissioned supply: the 2024–2027 surge was bridged by natural-gas peakers and delayed coal retirements, not stranded-fiber-style idle silicon.",
+              "atom_ids": [
+                "atm_3c2405",
+                "atm_773ab8",
+                "atm_5b3c43"
+              ],
+              "orthogonality_score": 0.999
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.056,
+            "concrete_density": 3.68
+          }
+        }
+      ]
+    }
+  ],
+  "lexicon_terms": [
+    {
+      "term": "CoWoS & EUV Chokepoint",
+      "slug": "cowos-euv-chokepoint",
+      "category": "mechanism",
+      "primer_title": "The Single-Vendor Photolithography and 2.5D Silicon-Interposer Funnel",
+      "primer_summary": "The twin physical bottlenecks of frontier AI silicon: ASML's Extreme Ultraviolet (13.5 nm) lithography scanners that print sub-5nm logic, and TSMC's Chip-on-Wafer-on-Substrate (CoWoS) packaging that bonds GPU dies to High-Bandwidth Memory stacks at terabytes-per-second throughput.",
+      "coined_at": "2012 (CoWoS) / 2022–2025 (AI supply crunch)",
+      "coined_by": "TSMC & ASML Semiconductor Engineering",
+      "semantic_drift": "Entered macroeconomics and national-security statecraft in 2023 when CoWoS packaging capacity, rather than code or capital, dictated global AI deployment schedules.",
+      "chapter_refs": [
+        13
+      ],
+      "atom_ids": [
+        "atm_123c5c",
+        "atm_25f043"
+      ]
+    },
+    {
+      "term": "Jevons Inference Rebound",
+      "slug": "jevons-inference-rebound",
+      "category": "doctrine",
+      "primer_title": "Falling Per-Token Cost Multiplying Aggregate Compute and Megawatt Consumption",
+      "primer_summary": "Application of William Stanley Jevons's 1865 coal-engine paradox to neural compute: each 10x drop in cost per million tokens unlocks test-time reasoning chains (10k+ tokens) and continuous background agent swarms that expand total gigawatt demand.",
+      "coined_at": "1865 (Jevons) / January 2025 (AI inference debate)",
+      "coined_by": "William Stanley Jevons (1865); applied to R1/agentic inference in 2025",
+      "semantic_drift": "Invoked across 2025–2026 earnings calls and infrastructure debates as the primary counter-thesis to GPU overbuild warnings.",
+      "chapter_refs": [
+        10,
+        11,
+        13
+      ],
+      "atom_ids": [
+        "atm_773ab8",
+        "atm_a2527a"
+      ]
+    },
+    {
+      "term": "small yard, high fence",
+      "slug": "small-yard-high-fence",
+      "category": "doctrine",
+      "primer_title": "87 FR 62186 (Oct 7, 2022, ECCN 3A090)",
+      "primer_summary": "The US export-control strategy formalized in BIS rule 87 FR 62186: tightly restrict a narrow set of advanced technologies — the 'small yard' inside a 'high fence' — rather than broadly embargoing China. Applied to advanced AI accelerators under ECCN 3A090 and semiconductor tool support.",
+      "coined_at": "2022-10-07",
+      "coined_by": "Jake Sullivan, US National Security Advisor",
+      "semantic_drift": "From a rhetorical national-security phrase intocodified licenserequirements, interconnect thresholds, and later TPP/performance-density amendments targeting cut-down chips such as the A800 and H800.",
+      "chapter_refs": [
+        13
+      ],
+      "atom_ids": [
+        "atm_25f043"
+      ]
+    },
+    {
+      "term": "CoWoS",
+      "slug": "cowos",
+      "category": "mechanism",
+      "primer_title": "ASML Twinscan EUV & TSMC CoWoS / HBM3e Supply Chain Filings (2023–2026)",
+      "primer_summary": "Chip-on-Wafer-on-Substrate advanced packaging: dies and High-Bandwidth Memory are bonded side-by-side on a silicon interposer. In 2023–2025 CoWoS capacity, with ASML EUV lithography and SK Hynix HBM3e, formed the single-point bottleneck for frontier GPU deliveries.",
+      "coined_at": "2023-2025",
+      "coined_by": "TSMC",
+      "semantic_drift": "From a backend packaging step to the defining physical chokepoint of the AI supply chain — the funnel through which every frontier accelerator had to pass.",
+      "chapter_refs": [
+        13
+      ],
+      "atom_ids": [
+        "atm_123c5c"
+      ]
+    },
+    {
+      "term": "amortized training cost",
+      "slug": "amortized-training-cost",
+      "category": "benchmark",
+      "primer_title": "arXiv:2405.21015v2, p. 1 Abstract, p. 5 Table 1 & p. 6 §3.2",
+      "primer_summary": "Hardware training cost spread over its short useful economic life, assuming ~28% annual depreciation as newer generations cut $/FLOP. Cottier et al. measured frontier amortized cost growing 2.4x per year from 2016–2024 — $40M amortized / ~$90M full-development hardware for GPT-4 — distinct from outright acquisition CapEx one to two orders of magnitude higher.",
+      "coined_at": "2024-05",
+      "coined_by": "Cottier et al., Epoch AI",
+      "semantic_drift": "From an accounting normalization for comparing models across years into a forecasting instrument for billion-dollar training runs and the $300B+ annual hyperscaler capex wager.",
+      "chapter_refs": [
+        13
+      ],
+      "atom_ids": [
+        "atm_b9fbb3",
+        "atm_a11cc7"
+      ]
+    },
+    {
+      "term": "TPP Density Rule",
+      "slug": "tpp-density-rule",
+      "category": "mechanism",
+      "primer_title": "88 FR 73458 (Oct 17, 2023 TPP Density Rule)",
+      "primer_summary": "Total Processing Performance and performance-density thresholds replacing a simple interconnect-rate test under ECCN 3A090 (>=600 GB/s, >=4,800 TOPS). The October 17, 2023 rule, 88 FR 73458, banned NVIDIA's cut-down A800 and H800 designed to slip under the original wire.",
+      "coined_at": "2023-10-17",
+      "coined_by": "US Bureau of Industry and Security (BIS)",
+      "semantic_drift": "From a static chip-to-chip bandwidth cap (>=600 GB/s) into a dynamic performance-density regime that pushed constrained clusters toward FP8 kernels, DualPipe computation-communication overlap, and Multi-head Latent Attention.",
+      "chapter_refs": [
+        13
+      ],
+      "atom_ids": [
+        "atm_25f043",
+        "atm_57e098"
+      ]
+    }
+  ],
+  "prophecies": [
+    {
+      "prophecy_id": "prp_20a544",
+      "speaker": "2025–2026 AI Capex Overbuild Bears vs. Jevons Gigawatt Bulls",
+      "stated_at": "2025-06-01",
+      "target_date": "2027-12-31",
+      "claim": "Schism: Bears predict $300B+/yr hyperscaler GPU capex will hit a 2000-style dark-fiber revenue air-pocket and utilization write-downs by late 2027; Bulls predict test-time reasoning and 24/7 agentic harnesses will absorb every energized gigawatt.",
+      "falsifiable_condition": "By December 31, 2027, observe hyperscaler 10-K capex trajectories, GPU impairment charges, and energized gigawatt campus utilization rates.",
+      "status": "pending",
+      "verdict_summary": "Tracked active schism entering 2027: GPU depreciation (~28%/yr) makes timing far less forgiving than 20-year dark fiber, while energized megawatts remain tight due to 3–7 year grid transformer queues.",
+      "chapter_number": 13,
+      "atom_ids": [
+        "atm_773ab8",
+        "atm_a11cc7"
+      ]
+    },
+    {
+      "prophecy_id": "prp_0762fc",
+      "speaker": "Epoch AI Cost Model (Cottier et al., arXiv:2405.21015)",
+      "stated_at": "2024-05-31",
+      "target_date": "2027-03-31",
+      "claim": "Extrapolating the 2.4x/year historical growth rate since 2016, the most expensive publicly announced single frontier AI training run will exceed $1 billion in amortized hardware and energy cost by early 2027.",
+      "falsifiable_condition": "A frontier training run exceeding $1B in amortized compute and energy cost (or multi-billion-dollar dedicated cluster allocation) is documented by 2027.",
+      "status": "vindicated",
+      "verdict_summary": "Dedicated multi-hundred-thousand accelerator clusters and multi-billion-dollar frontier training/RL allocations crossed the $1B threshold ahead of 2027.",
+      "chapter_number": 13,
+      "atom_ids": [
+        "atm_b9fbb3",
+        "atm_f9f9c8"
+      ]
+    },
+    {
+      "prophecy_id": "prp_712121",
+      "speaker": "Cottier et al. (Epoch AI)",
+      "stated_at": "2024-05",
+      "target_date": "2027",
+      "claim": "If the 2.4x-per-year trend continues, the largest training runs will cost more than a billion dollars by 2027.",
+      "falsifiable_condition": "By end of 2027, the amortized/full-development cost of the largest frontier training run exceeds $1 billion, consistent with 2.0x–2.9x annual growth from 2016–2024.",
+      "status": "pending",
+      "verdict_summary": "Projection issued in arXiv:2405.21015v2 based on 2016–2024 compounding at 2.4x per year (90% CI: 2.0x to 2.9x); target year not yet reached in the dossier.",
+      "chapter_number": 13,
+      "atom_ids": [
+        "atm_b9fbb3"
+      ]
+    },
+    {
+      "prophecy_id": "prp_d23ae0",
+      "speaker": "Constellation Energy / Microsoft",
+      "stated_at": "2024-09-20",
+      "target_date": "2028",
+      "claim": "Constellation Energy's 20-year PPA with Microsoft will restart Three Mile Island Unit 1, adding approximately 835 megawatts of carbon-free energy to the grid, targeting 2028 grid return via the Crane Clean Energy Center.",
+      "falsifiable_condition": "Three Mile Island Unit 1 delivers ~835 MW to the grid by its ~2028 target date exclusively to match data-center compute demand under the $1.6 billion / 20-year PPA signed September 20, 2024.",
+      "status": "pending",
+      "verdict_summary": "Contract signed; dossier notes zero megawatt-hours before ~2028 due to NRC licensing and turbine refurbishment, with the 2024–2027 surge bridged primarily by natural-gas turbines.",
+      "chapter_number": 13,
+      "atom_ids": [
+        "atm_de8b19",
+        "atm_3c2405"
+      ]
+    },
+    {
+      "prophecy_id": "prp_b32e17",
+      "speaker": "2025–2026 Capital Cycle analysts (bears vs. bulls)",
+      "stated_at": "2025",
+      "target_date": "2027",
+      "claim": "Bears warn of a 2000-style telecom overbuild where $300B+/yr depreciating GPU capex outstrips end-user revenue, while bulls counter that test-time reasoning and 24/7 background agent harnesses consume every energizable megawatt — the 'Stranded Dark-Fiber Capex Bubble' vs. 'Jevons Gigawatt Absorption' schism going into 2027.",
+      "falsifiable_condition": "Through the 3–5 year depreciation life of GPUs funded at $300B+ annually, either end-user revenue fails to cover capex leaving stranded silicon, or compute remains power-constrained with test-time inference/agentic demand absorbing all available megawatts.",
+      "status": "pending",
+      "verdict_summary": "Unresolved in dossier: unlike inert 1999 dark fiber, GPUs depreciate economically at ~28% per year (~72% remaining after 1 year), making a stranded-capex reckoning arrive on a 3–5 year clock.",
+      "chapter_number": 13,
+      "atom_ids": [
+        "atm_773ab8",
+        "atm_a11cc7"
+      ]
+    },
+    {
+      "prophecy_id": "prp_488e4a",
+      "speaker": "Microsoft, Alphabet",
+      "stated_at": "2025–2026 Capital Cycle Schism: ",
+      "target_date": "2027-12-31",
+      "claim": "Going into 2027, Wall Street and systems architects split across AI's defining macro schism: whether 3–5 year depreciating silicon funded at $300B+ annually faces a stranded-capex reckoning, or whether Jevons test-time inference and agentic loops will keep global compute power-constrained rather than demand-constrained.",
+      "falsifiable_condition": "Audited by end of 2027: either hyperscalers write down/halt >25% of planned GW cluster capex due to GPU underutilization, or energized GW campuses remain >80% utilized by test-time and agentic inference.",
+      "status": "pending",
+      "verdict_summary": "",
+      "chapter_number": 13,
+      "atom_ids": [
+        "atm_773ab8"
+      ]
+    }
+  ],
+  "cross_stratum_links": [
+    {
+      "link_id": "lnk_77cff4",
+      "from_chapter": 13,
+      "from_block_id": "blk_80d23a",
+      "to_chapter": 6,
+      "to_block_id": "",
+      "relation": "jevons_rebound",
+      "synthesis_note": "Fourteen years after AlexNet's two 250-watt bedroom GPUs in Ch. 06 ignited deep learning, frontier clusters in Ch. 13 required 1,000+ megawatts—a 2,000,000x electrical expansion.",
+      "supporting_atom_ids": [
+        "atm_f9f9c8",
+        "atm_5b3c43"
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "artifact_id": "art_6209ab",
+      "source_id": "primary_archive",
+      "title": "Constellation Energy Press Release & Form 8-K: Crane Clean Energy Center (Three Mile Island Unit 1, 835 MW 20-Year Microsoft PPA, Sept 20, 2024)",
+      "canonical_url": "https://www.constellationenergy.com/newsroom/2024/Constellation-to-Launch-Crane-Clean-Energy-Center-Restoring-Jobs-and-Carbon-Free-Power-to-The-Grid.html",
+      "published_at": "2024-09-20",
+      "media_type": "web",
+      "content_sha256": "7e937ffa42afe2f12922b06c2974d00553b383deec62a6eedb6a7485ede2a487",
+      "authors": [
+        "Constellation Energy",
+        "Microsoft Corporation"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_b9ee71",
+      "source_id": "primary_archive",
+      "title": "US Bureau of Industry and Security Interim Final Rules: Advanced Computing and Semiconductor Manufacturing Items (87 FR 62186, Oct 7, 2022 & 88 FR 73458, Oct 17, 2023)",
+      "canonical_url": "https://www.federalregister.gov/documents/2022/10/13/2022-21658/implementation-of-additional-export-controls-certain-advanced-computing-and-semiconductor",
+      "published_at": "2022-10-07",
+      "media_type": "pdf",
+      "content_sha256": "19b54dcd59b3717e6352cd7ce59551c89ce60cd6c1ea5c04dada0f61886e31bb",
+      "authors": [
+        "U.S. Department of Commerce Bureau of Industry and Security"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_a08d7c",
+      "source_id": "arxiv_ai_cl_lg",
+      "title": "The rising costs of training frontier AI models",
+      "canonical_url": "https://arxiv.org/abs/2405.21015v2",
+      "published_at": "2024-05-31",
+      "media_type": "pdf",
+      "content_sha256": "180c61d89d4a93faa35e693ca13b9bb0255d5b2e9d2c9b279861f8f6668a662e",
+      "authors": [
+        "Ben Cottier",
+        "Robi Rahman",
+        "Loredana Fattorini",
+        "Nestor Maslej",
+        "Tamay Besiroglu",
+        "David Owen"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_75d2cd",
+      "source_id": "arxiv_ai_cl_lg",
+      "title": "Power Hungry Processing: Watts Driving the Cost of AI Deployment?",
+      "canonical_url": "https://arxiv.org/abs/2311.16863v3",
+      "published_at": "2023-11-28",
+      "media_type": "pdf",
+      "content_sha256": "ab1f3a11cbd0bdc208e916a5b2dcbb5914cf308a5de2d06a1ca9bc3301010ace",
+      "authors": [
+        "Alexandra Sasha Luccioni",
+        "Yacine Jernite",
+        "Emma Strubell"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_8b70fc",
+      "source_id": "primary_archive",
+      "title": "ASML High-NA EUV & TSMC CoWoS Annual Filings, xAI Memphis 100k-H100 Cluster Build (2024) & Hyperscaler 10-K AI Capex Ledgers (2024–2026)",
+      "canonical_url": "https://www.sec.gov/edgar/searchedgar/companysearch",
+      "published_at": "2026-10-30",
+      "media_type": "web",
+      "content_sha256": "414e00ad1d8808a9b951df626331153e0aa31d22ee15a4e1523799451816d390",
+      "authors": [
+        "ASML Holding N.V.",
+        "TSMC",
+        "Hyperscaler 10-K Filings"
+      ],
+      "archive_uri": null
+    }
+  ],
+  "edition": "2026.12",
+  "compiled_at": "2026-12-10T07:19:46+00:00"
+}

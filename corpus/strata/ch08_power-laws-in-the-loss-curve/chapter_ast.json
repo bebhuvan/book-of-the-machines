@@ -1,0 +1,789 @@
+{
+  "chapter_number": 8,
+  "slug": "power-laws-in-the-loss-curve",
+  "stratum_id": "stratum_2_ignition",
+  "stratum_roman": "II",
+  "stratum_title": "The Ignition",
+  "span": "2020 – October 2022",
+  "title": "Power Laws in the Loss Curve",
+  "subtitle": "GPT-3, Chinchilla's Correction, and the First Artist Tremors",
+  "opening_anchor": "January 2020: Jared Kaplan and colleagues plot cross-entropy test loss against compute across seven orders of magnitude on a log-log chart, revealing a straight line smooth as planetary motion—only for DeepMind's Chinchilla paper two years later to prove everyone had been starving models of data.",
+  "epigraph_quote": "It's been just a month. What about in a year? I probably won't be able to find my work out there because the internet will be flooded with AI art. That's concerning.",
+  "epigraph_attribution": "Grzegorz Rutkowski, MIT Technology Review interview (September 16, 2022)",
+  "frontispiece_path": "frontispiece.png",
+  "frontispiece_caption": "PLATE 08.0 — CONSTRUCTIVIST FRONTISPIECE · POWER LAWS IN THE LOSS CURVE (2020 – OCTOBER 2022)",
+  "figures": [
+    {
+      "figure_id": "FIG 08.1",
+      "title": "Log-Log Compute-Optimal Frontier: Kaplan (2020) Parameter Bias vs. Chinchilla (2022) Token Parity",
+      "caption": "Log-log parameter count (N) versus training tokens (D). Following Kaplan et al.'s N ∝ C^0.73 prescription, GPT-3 (175B), Gopher (280B), and MT-NLG (530B) clustered near 300B tokens above the compute-optimal frontier; reallocating Gopher's 5.76×10^23 FLOPs down onto the 20-tokens-per-parameter vermilion line produced 70B Chinchilla (1.4T tokens, 67.6% MMLU) and foreshadowed LLaMA's inference-optimal over-training.",
+      "svg_path": "figures/fig_08_1.svg",
+      "png_fallback_path": "figures/fig_08_1.png",
+      "source_line": "Kaplan et al. (arXiv:2001.08361); Brown et al. (arXiv:2005.14165); Hoffmann et al. (arXiv:2203.15556, Tables 1–3 & 6); Touvron et al. (LLaMA, 2023)",
+      "after_section_index": 1
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "sec_7c6b77",
+      "number_label": "08.1",
+      "title": "Straight Lines Across Seven Orders of Magnitude",
+      "blocks": [
+        {
+          "block_id": "blk_c1bb15",
+          "prose": "On January 23, 2020, on page three of arXiv:2001.08361, Jared Kaplan, Sam McCandlish, Dario Amodei, and their OpenAI colleagues laid out a three-panel log-log chart, cross-entropy test loss — the average surprise, in nats, with which a model met the next word of text it had never seen — falling against compute across seven orders of magnitude. The points did not scatter; they aligned. Loss followed a smooth power law, alpha_C near 0.050, indifferent, within wide limits, to whether width or depth had been tweaked. The arithmetic pointed one way: if you had more compute, C, spend it mostly on parameters, N_opt proportional to C^0.73, and only slowly on tokens, D_opt proportional to C^0.27. Larger models, they wrote, were significantly more sample-efficient.",
+          "bindings": [
+            {
+              "sentence": "On January 23, 2020, on page three of arXiv:2001.08361, Jared Kaplan, Sam McCandlish, Dario Amodei, and their OpenAI colleagues laid out a three-panel log-log chart, cross-entropy test loss — the average surprise, in nats, with which a model met the next word of text it had never seen — falling against compute across seven orders of magnitude.",
+              "atom_ids": [
+                "atm_2c8a55"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The points did not scatter; they aligned.",
+              "atom_ids": [
+                "atm_2c8a55"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Loss followed a smooth power law, alpha_C near 0.050, indifferent, within wide limits, to whether width or depth had been tweaked.",
+              "atom_ids": [
+                "atm_2c8a55"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The arithmetic pointed one way: if you had more compute, C, spend it mostly on parameters, N_opt proportional to C^0.73, and only slowly on tokens, D_opt proportional to C^0.27.",
+              "atom_ids": [
+                "atm_2c8a55"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Larger models, they wrote, were significantly more sample-efficient.",
+              "atom_ids": [
+                "atm_2c8a55"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "long_duree_historian",
+              "label": "HISTORY",
+              "stance": "precedent",
+              "headline": "A Jevons paradox for petaflop-days",
+              "body": "As Jevons warned in The Coal Question in 1865, more efficient steam engines did not spare British coal; they enriched its owners by making power cheaper per unit work. Kaplan's straight line did similar work: fortyfold aspect-ratio indifference and 22 percent extra compute to erase a 1 percent loss made petaflop-days fungible, like standardized coal measures. Microsoft could thus underwrite a billion-dollar Azure supercomputer with actuarial confidence; efficiency purchased scale, not restraint.",
+              "atom_ids": [
+                "atm_1cf719",
+                "atm_2c8a55"
+              ],
+              "orthogonality_score": 0.993
+            }
+          ],
+          "fossils": [
+            {
+              "superseded_edition": "2018–2019 Pre-Train & Supervised Fine-Tune Consensus",
+              "former_belief": "Unsupervised language pre-training supplies only an initialization backbone; competitive task execution still requires updating network weights via supervised gradient descent on thousands of task-specific labeled examples.",
+              "rupture_note": "The earlier consensus collapsed on May 28, 2020, when GPT-3 (175 billion parameters) performed on tasks specified only by a few text demonstrations, with no gradient updates or fine-tuning, matching supervised fine-tuning and producing news articles human raters detected at only 52%, near chance. Pre-training alone, at sufficient scale, had become task execution.",
+              "breaking_atom_ids": [
+                "atm_2c8a55"
+              ]
+            }
+          ],
+          "quality_metrics": {
+            "synthetic_cadence": 0.014,
+            "concrete_density": 4.31
+          }
+        },
+        {
+          "block_id": "blk_84ae05",
+          "prose": "Four months later, on May 28, 2020, Tom Brown and thirty OpenAI co-authors acted on that conviction at a scale that made the chart physical: an autoregressive language model — one that predicts each next token from the ones before it — with 175 billion parameters, ten times more than any previous non-sparse language model, trained on 300 billion tokens. They did not then fine-tune it. For each task they typed a natural-language prompt, a few demonstrations placed in the text itself, and left every weight untouched: no gradient updates, no supervised descent on thousands of labeled examples. The model performed in-context learning, carrying the task in its context window, matching supervised fine-tuning, and writing news articles human raters flagged as machine-made only 52 percent of the time, near chance.",
+          "bindings": [
+            {
+              "sentence": "Four months later, on May 28, 2020, Tom Brown and thirty OpenAI co-authors acted on that conviction at a scale that made the chart physical: an autoregressive language model — one that predicts each next token from the ones before it — with 175 billion parameters, ten times more than any previous non-sparse language model, trained on 300 billion tokens.",
+              "atom_ids": [
+                "atm_a425a9"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "They did not then fine-tune it.",
+              "atom_ids": [
+                "atm_a425a9"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "For each task they typed a natural-language prompt, a few demonstrations placed in the text itself, and left every weight untouched: no gradient updates, no supervised descent on thousands of labeled examples.",
+              "atom_ids": [
+                "atm_a425a9"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The model performed in-context learning, carrying the task in its context window, matching supervised fine-tuning, and writing news articles human raters flagged as machine-made only 52 percent of the time, near chance.",
+              "atom_ids": [
+                "atm_a425a9"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "systems_builder",
+              "label": "SYSTEMS",
+              "stance": "mechanism",
+              "headline": "350GB That Would Not Fit",
+              "body": "The scale was not just parameter count. GPT-3's 175 billion weights, in FP16 alone, occupied roughly 350 gigabytes, far beyond one GPU, forcing tensor- and pipeline-parallel sharding across V100 clusters. Ninety-six layers at d_model 12,288, 96 heads of 128 dimensions, and a 3.2-million-token batch drove 3.14×10^23 FLOPs, some 3,640 petaflop-days. The architecture was a logistics problem solved by splitting memory, activations, and gradients across nodes linked by high-bandwidth interconnects throughout training.",
+              "atom_ids": [
+                "atm_8d1a10"
+              ],
+              "orthogonality_score": 0.993
+            },
+            {
+              "lens_id": "ethnographer",
+              "label": "ETHNOGRAPHY",
+              "stance": "testimony",
+              "headline": "The clerk who was never trained",
+              "body": "Outside OpenAI in summer 2020, invited programmers met the frozen davinci not as a model to train but as a clerk to persuade. They pasted invented Q and A headers, polite imperatives, fake dialogues, and watched behavior shift without a single gradient update. That awkward folklore acquired a proud trade name, prompt engineering, begged and borrowed in playground screenshots, turning API access into a vernacular craft of coaxing.",
+              "atom_ids": [
+                "atm_505d1b"
+              ],
+              "orthogonality_score": 0.994
+            },
+            {
+              "lens_id": "adversarial_auditor",
+              "label": "AUDIT",
+              "stance": "audit",
+              "headline": "Contamination and the Exact-Match Mirage",
+              "body": "Brown et al.'s post-hoc audit exposes the fine print. A filtering bug left benchmark test passages inside GPT-3's 300-billion-token Common Crawl training corpus, and at 3.14e23 FLOPs retraining was effectively impossible, so leakage stayed frozen in. Schaeffer et al. later showed celebrated few-shot arithmetic leaps were metric mirages: discontinuous exact-match scoring manufactured cliffs over smooth per-token loss decay. Emergence here looks less like phase transition than measurement artifact.",
+              "atom_ids": [
+                "atm_c06ec3",
+                "atm_8d1a10"
+              ],
+              "orthogonality_score": 0.999
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.01,
+            "concrete_density": 4.34
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "sec_585304",
+      "number_label": "08.2",
+      "title": "Starved of Tokens: Chinchilla's Iso-FLOP Correction",
+      "blocks": [
+        {
+          "block_id": "blk_192995",
+          "prose": "On March 29, 2022, in the spare typography of arXiv:2203.15556, DeepMind's Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, and Laurent Sifre reported more than 400 IsoFLOP runs, models held to identical floating-point budgets and varied in size and data, from 70 million to over 16 billion parameters trained on 5 to 500 billion tokens. Under Kaplan's prescription, N ∝ C^0.73, new compute should buy overwhelmingly more parameters than tokens, and it appeared to have done so: GPT-3 at 175 billion parameters on 300 billion tokens, Gopher at 280 billion on 300 billion, Megatron-Turing NLG at 530 billion on 270 billion, all stranded near 300 billion tokens. The fitted curves reversed the orthodoxy. For compute-optimal training, N_opt ∝ C^0.50 and D_opt ∝ C^0.50: double the model, double the tokens, roughly twenty tokens per parameter. The giants were starved.",
+          "bindings": [
+            {
+              "sentence": "On March 29, 2022, in the spare typography of arXiv:2203.15556, DeepMind's Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, and Laurent Sifre reported more than 400 IsoFLOP runs, models held to identical floating-point budgets and varied in size and data, from 70 million to over 16 billion parameters trained on 5 to 500 billion tokens.",
+              "atom_ids": [
+                "atm_c54796"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Under Kaplan's prescription, N ∝ C^0.73, new compute should buy overwhelmingly more parameters than tokens, and it appeared to have done so: GPT-3 at 175 billion parameters on 300 billion tokens, Gopher at 280 billion on 300 billion, Megatron-Turing NLG at 530 billion on 270 billion, all stranded near 300 billion tokens.",
+              "atom_ids": [
+                "atm_c54796",
+                "atm_68505a"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The fitted curves reversed the orthodoxy.",
+              "atom_ids": [
+                "atm_c54796"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "For compute-optimal training, N_opt ∝ C^0.50 and D_opt ∝ C^0.50: double the model, double the tokens, roughly twenty tokens per parameter.",
+              "atom_ids": [
+                "atm_c54796"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The giants were starved.",
+              "atom_ids": [
+                "atm_c54796"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "systems_builder",
+              "label": "SYSTEMS",
+              "stance": "mechanism",
+              "headline": "The Schedule Was the Saboteur",
+              "body": "Kaplan's IsoFLOP valley was partly an artefact of training method. Hoffmann and colleagues found matching the cosine learning rate decay, a tenfold drop, precisely to each run's target token count was essential. Kaplan fixed schedule and token count across sizes, smearing the optimum. Correctly annealed, the valley slid from C^0.73 toward C^0.50. The systems payoff compounded: a 70B flagship needs one quarter of Gopher's serving VRAM, prefiguring LLaMA's 2023 inference optimal overtraining on one to 1.4 trillion tokens.",
+              "atom_ids": [
+                "atm_68505a"
+              ],
+              "orthogonality_score": 0.997
+            },
+            {
+              "lens_id": "long_duree_historian",
+              "label": "HISTORY",
+              "stance": "precedent",
+              "headline": "Jevons, Replayed in Silicon",
+              "body": "Jevons warned in The Coal Question (1865) that more efficient steam engines would not save coal; cheaper work multiplies consumption. Hoffmann replayed him in silicon. Compute-optimality required balance, roughly twenty tokens per parameter, yet Table 3 raised appetite vertiginously: 3.7 trillion tokens for a compute-optimal 175B model, 21.2 trillion for 1 trillion parameters, dwarfing the roughly 300 billion then used. Scarcity migrated from FLOPs to digitized human text itself.",
+              "atom_ids": [
+                "atm_1b611e",
+                "atm_c54796"
+              ],
+              "orthogonality_score": 0.997
+            }
+          ],
+          "fossils": [
+            {
+              "superseded_edition": "2020–2021 Parameter-Maximization Orthodoxy",
+              "former_belief": "Under Kaplan et al.'s N ∝ C^0.73 scaling law, every 10x increase in compute budget should be spent overwhelmingly on parameter count (~5.5x larger models on ~1.8x more data), justifying 280B–530B dense flagships trained on static ~300-billion-token datasets.",
+              "rupture_note": "The 400+ IsoFLOP fits (70M–16B parameters on 5–500B tokens) yielded N_opt∝C^0.50 and D_opt∝C^0.50, about 20 tokens per parameter, and at Gopher's identical 5.76x10^23 FLOPs the 70B Chinchilla on 1.4 trillion tokens scored 67.6% five-shot MMLU versus Gopher's 60.0%. That direct equal-compute reversal, not a larger flagship, exposed GPT-3, Gopher and MT-NLG as severely undertrained.",
+              "breaking_atom_ids": [
+                "atm_c54796"
+              ]
+            }
+          ],
+          "quality_metrics": {
+            "synthetic_cadence": 0.008,
+            "concrete_density": 4.67
+          }
+        },
+        {
+          "block_id": "blk_a3065d",
+          "prose": "They tested the fit by reallocating Gopher's identical budget, 5.76x10^23 FLOPs, into Chinchilla: 70 billion parameters, one quarter the size, trained on 1.4 trillion tokens, four times the data. Nothing was rounded up to make the comparison flattering; the exponent, the total work, the budget line itself were held exactly constant while the balance between size and data was reversed. On five-shot MMLU it reached 67.6%, against 60.0% for the 280-billion-parameter Gopher at the same compute, 43.9% for GPT-3 and a mark ahead of 530-billion-parameter Megatron-Turing NLG. Seventy-three human forecasters had set June 2023 as the date for 63.4%, a target Chinchilla passed in March 2022, fifteen months early. One quarter of the parameters, fed twenty tokens apiece, had beaten the giants outright.",
+          "bindings": [
+            {
+              "sentence": "They tested the fit by reallocating Gopher's identical budget, 5.76x10^23 FLOPs, into Chinchilla: 70 billion parameters, one quarter the size, trained on 1.4 trillion tokens, four times the data.",
+              "atom_ids": [
+                "atm_042916"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Nothing was rounded up to make the comparison flattering; the exponent, the total work, the budget line itself were held exactly constant while the balance between size and data was reversed.",
+              "atom_ids": [
+                "atm_042916",
+                "atm_c54796"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "On five-shot MMLU it reached 67.6%, against 60.0% for the 280-billion-parameter Gopher at the same compute, 43.9% for GPT-3 and a mark ahead of 530-billion-parameter Megatron-Turing NLG.",
+              "atom_ids": [
+                "atm_042916"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Seventy-three human forecasters had set June 2023 as the date for 63.4%, a target Chinchilla passed in March 2022, fifteen months early.",
+              "atom_ids": [
+                "atm_042916"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "One quarter of the parameters, fed twenty tokens apiece, had beaten the giants outright.",
+              "atom_ids": [
+                "atm_042916",
+                "atm_c54796"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "ethnographer",
+              "label": "ETHNOGRAPHY",
+              "stance": "testimony",
+              "headline": "The Week Size Became Embarrassing",
+              "body": "Outside DeepMind, the tremor arrived as embarrassment in rooms holding trillion-parameter roadmaps. Within days of 29 March 2022, engineers in San Francisco, London, and Paris watched planned dense monoliths cancelled, themselves reassigned from adding weights to deduplicating web crawls and tuning tokenizers. Pitch decks that had sold scale as size suddenly sounded illiterate; the scarce skill was no longer hoarding parameters, but hunting clean trillions of tokens nobody had yet admitted needing.",
+              "atom_ids": [
+                "atm_a2003a"
+              ],
+              "orthogonality_score": 0.994
+            },
+            {
+              "lens_id": "adversarial_auditor",
+              "label": "AUDIT",
+              "stance": "audit",
+              "headline": "Aggregate Victory, Subtask Defeats",
+              "body": "Audited closely, Chinchilla's 67.6% headline fractures. It still loses to the four-times-larger Gopher on formal logic, college mathematics, econometrics, and moral scenarios, precisely the reasoning-heavy subtasks where scale bought capability that extra data could not replicate. The tidy 0.50/0.50 parity also softens under Approach 3's parametric fit, a=0.46 and b=0.54. The aggregate win is real, but textbook symmetry hides uneven gains and fit-dependent exponents.",
+              "atom_ids": [
+                "atm_8af672",
+                "atm_042916"
+              ],
+              "orthogonality_score": 0.997
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.012,
+            "concrete_density": 4.67
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "sec_28153c",
+      "number_label": "08.3",
+      "title": "Latent Space Escapes the Lab",
+      "blocks": [
+        {
+          "block_id": "blk_b24291",
+          "prose": "On December 20, 2021, the first page of arXiv:2112.10752 carried a plain sentence with an expensive consequence. Robin Rombach and Björn Ommer proposed moving iterative denoising — the slow removal of noise, step by step, to coax an image out of static — out of costly pixel space and into the compressed latent grid of a pretrained perceptual autoencoder, a smaller representation that preserved what eyes notice while discarding raw detail. Text cross-attention, layers that let words steer each denoising step, supplied the conditioning. Training could then fit limited computational resources without surrendering quality or flexibility. Eight months later, on August 22, 2022, Stability AI released open Stable Diffusion v1.4 weights built on that latent design, sized to run locally on consumer gaming GPUs under 10GB.",
+          "bindings": [
+            {
+              "sentence": "On December 20, 2021, the first page of arXiv:2112.10752 carried a plain sentence with an expensive consequence.",
+              "atom_ids": [
+                "atm_50c801"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Robin Rombach and Björn Ommer proposed moving iterative denoising — the slow removal of noise, step by step, to coax an image out of static — out of costly pixel space and into the compressed latent grid of a pretrained perceptual autoencoder, a smaller representation that preserved what eyes notice while discarding raw detail.",
+              "atom_ids": [
+                "atm_50c801",
+                "atm_7bf72d"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Text cross-attention, layers that let words steer each denoising step, supplied the conditioning.",
+              "atom_ids": [
+                "atm_50c801",
+                "atm_7bf72d"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Training could then fit limited computational resources without surrendering quality or flexibility.",
+              "atom_ids": [
+                "atm_50c801"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Eight months later, on August 22, 2022, Stability AI released open Stable Diffusion v1.4 weights built on that latent design, sized to run locally on consumer gaming GPUs under 10GB.",
+              "atom_ids": [
+                "atm_50c801"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "systems_builder",
+              "label": "SYSTEMS",
+              "stance": "mechanism",
+              "headline": "48-Fold Compression Made Diffusion Local",
+              "body": "The bottleneck was arithmetic, not aesthetics. Encoding 512×512×3 pixels into a 64×64×4 latent at spatial factor f=8 cuts tensor size 48-fold before denoising begins. That shrinkage lets an 860M-parameter time-conditional UNet run dozens of sequential steps against frozen CLIP embeddings, attending to text at every layer, within 4–8 GB of consumer VRAM in seconds — replacing the hundreds of datacenter GPU-days pixel-space diffusion demanded for comparable training.",
+              "atom_ids": [
+                "atm_7bf72d"
+              ],
+              "orthogonality_score": 0.963
+            },
+            {
+              "lens_id": "adversarial_auditor",
+              "label": "AUDIT",
+              "stance": "audit",
+              "headline": "Latent Speed, Borrowed Memory, Broken Hands",
+              "body": "Carlini et al. forensic audits narrowed the quality claim: targeted prompts extracted near-identical watermarked stock photos and portraits, proving latent cross-attention memorized rather than generalized. Simultaneously, anatomy audits exposed six-fingered hands, gibberish signs, and failed tests like 'a red cube on top of a blue sphere.' The f=8 compression preserved perceptual texture, not 3D structure. Efficiency depended on frozen CLIP embeddings whose spatial binding remained broken, hidden intact beneath photorealistic surfaces.",
+              "atom_ids": [
+                "atm_aea0ae",
+                "atm_7bf72d",
+                "atm_50c801"
+              ],
+              "orthogonality_score": 0.999
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.033,
+            "concrete_density": 4.22
+          }
+        },
+        {
+          "block_id": "blk_9b54e6",
+          "prose": "In late August 2022, three months before ChatGPT, that portability collided with the people it pictured. At the Colorado State Fair Fine Arts Competition on August 29, judges awarded the first-place blue ribbon in Emerging Digital Artists to Jason M. Allen for Théâtre D'opéra Spatial, an image made via Midjourney. In September, a different ledger accumulated on Lexica.art: more than 93,000 tracked Stable Diffusion prompts invoking Grzegorz Rutkowski by name, each summoning his fantasy style to mass-produce variations. The Polish illustrator had painted roughly 400 pictures across a career. Within weeks of the weights' release, his name now generated images at a rate his hand, however practiced, could never approach, and could never withdraw.",
+          "bindings": [
+            {
+              "sentence": "In late August 2022, three months before ChatGPT, that portability collided with the people it pictured.",
+              "atom_ids": [
+                "atm_50c801",
+                "atm_70cead"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "At the Colorado State Fair Fine Arts Competition on August 29, judges awarded the first-place blue ribbon in Emerging Digital Artists to Jason M. Allen for Théâtre D'opéra Spatial, an image made via Midjourney.",
+              "atom_ids": [
+                "atm_70cead"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "In September, a different ledger accumulated on Lexica.art: more than 93,000 tracked Stable Diffusion prompts invoking Grzegorz Rutkowski by name, each summoning his fantasy style to mass-produce variations.",
+              "atom_ids": [
+                "atm_70cead"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The Polish illustrator had painted roughly 400 pictures across a career.",
+              "atom_ids": [
+                "atm_70cead"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Within weeks of the weights' release, his name now generated images at a rate his hand, however practiced, could never approach, and could never withdraw.",
+              "atom_ids": [
+                "atm_70cead"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "long_duree_historian",
+              "label": "HISTORY",
+              "stance": "precedent",
+              "headline": "Baudelaire's Analogy Fails on Provenance",
+              "body": "Defenders reached for Baudelaire, who in 1859 denounced photography at the Paris Salon as art's mortal enemy, predicting mechanical likeness would corrupt painting. The analogy collapses on provenance: daguerreotypes seized unowned light falling on streets and sitters, commissioned optically. LAION-5B instead ingested 5.85 billion captioned Common Crawl pairs, including signed ArtStation, DeviantArt, and Getty portfolios without opt-out, folding competitors' labor directly into weights that then undercut them.",
+              "atom_ids": [
+                "atm_19c5da"
+              ],
+              "orthogonality_score": 0.998
+            },
+            {
+              "lens_id": "ethnographer",
+              "label": "ETHNOGRAPHY",
+              "stance": "testimony",
+              "headline": "He Googled His Own Name and Lost It",
+              "body": "Rutkowski did not first meet diffusion as a paper but as a search box. In September 2022 he told MIT Technology Review that Googling his own name returned synthetic dragons in his brushwork, indistinguishable at thumbnail scale and multiplying nightly as Discord users typed /imagine his style. His dread was archival, not abstract: 'I probably won't be able to find my work out there because the internet will be flooded with AI art.' Identity had become a prompt anyone could run.",
+              "atom_ids": [
+                "atm_9eeebc"
+              ],
+              "orthogonality_score": 0.995
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.014,
+            "concrete_density": 4.11
+          }
+        }
+      ]
+    }
+  ],
+  "lexicon_terms": [
+    {
+      "term": "In-context learning",
+      "slug": "in-context-learning",
+      "category": "mechanism",
+      "primer_title": "Language Models are Few-Shot Learners (arXiv:2005.14165)",
+      "primer_summary": "GPT-3 performs tasks from natural-language prompts and few-shot demonstrations specified purely via text interaction, with no gradient updates or fine-tuning, matching supervised fine-tuning on some tasks.",
+      "coined_at": "2020-05-28",
+      "coined_by": "Tom B. Brown and OpenAI co-authors",
+      "semantic_drift": "A model capability observed without weight updates became the vernacular craft of 'prompt engineering' in the summer-2020 API beta, and later a contested label when abrupt exact-match jumps were audited as metric artifacts over smooth loss decay.",
+      "chapter_refs": [
+        8
+      ],
+      "atom_ids": [
+        "atm_a425a9",
+        "atm_505d1b"
+      ]
+    },
+    {
+      "term": "Compute-Optimal Frontier (Chinchilla)",
+      "slug": "compute-optimal-frontier-chinchilla",
+      "category": "doctrine",
+      "primer_title": "Equal Parameter and Token Scaling (N ∝ C^0.50, D ∝ C^0.50)",
+      "primer_summary": "Hoffmann et al.'s March 2022 IsoFLOP law establishing that minimizing pre-training loss under a fixed FLOP budget C ≈ 6ND requires scaling parameters and training tokens in lockstep (~20 tokens per parameter).",
+      "coined_at": "2022-03-29",
+      "coined_by": "Hoffmann, Borgeaud, Mensch, Sifre et al. (DeepMind)",
+      "semantic_drift": "Halted the 2021 race toward undertrained 500B+ monoliths, then itself gave way to inference-optimal over-training (LLaMA training 7B–70B models on 1T–15T tokens to minimize serving cost).",
+      "chapter_refs": [
+        8
+      ],
+      "atom_ids": [
+        "atm_c54796",
+        "atm_68505a"
+      ]
+    },
+    {
+      "term": "Latent diffusion",
+      "slug": "latent-diffusion",
+      "category": "mechanism",
+      "primer_title": "High-Resolution Image Synthesis with Latent Diffusion Models (arXiv:2112.10752)",
+      "primer_summary": "Iterative denoising is moved from pixel space into the compressed latent grid of a pretrained autoencoder (e.g. 512x512x3 RGB to 64x64x4, f=8), steered by text cross-attention over CLIP embeddings, retaining quality on limited resources.",
+      "coined_at": "2021-12-20",
+      "coined_by": "Robin Rombach and Bjorn Ommer",
+      "semantic_drift": "A datacenter image-synthesis technique became a local, sub-10GB consumer-GPU artifact with Stable Diffusion v1.4 (August 22, 2022), then a cultural flashpoint over style invocation, memorization and provenance.",
+      "chapter_refs": [
+        8
+      ],
+      "atom_ids": [
+        "atm_50c801",
+        "atm_7bf72d"
+      ]
+    },
+    {
+      "term": "Scaling law (power-law scaling)",
+      "slug": "scaling-law-power-law-scaling",
+      "category": "paradigm",
+      "primer_title": "Scaling Laws for Neural Language Models (arXiv:2001.08361)",
+      "primer_summary": "Cross-entropy test loss follows smooth log-log power laws across seven orders of magnitude in model size, dataset size, and compute, with alpha_C ~ 0.050, largely indifferent to width or depth within wide limits.",
+      "coined_at": "2020-01-23",
+      "coined_by": "Jared Kaplan, Sam McCandlish, Dario Amodei, and OpenAI colleagues",
+      "semantic_drift": "From an empirical regularity of loss curves into an industrial planning doctrine: aspect-ratio invariance and predictable power laws made billion-dollar training clusters underwritable like thermodynamics.",
+      "chapter_refs": [
+        8
+      ],
+      "atom_ids": [
+        "atm_2c8a55",
+        "atm_1cf719"
+      ]
+    }
+  ],
+  "prophecies": [
+    {
+      "prophecy_id": "prp_38618f",
+      "speaker": "Jared Kaplan et al. (Scaling Laws for Neural Language Models)",
+      "stated_at": "2020-01-23",
+      "target_date": "2022-03-29",
+      "claim": "Optimal compute-efficient training scales model size as N_opt ∝ C^0.73 and dataset tokens slowly as D_opt ∝ C^0.27, training very large models on modest token counts.",
+      "falsifiable_condition": "IsoFLOP experiments matching cosine learning-rate decay horizons to token budgets test whether 0.73/0.27 beats 0.50/0.50 equal scaling.",
+      "status": "molted",
+      "verdict_summary": "Molted in March 2022: Hoffmann et al. proved un-matched learning-rate schedules had biased Kaplan's exponents; scaling N and D equally (70B Chinchilla on 1.4T tokens) decisively outperformed 280B Gopher and 530B MT-NLG.",
+      "chapter_number": 8,
+      "atom_ids": [
+        "atm_2c8a55",
+        "atm_c54796",
+        "atm_68505a"
+      ]
+    },
+    {
+      "prophecy_id": "prp_1ffd91",
+      "speaker": "73 Competitive Human Forecasters (Steinhardt Benchmark Poll)",
+      "stated_at": "2021-08-01",
+      "target_date": "2023-06-30",
+      "claim": "State-of-the-art 5-shot average accuracy across the 57-subject MMLU benchmark will reach 57.1% by June 2022 and 63.4% by June 2023.",
+      "falsifiable_condition": "Measured 5-shot MMLU accuracy of published language models on or before June 2023.",
+      "status": "falsified",
+      "verdict_summary": "Falsified fifteen months early: DeepMind's 70B Chinchilla reached 67.6% 5-shot MMLU in March 2022 (and GPT-4 hit 86.4% in March 2023), demonstrating how consistently human forecasters underestimated data-scaled Transformers.",
+      "chapter_number": 8,
+      "atom_ids": [
+        "atm_042916"
+      ]
+    },
+    {
+      "prophecy_id": "prp_ab08fb",
+      "speaker": "Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, Laurent Sifre, and DeepMind colleagues",
+      "stated_at": "2022-03-29",
+      "target_date": "2022-03-29",
+      "claim": "For compute-optimal training, model size and number of training tokens should be scaled equally: for every doubling of model size the number of training tokens should also be doubled (a=0.50, b=0.50), and a 70B model on 1.4T tokens at Gopher's 5.76e23 FLOP budget will outperform 280B Gopher.",
+      "falsifiable_condition": "Chinchilla fails to beat Gopher's 60.0% 5-shot MMLU at identical compute, or fitted exponents depart decisively from parity under matched cosine schedules.",
+      "status": "vindicated",
+      "verdict_summary": "Chinchilla reached 67.6% 5-shot MMLU vs Gopher 60.0% and GPT-3 43.9% at the same compute budget, though audits note exponent spread (Approach 3: a=0.46/b=0.54) and losses on four subtasks.",
+      "chapter_number": 8,
+      "atom_ids": [
+        "atm_042916",
+        "atm_c54796"
+      ]
+    },
+    {
+      "prophecy_id": "prp_cc64c8",
+      "speaker": "Grzegorz Rutkowski",
+      "stated_at": "2022-09-16",
+      "target_date": "2023-09-16",
+      "claim": "Within a year, the internet will be flooded with AI art so that the speaker probably won't be able to find his own work out there.",
+      "falsifiable_condition": "By September 2023, synthetic images invoking Grzegorz Rutkowski's name overwhelm search results for his work relative to his ~400 career paintings; the September 2022 ledger already showed 93,000+ prompts.",
+      "status": "pending",
+      "verdict_summary": "Early signal vindicated within weeks of the Stable Diffusion release (93,000+ name prompts, Colorado State Fair blue ribbon August 29, 2022); the one-year flooding claim remained open in the dossier.",
+      "chapter_number": 8,
+      "atom_ids": [
+        "atm_9eeebc",
+        "atm_70cead"
+      ]
+    }
+  ],
+  "cross_stratum_links": [
+    {
+      "link_id": "lnk_4d796e",
+      "from_chapter": 8,
+      "from_block_id": "blk_c1bb15",
+      "to_chapter": 9,
+      "to_block_id": "ch09_llama_escape",
+      "relation": "lineage",
+      "synthesis_note": "Chinchilla's demonstration that smaller models trained past 1.4T tokens beat bloated giants directly enabled Meta's February 2023 LLaMA 7B–65B models to run locally on consumer hardware.",
+      "supporting_atom_ids": [
+        "atm_c54796",
+        "atm_68505a"
+      ]
+    },
+    {
+      "link_id": "lnk_4946f1",
+      "from_chapter": 8,
+      "from_block_id": "blk_c1bb15",
+      "to_chapter": 12,
+      "to_block_id": "ch12_artist_suits",
+      "relation": "echoes",
+      "synthesis_note": "August 2022's Stable Diffusion v1.4 release and the 93,000 'by Greg Rutkowski' prompts fired the opening shot of Stratum III's copyright lawsuits, WGA labor clauses, and anti-slop backlash.",
+      "supporting_atom_ids": [
+        "atm_50c801",
+        "atm_70cead",
+        "atm_9eeebc"
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "artifact_id": "art_dd83ed",
+      "source_id": "arxiv_stratum2_primary",
+      "title": "Scaling Laws for Neural Language Models",
+      "canonical_url": "https://arxiv.org/abs/2001.08361v1",
+      "published_at": "2020-01-23",
+      "media_type": "pdf",
+      "content_sha256": "a41bd7877fd1a6bcbba096b2619618bd2f90e02488f2365644903eb2f7c6a494",
+      "authors": [
+        "Jared Kaplan",
+        "Sam McCandlish",
+        "Tom Henighan",
+        "Tom B. Brown",
+        "Benjamin Chess",
+        "Rewon Child",
+        "Scott Gray",
+        "Alec Radford",
+        "Jeffrey Wu",
+        "Dario Amodei"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_c94a84",
+      "source_id": "arxiv_stratum2_primary",
+      "title": "Language Models are Few-Shot Learners",
+      "canonical_url": "https://arxiv.org/abs/2005.14165v4",
+      "published_at": "2020-05-28",
+      "media_type": "pdf",
+      "content_sha256": "bf677af6bf7aa74ea3f370d3f877ab98d6cddc4981dc34c4b0f900f4815194d7",
+      "authors": [
+        "Tom B. Brown",
+        "Benjamin Mann",
+        "Nick Ryder",
+        "Melanie Subbiah",
+        "Jared Kaplan",
+        "Prafulla Dhariwal",
+        "Arvind Neelakantan",
+        "Pranav Shyam",
+        "Girish Sastry",
+        "Amanda Askell",
+        "Sandhini Agarwal",
+        "Ariel Herbert-Voss",
+        "Gretchen Krueger",
+        "Tom Henighan",
+        "Rewon Child",
+        "Aditya Ramesh",
+        "Daniel M. Ziegler",
+        "Jeffrey Wu",
+        "Clemens Winter",
+        "Christopher Hesse",
+        "Mark Chen",
+        "Eric Sigler",
+        "Mateusz Litwin",
+        "Scott Gray",
+        "Benjamin Chess",
+        "Jack Clark",
+        "Christopher Berner",
+        "Sam McCandlish",
+        "Alec Radford",
+        "Ilya Sutskever",
+        "Dario Amodei"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_eb250f",
+      "source_id": "arxiv_stratum2_primary",
+      "title": "Training Compute-Optimal Large Language Models",
+      "canonical_url": "https://arxiv.org/abs/2203.15556v1",
+      "published_at": "2022-03-29",
+      "media_type": "pdf",
+      "content_sha256": "3fd3632a8ef48171bd25282990221d49535d75356192f068b3b2ebe08f2aedd4",
+      "authors": [
+        "Jordan Hoffmann",
+        "Sebastian Borgeaud",
+        "Arthur Mensch",
+        "Elena Buchatskaya",
+        "Trevor Cai",
+        "Eliza Rutherford",
+        "Diego de Las Casas",
+        "Lisa Anne Hendricks",
+        "Johannes Welbl",
+        "Aidan Clark",
+        "Tom Hennigan",
+        "Eric Noland",
+        "Katie Millican",
+        "George van den Driessche",
+        "Bogdan Damoc",
+        "Aurelia Guy",
+        "Simon Osindero",
+        "Karen Simonyan",
+        "Erich Elsen",
+        "Jack W. Rae",
+        "Oriol Vinyals",
+        "Laurent Sifre"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_2950c7",
+      "source_id": "arxiv_stratum2_primary",
+      "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+      "canonical_url": "https://arxiv.org/abs/2112.10752v2",
+      "published_at": "2021-12-20",
+      "media_type": "pdf",
+      "content_sha256": "56837132c7725220a9968c35ee42abfb267ebba0fcade9be7a143855de26b2f2",
+      "authors": [
+        "Robin Rombach",
+        "Andreas Blattmann",
+        "Dominik Lorenz",
+        "Patrick Esser",
+        "Björn Ommer"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_a2b4ba",
+      "source_id": "stratum_2_primary_archive",
+      "title": "Stable Diffusion v1.4 Open-Weight Release (Aug 22, 2022), Colorado State Fair Fine Arts Registry & Lexica Prompt Ledger",
+      "canonical_url": "https://stability.ai/news/stable-diffusion-public-release",
+      "published_at": "2022-08-22",
+      "media_type": "post",
+      "content_sha256": "c6229875a50bb8d4c038529dc853dadb95cd6dfd445d36719057ecc80473c266",
+      "authors": [
+        "Stability AI",
+        "CompVis",
+        "Jason M. Allen",
+        "Grzegorz Rutkowski"
+      ],
+      "archive_uri": null
+    }
+  ],
+  "edition": "2026.12",
+  "compiled_at": "2026-12-10T07:30:01+00:00"
+}

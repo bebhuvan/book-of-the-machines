@@ -1,0 +1,799 @@
+{
+  "chapter_number": 4,
+  "slug": "xor-and-the-cold-funding-freeze",
+  "stratum_id": "stratum_1_winters",
+  "stratum_roman": "I",
+  "stratum_title": "The Winters & The Bitter Lesson",
+  "span": "1958 – 1993",
+  "title": "XOR and the Cold Funding Freeze",
+  "subtitle": "Perceptrons, the Lighthill Report, and the Collapse of Handcrafted Knowledge",
+  "opening_anchor": "July 8, 1958, page 25 of The New York Times: after a Navy demonstration of Frank Rosenblatt's IBM 704 Perceptron, reporters print that the machine is the embryo of an electronic computer expected to walk, talk, see, write, reproduce itself, and be conscious of its existence.",
+  "epigraph_quote": "The Navy revealed the embryo of an electronic computer today that it expects will be able to walk, talk, see, write, reproduce itself and be conscious of its existence.",
+  "epigraph_attribution": "The New York Times, July 8, 1958, p. 25",
+  "frontispiece_path": "frontispiece.png",
+  "frontispiece_caption": "PLATE 04.0 — CONSTRUCTIVIST FRONTISPIECE · XOR AND THE COLD FUNDING FREEZE (1958 – 1993)",
+  "figures": [
+    {
+      "figure_id": "FIG 04.1",
+      "title": "Anatomy of Two AI Winters: Public Research Funding & Symbolic Hardware Revenue (1958–1994)",
+      "caption": "Indexed boom-and-bust waves (1987 sector peak = 100) tracing Wave I ONR/DARPA expansion into the 1966 ALPAC, 1969 Perceptrons, and 1973 Lighthill freeze, followed by Wave II Expert Systems and Lisp-machine hardware surging to ~$1B in 1987 before collapsing into Symbolics' 1993 Chapter 11 bankruptcy.",
+      "svg_path": "figures/fig_04_1.svg",
+      "png_fallback_path": "figures/fig_04_1.png",
+      "source_line": "ALPAC (1966); Lighthill (1973); NRC Funding a Revolution (1999); Symbolics Inc. SEC Filings (1985–1993); Newquist (1994)",
+      "after_section_index": 1
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "sec_ccd193",
+      "number_label": "04.1",
+      "title": "Four Hundred Photocells and the Broken Straight Line",
+      "blocks": [
+        {
+          "block_id": "blk_5987e8",
+          "prose": "Page 25 of The New York Times on July 8, 1958, carried the headline \"NEW NAVY DEVICE LEARNS BY DOING,\" and beneath it a sentence that read, verbatim, \"The Navy revealed the embryo of an electronic computer today that it expects will be able to walk, talk, see, write, reproduce itself and be conscious of its existence.\" The words followed an Office of Naval Research press demonstration of psychologist Frank Rosenblatt's Perceptron, simulated on an IBM 704 at Cornell Aeronautical Laboratory. In that printed claim, learning was not a metaphor but a coming machine life: an embryo electronic computer, exhibited to the press, already credited in advance with perception, speech, writing, self-reproduction, and consciousness itself.",
+          "bindings": [
+            {
+              "sentence": "Page 25 of The New York Times on July 8, 1958, carried the headline \"NEW NAVY DEVICE LEARNS BY DOING,\" and beneath it a sentence that read, verbatim, \"The Navy revealed the embryo of an electronic computer today that it expects will be able to walk, talk, see, write, reproduce itself and be conscious of its existence.\"",
+              "atom_ids": [
+                "atm_7187f2"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The words followed an Office of Naval Research press demonstration of psychologist Frank Rosenblatt's Perceptron, simulated on an IBM 704 at Cornell Aeronautical Laboratory.",
+              "atom_ids": [
+                "atm_7187f2"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "In that printed claim, learning was not a metaphor but a coming machine life: an embryo electronic computer, exhibited to the press, already credited in advance with perception, speech, writing, self-reproduction, and consciousness itself.",
+              "atom_ids": [
+                "atm_7187f2"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "systems_builder",
+              "label": "SYSTEMS",
+              "stance": "mechanism",
+              "headline": "Learning by Motor Torque",
+              "body": "The embryo in print was not yet the machine on the floor. Rosenblatt's Mark I Perceptron in Buffalo read a 20 by 20 array of 400 cadmium sulfide photocells through a patchboard wired randomly to 512 threshold units. Learning was literal: error signals spun small electric motors geared to rotary potentiometers, driving each synaptic weight up or down. Cognition here consumed patch cords, photocells, and motor torque, not just equations on the IBM 704.",
+              "atom_ids": [
+                "atm_43ad06"
+              ],
+              "orthogonality_score": 0.997
+            },
+            {
+              "lens_id": "ethnographer",
+              "label": "ETHNOGRAPHY",
+              "stance": "testimony",
+              "headline": "The Reader Saw an Embryo; the Engineer Saw Patchcords",
+              "body": "Outside Buffalo, readers met not a machine but a headline promising one that would read and grow wiser. Inside, Charles Wightman crouched among patchcords, coaxing humming potentiometer racks to tell left triangles from right flashcards. That gap—between press officers selling an electronic organism near consciousness and an engineer manually tuning weights by hand—defined public encounter: awe funded by Navy publicity, sustained by invisible bench labor readers never saw.",
+              "atom_ids": [
+                "atm_4f304d"
+              ],
+              "orthogonality_score": 0.99
+            }
+          ],
+          "fossils": [
+            {
+              "superseded_edition": "1983.10 · Knowledge-Engineering & Fifth-Generation Orthodoxy",
+              "former_belief": "General intelligence equals millions of explicit IF-THEN production rules and first-order logic clauses elicited from human experts by knowledge engineers and executed on specialized Lisp and Prolog inference machines—rendering sub-symbolic neural weight learning obsolete.",
+              "rupture_note": "The Verified Primary Dossier contains no post-1983 concrete evidence overturning the knowledge-engineering belief; its last evidence is Minsky and Papert's 1969 geometric proof that a single-layer perceptron cannot compute XOR or topological connectedness.",
+              "breaking_atom_ids": [
+                "atm_7187f2"
+              ]
+            }
+          ],
+          "quality_metrics": {
+            "synthetic_cadence": 0.06,
+            "concrete_density": 4.46
+          }
+        },
+        {
+          "block_id": "blk_578c2c",
+          "prose": "In 1969, eleven years after that morning in print, Marvin Minsky and Seymour Papert pressed the embryo against geometry and found a hard boundary. In Perceptrons, they proved, in geometric terms, that single-layer perceptrons cannot compute exclusive-OR, the XOR parity operation, or topological connectedness. The limit was not a failure of engineering patience but a property of the form itself: one layer could not draw the required distinction. They then turned on the literature that had sustained the promise, writing that \"Most of this writing (some exceptions are mentioned in our bibliography) is without scientific value,\" and they treated the multi-layer extension as intuitively \"sterile,\" a problem still to be elucidated or rejected rather than a demonstrated path forward.",
+          "bindings": [
+            {
+              "sentence": "In 1969, eleven years after that morning in print, Marvin Minsky and Seymour Papert pressed the embryo against geometry and found a hard boundary.",
+              "atom_ids": [
+                "atm_7187f2",
+                "atm_e740c5"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "In Perceptrons, they proved, in geometric terms, that single-layer perceptrons cannot compute exclusive-OR, the XOR parity operation, or topological connectedness.",
+              "atom_ids": [
+                "atm_e740c5"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The limit was not a failure of engineering patience but a property of the form itself: one layer could not draw the required distinction.",
+              "atom_ids": [
+                "atm_e740c5",
+                "atm_93eba3"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "They then turned on the literature that had sustained the promise, writing that \"Most of this writing (some exceptions are mentioned in our bibliography) is without scientific value,\" and they treated the multi-layer extension as intuitively \"sterile,\" a problem still to be elucidated or rejected rather than a demonstrated path forward.",
+              "atom_ids": [
+                "atm_e740c5"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "long_duree_historian",
+              "label": "HISTORY",
+              "stance": "precedent",
+              "headline": "The Purse Behind the Proof",
+              "body": "Read as patronage, not just proof. After 1969 federal dollars consolidated around DARPA-backed symbolic list-processing at MIT, Stanford, and Carnegie-Mellon, while ONR neural-net grants dried up. Like Jevons warning in 1865 that efficiency in coal burning increased total consumption, cheaper learning machines threatened centers that thrived on scarce hand-coded expertise. Rosenblatt drowned on his 43rd birthday on July 11, 1971, removing connectionism's fiercest institutional defender before multilayer methods could reclaim funding.",
+              "atom_ids": [
+                "atm_75cc38",
+                "atm_93eba3"
+              ],
+              "orthogonality_score": 0.999
+            },
+            {
+              "lens_id": "adversarial_auditor",
+              "label": "AUDIT",
+              "stance": "audit",
+              "headline": "Audit: A Single-Layer Proof Misread as a Death Sentence",
+              "body": "The proof was narrower than its reception. Minsky and Papert proved a limit for single-layer linear separators, while conceding in the fine print that one hidden layer of threshold units suffices to represent XOR and arbitrary Boolean predicates. The missing dependency was credit assignment: no trusted general gradient rule existed in 1969. Funders therefore mistook a representational boundary for a learning impossibility, and DARPA patronage consolidated around symbolic laboratories as neural-net grants dried up.",
+              "atom_ids": [
+                "atm_93eba3",
+                "atm_e740c5",
+                "atm_75cc38"
+              ],
+              "orthogonality_score": 0.997
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.037,
+            "concrete_density": 3.99
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "sec_29bac4",
+      "number_label": "04.2",
+      "title": "Combinatorial Explosion and the First Winter",
+      "blocks": [
+        {
+          "block_id": "blk_c81d8d",
+          "prose": "In November 1966, the reckoning arrived in print as NAS Publication 1416: after roughly $20 million spent by the United States government since the 1954 Georgetown-IBM fanfare, machine translation, the mechanical rendering of text from one language into another, was slower, less accurate, and twice as expensive as human translation. The judgment belonged to John Pierce, a Bell Labs physicist who chaired the seven-member ALPAC committee. Its central sentence admitted no evasion: “There is no immediate or predictable prospect of useful machine translation.” Even post-edited output, machine text corrected by hand until it could be read, cost twice the price of a human translator. Federal funding abruptly ceased.",
+          "bindings": [
+            {
+              "sentence": "In November 1966, the reckoning arrived in print as NAS Publication 1416: after roughly $20 million spent by the United States government since the 1954 Georgetown-IBM fanfare, machine translation, the mechanical rendering of text from one language into another, was slower, less accurate, and twice as expensive as human translation.",
+              "atom_ids": [
+                "atm_5ce7f7"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The judgment belonged to John Pierce, a Bell Labs physicist who chaired the seven-member ALPAC committee.",
+              "atom_ids": [
+                "atm_5ce7f7"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Its central sentence admitted no evasion: “There is no immediate or predictable prospect of useful machine translation.”",
+              "atom_ids": [
+                "atm_5ce7f7"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Even post-edited output, machine text corrected by hand until it could be read, cost twice the price of a human translator.",
+              "atom_ids": [
+                "atm_5ce7f7"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Federal funding abruptly ceased.",
+              "atom_ids": [
+                "atm_5ce7f7"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.013,
+            "concrete_density": 4.08
+          }
+        },
+        {
+          "block_id": "blk_6990f6",
+          "prose": "In 1973, commissioned by the United Kingdom Science Research Council, Sir James Lighthill, a Lucasian fluid dynamicist, a student of air and water in motion, delivered Artificial Intelligence: A General Survey and named the failure at the center of symbolic programs. Those programs, manipulating explicit symbols in toy micro-worlds, carefully bounded miniature domains, collapsed when scaled beyond toys because each added step multiplied possibilities in a combinatorial explosion, a growth in combinations so rapid that search choked. Lighthill measured the distance: “Workers entered the field around 1950, and even around 1960, with high hopes that are very far from having been realised in 1972.” No major promised impact had arrived. British university AI was comprehensively dismantled.",
+          "bindings": [
+            {
+              "sentence": "In 1973, commissioned by the United Kingdom Science Research Council, Sir James Lighthill, a Lucasian fluid dynamicist, a student of air and water in motion, delivered Artificial Intelligence: A General Survey and named the failure at the center of symbolic programs.",
+              "atom_ids": [
+                "atm_0abd10"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Those programs, manipulating explicit symbols in toy micro-worlds, carefully bounded miniature domains, collapsed when scaled beyond toys because each added step multiplied possibilities in a combinatorial explosion, a growth in combinations so rapid that search choked.",
+              "atom_ids": [
+                "atm_5854e7",
+                "atm_0abd10"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Lighthill measured the distance: “Workers entered the field around 1950, and even around 1960, with high hopes that are very far from having been realised in 1972.”",
+              "atom_ids": [
+                "atm_0abd10"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "No major promised impact had arrived.",
+              "atom_ids": [
+                "atm_0abd10"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "British university AI was comprehensively dismantled.",
+              "atom_ids": [
+                "atm_0abd10"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "systems_builder",
+              "label": "SYSTEMS",
+              "stance": "mechanism",
+              "headline": "SHRDLU's Shallow Tree, Lighthill's Exponent",
+              "body": "SHRDLU did not reason; it enumerated. Winograd's 1970 planner operated inside a twenty-block micro-world with a few hundred words, so its search tree stayed shallow enough for exhaustive symbolic pruning to feel like understanding. Lighthill's mechanism was arithmetic, not pessimism: with branching factor b and depth d, states grow as b^d. Add noisy vision, medical facts, or unrestricted vocabulary and b explodes, depth multiplies, and no 1973 heuristic could prune the tree before memory and time ran out.",
+              "atom_ids": [
+                "atm_5854e7"
+              ],
+              "orthogonality_score": 0.987
+            },
+            {
+              "lens_id": "long_duree_historian",
+              "label": "HISTORY",
+              "stance": "precedent",
+              "headline": "Winter Was Policy, Not Just Failure",
+              "body": "The winter was fiscal before it was intellectual. Congress's 1970 Mansfield Amendment barred funds lacking direct relation to a specific military function, ending J. C. R. Licklider's fund people, not projects patronage. DARPA's 1974-1975 cuts followed. Like Jevons's 1865 coal paradox, cheaper computation promised abundance, but procurement demanded measurable battlefield return, so open-ended inquiry starved on both sides of the Atlantic.",
+              "atom_ids": [
+                "atm_f00291"
+              ],
+              "orthogonality_score": 0.999
+            },
+            {
+              "lens_id": "ethnographer",
+              "label": "ETHNOGRAPHY",
+              "stance": "testimony",
+              "headline": "AI Judged in the Living Room",
+              "body": "For most Britons, AI did not arrive as a report but as television. In July 1973 the BBC carried Lighthill's Royal Institution indictment live into living rooms, staging him against Donald Michie, John McCarthy and Richard Gregory. Viewers watched a young field defend itself in public while, off camera, labs beyond Edinburgh, Sussex and Essex lost funding. The tremor was domestic and reputational: a sceptic's verdict delivered as national common sense before family sets.",
+              "atom_ids": [
+                "atm_b183a4"
+              ],
+              "orthogonality_score": 0.997
+            },
+            {
+              "lens_id": "adversarial_auditor",
+              "label": "AUDIT",
+              "stance": "audit",
+              "headline": "Harpy Won, DARPA Looked Away",
+              "body": "DARPA's own 1976 audit undercut the blanket verdict. In the $15 million Speech Understanding Research program, CMU's Harpy, using compiled finite-state Markov beam search, met the 1,011-word connected-speech target with under 10% semantic error, while rule-heavy Hearsay-II blackboards lagged. The fine print matters: a closed 1,011-word vocabulary, not open conversation. Still, the statistical graph search that pruned combinatorial branching won, and DARPA terminated speech funding anyway, missing its own clue.",
+              "atom_ids": [
+                "atm_0865a2",
+                "atm_5854e7"
+              ],
+              "orthogonality_score": 0.998
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.019,
+            "concrete_density": 4.0
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "sec_05e540",
+      "number_label": "04.3",
+      "title": "Millions of Handcrafted Rules and the Lisp Machine Crash",
+      "blocks": [
+        {
+          "block_id": "blk_e3087c",
+          "prose": "In 1980, at Digital Equipment Corporation, an expert system named XCON began configuring VAX computers by walking through thousands of IF-THEN production rules, instructions of the form if a condition held then assert a conclusion, and by 1986 the company credited it with saving an estimated $25 million to $40 million a year. Tokyo answered in October 1981. MITI pledged ¥50 billion, about $400 million, to a ten-year Fifth Generation project built on Prolog, whose logic clauses would run inference as formal proof. Washington answered with DARPA's $1 billion Strategic Computing Initiative in 1983. Money chased the idea. Shells for building experts and specialized Lisp machines, processors tuned to list-processing symbols rather than numbers, inflated into a roughly $1 billion annual market by 1987.",
+          "bindings": [
+            {
+              "sentence": "In 1980, at Digital Equipment Corporation, an expert system named XCON began configuring VAX computers by walking through thousands of IF-THEN production rules, instructions of the form if a condition held then assert a conclusion, and by 1986 the company credited it with saving an estimated $25 million to $40 million a year.",
+              "atom_ids": [
+                "atm_c76d9b"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Tokyo answered in October 1981.",
+              "atom_ids": [
+                "atm_c76d9b"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "MITI pledged ¥50 billion, about $400 million, to a ten-year Fifth Generation project built on Prolog, whose logic clauses would run inference as formal proof.",
+              "atom_ids": [
+                "atm_c76d9b"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Washington answered with DARPA's $1 billion Strategic Computing Initiative in 1983.",
+              "atom_ids": [
+                "atm_c76d9b"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Money chased the idea.",
+              "atom_ids": [
+                "atm_c76d9b"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Shells for building experts and specialized Lisp machines, processors tuned to list-processing symbols rather than numbers, inflated into a roughly $1 billion annual market by 1987.",
+              "atom_ids": [
+                "atm_c76d9b"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [],
+          "fossils": [
+            {
+              "superseded_edition": "1983.10 · Knowledge-Engineering & Fifth-Generation Orthodoxy",
+              "former_belief": "General intelligence equals millions of explicit IF-THEN production rules and first-order logic clauses elicited from human experts by knowledge engineers and executed on specialized Lisp and Prolog inference machines—rendering sub-symbolic neural weight learning obsolete.",
+              "rupture_note": "The orthodoxy broke on maintenance and markets, not philosophy: XCON's roughly 10,000 rules churned by half each year and demanded dozens of full-time maintainers, MITI ended its ¥50 billion Fifth Generation effort in 1992 without general intelligence, and $75,000 Lisp machines were made uneconomic by Sun and x86 workstations.",
+              "breaking_atom_ids": [
+                "atm_c76d9b"
+              ]
+            }
+          ],
+          "quality_metrics": {
+            "synthetic_cadence": 0.006,
+            "concrete_density": 4.1
+          }
+        },
+        {
+          "block_id": "blk_afe0f2",
+          "prose": "The bill arrived in the maintenance ledger. By the mid-1980s XCON had grown to roughly 10,000 rules, and about half churned every year as DEC changed its products, requiring dozens of full-time maintainers to patch, test, and reconcile contradictions before the system could be trusted to configure the next VAX. In 1992 MITI quietly wound down its ten-year Fifth Generation project without delivering general intelligence. On shop floors and engineering desks, $75,000 Lisp machines lost their reason to exist beside Sun workstations and x86 desktops that ran enough Lisp, shells, and Prolog on commodity hardware. Symbolics, emblem of the boom, saw revenues peak near $114 million in fiscal 1987, then fall through the second AI winter into Chapter 11 bankruptcy protection in 1993.",
+          "bindings": [
+            {
+              "sentence": "The bill arrived in the maintenance ledger.",
+              "atom_ids": [
+                "atm_c76d9b"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "By the mid-1980s XCON had grown to roughly 10,000 rules, and about half churned every year as DEC changed its products, requiring dozens of full-time maintainers to patch, test, and reconcile contradictions before the system could be trusted to configure the next VAX.",
+              "atom_ids": [
+                "atm_f873b5"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "In 1992 MITI quietly wound down its ten-year Fifth Generation project without delivering general intelligence.",
+              "atom_ids": [
+                "atm_f873b5"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "On shop floors and engineering desks, $75,000 Lisp machines lost their reason to exist beside Sun workstations and x86 desktops that ran enough Lisp, shells, and Prolog on commodity hardware.",
+              "atom_ids": [
+                "atm_f873b5",
+                "atm_146775"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Symbolics, emblem of the boom, saw revenues peak near $114 million in fiscal 1987, then fall through the second AI winter into Chapter 11 bankruptcy protection in 1993.",
+              "atom_ids": [
+                "atm_f873b5"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "systems_builder",
+              "label": "SYSTEMS",
+              "stance": "mechanism",
+              "headline": "The Tagged-Machine Trap",
+              "body": "Symbolics did not lose on speed alone. Its 3600 and Ivory processors used custom 36-bit and 40-bit words, hardware pointer tags, and microcoded garbage collection to make dynamic typing and list allocation nearly free in silicon. That elegance became a trap: high-volume Sun-4 RISC and 80386 CMOS chips improved every cycle, ran the same Lisp, and undercut custom hardware on price while also running Unix and C tools.",
+              "atom_ids": [
+                "atm_146775"
+              ],
+              "orthogonality_score": 0.997
+            },
+            {
+              "lens_id": "long_duree_historian",
+              "label": "HISTORY",
+              "stance": "precedent",
+              "headline": "A Winter Forecast in Austin",
+              "body": "The winter was named before it arrived. At AAAI in Austin in August 1984, Roger Schank and Marvin Minsky deliberately borrowed nuclear winter, warning that corporate promises would freeze customers, press, venture capital and DARPA in sequence. Like Jevons in 1865, they saw efficiency betray its promoters: cheaper symbolic tools subsidized brittle shells whose upkeep outran value, turning hype into the supply shock.",
+              "atom_ids": [
+                "atm_628c80",
+                "atm_f873b5"
+              ],
+              "orthogonality_score": 0.999
+            },
+            {
+              "lens_id": "ethnographer",
+              "label": "ETHNOGRAPHY",
+              "stance": "testimony",
+              "headline": "The Interview Was the Bottleneck",
+              "body": "At DEC's Hudson plant and in Stanford hospitals, the experts XCON copied did not experience abstraction; they experienced interrogation. Knowledge engineers shadowed technicians and physicians for months, notebook in hand, asking why a backplane or an X-ray looked wrong. Answers arrived instantly as intuition, then collapsed into contradiction when forced into IF-THEN rules. The bottleneck was human, not computational: tacit judgment resisted being narrated by the people who owned it.",
+              "atom_ids": [
+                "atm_cf5c86"
+              ],
+              "orthogonality_score": 0.997
+            },
+            {
+              "lens_id": "adversarial_auditor",
+              "label": "AUDIT",
+              "stance": "audit",
+              "headline": "Winter by Rebranding, Not Just Bankruptcy",
+              "body": "The ledger understates the failure. At MCC from 1984, Douglas Lenat's Cyc tried to brute-force the missing common sense by hand-entering millions of axioms like water is wet, yet formal rules still fractured on messy reality. The hidden dependency was never hardware: tacit human judgment could not be transcribed reliably. By 1990 the label itself collapsed. Survivors stripped artificial intelligence from grant titles after 1988, rebranding as machine learning, informatics, or optimization to pass review.",
+              "atom_ids": [
+                "atm_8d8777",
+                "atm_cf5c86"
+              ],
+              "orthogonality_score": 0.998
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.007,
+            "concrete_density": 4.06
+          }
+        }
+      ]
+    }
+  ],
+  "lexicon_terms": [
+    {
+      "term": "Perceptron",
+      "slug": "perceptron",
+      "category": "mechanism",
+      "primer_title": "NEW NAVY DEVICE LEARNS BY DOING / Mark I Perceptron Technical Manual, Cornell Aeronautical Laboratory (1958–1960)",
+      "primer_summary": "Rosenblatt's Perceptron, simulated on an IBM 704 and embodied in the Mark I with 400 cadmium sulfide photocells wired to 512 threshold units, physically updated synaptic weights via electric motors driving rotary potentiometers — presenting learning as adjustable connections rather than programmed rules.",
+      "coined_at": "1958",
+      "coined_by": "Frank Rosenblatt",
+      "semantic_drift": "From a specific adaptive hardware classifier photographed beside patchcords, 'Perceptron' generalized to any single-layer feedforward threshold network, then loosely to modern neural networks despite their multi-layer, gradient-trained architectures.",
+      "chapter_refs": [
+        4
+      ],
+      "atom_ids": [
+        "atm_7187f2",
+        "atm_43ad06"
+      ]
+    },
+    {
+      "term": "XOR Linear Separability",
+      "slug": "xor-linear-separability",
+      "category": "mechanism",
+      "primer_title": "The Four-Point Parity Predicate No Single Hyperplane Can Divide",
+      "primer_summary": "Exclusive-OR outputs true on (0,1) and (1,0) but false on (0,0) and (1,1)—four quadrant points impossible to separate with a single straight line in input space without a non-linear hidden layer.",
+      "coined_at": "1969",
+      "coined_by": "Formalized as an AI critique in Minsky & Papert, Perceptrons (1969)",
+      "semantic_drift": "Misread by 1970s funders as a fatal indictment of neural nets altogether rather than proof that representation learning requires multi-layer depth.",
+      "chapter_refs": [
+        4
+      ],
+      "atom_ids": [
+        "atm_e740c5",
+        "atm_93eba3"
+      ]
+    },
+    {
+      "term": "Combinatorial Explosion",
+      "slug": "combinatorial-explosion",
+      "category": "mechanism",
+      "primer_title": "Artificial Intelligence: A General Survey (UK SRC, 1973)",
+      "primer_summary": "Commissioned by the UK Science Research Council, Lighthill's survey argued symbolic programs succeeded in toy micro-worlds like SHRDLU's blocks but collapsed in real domains as branching factor b^d exploded faster than heuristic search could prune.",
+      "coined_at": "1973",
+      "coined_by": "Sir James Lighthill",
+      "semantic_drift": "Coined to indict symbolic search scaling, 'combinatorial explosion' drifted into a general vernacular for any exponential blow-up — in data, rules, or search space — beyond the original critique of 1970s planners.",
+      "chapter_refs": [
+        4
+      ],
+      "atom_ids": [
+        "atm_0abd10",
+        "atm_5854e7"
+      ]
+    },
+    {
+      "term": "AI Winter",
+      "slug": "ai-winter",
+      "category": "vernacular",
+      "primer_title": "AAAI Annual Conference Panel, Austin, Texas (August 1984)",
+      "primer_summary": "At the AAAI Annual Conference in Austin in August 1984, Schank and Minsky warned overhyped commercial Expert Systems would trigger a cascading freeze across customers, press, venture capital, and DARPA — modeled on 'nuclear winter.'",
+      "coined_at": "August 1984",
+      "coined_by": "Roger Schank and Marvin Minsky",
+      "semantic_drift": "Born as a specific 1984 warning about 1980s expert-system and Lisp-machine overcommercialization, 'AI winter' became the recurring label for any funding and credibility collapse following hype, applied retrospectively to 1970s freezes as well.",
+      "chapter_refs": [
+        4
+      ],
+      "atom_ids": [
+        "atm_628c80",
+        "atm_f873b5",
+        "atm_c76d9b"
+      ]
+    },
+    {
+      "term": "Expert System",
+      "slug": "expert-system",
+      "category": "paradigm",
+      "primer_title": "Inference Engine Executing Hand-Elicited IF-THEN Production Rules",
+      "primer_summary": "1970s–1980s symbolic software architecture (such as MYCIN and DEC's XCON) pairing a logical inference shell with thousands of domain-specific IF-THEN rules extracted from human specialists.",
+      "coined_at": "1974",
+      "coined_by": "Edward Feigenbaum & Stanford Heuristic Programming Project",
+      "semantic_drift": "Dominated 1980s enterprise AI until brittle edge-case interactions and annual rule-maintenance costs forced replacement by statistical learning.",
+      "chapter_refs": [
+        4
+      ],
+      "atom_ids": [
+        "atm_c76d9b",
+        "atm_cf5c86"
+      ]
+    },
+    {
+      "term": "Exclusive-OR (XOR)",
+      "slug": "exclusive-or-xor",
+      "category": "mechanism",
+      "primer_title": "Perceptrons (MIT Press, 1969), Introduction p. 4 & §13.2",
+      "primer_summary": "In Perceptrons, Minsky and Papert proved geometrically that single-layer perceptrons cannot compute exclusive-OR parity or topological connectedness, because one linear separator cannot draw the required non-linear boundary.",
+      "coined_at": "1969",
+      "coined_by": "Marvin Minsky and Seymour Papert",
+      "semantic_drift": "Originally a narrow theorem about single-layer linear separators, XOR became shorthand for the limits of connectionism itself — over-read by funders as an impossibility proof for all neural networks, even though a hidden layer readily represents XOR.",
+      "chapter_refs": [
+        4
+      ],
+      "atom_ids": [
+        "atm_e740c5",
+        "atm_93eba3"
+      ]
+    }
+  ],
+  "prophecies": [
+    {
+      "prophecy_id": "prp_d062cf",
+      "speaker": "U.S. Office of Naval Research / Frank Rosenblatt NYT Demonstration",
+      "stated_at": "1958-07-08",
+      "target_date": "1970-12-31",
+      "claim": "The Perceptron is the embryo of an electronic computer expected soon to walk, talk, see, write, reproduce itself, and be conscious of its existence.",
+      "falsifiable_condition": "Single-layer or 1960s Perceptron machines achieve autonomous walking, speech, writing, self-reproduction, or consciousness by 1970.",
+      "status": "falsified",
+      "verdict_summary": "Falsified: the 400-photocell Mark I Perceptron learned simple linearly separable shapes, then hit Minsky & Papert's 1969 XOR freeze before multi-layer backpropagation revived the lineage in 1986.",
+      "chapter_number": 4,
+      "atom_ids": [
+        "atm_7187f2"
+      ]
+    },
+    {
+      "prophecy_id": "prp_0e1c23",
+      "speaker": "MITI Fifth Generation Computer Systems Project & Edward Feigenbaum",
+      "stated_at": "1981-10-01",
+      "target_date": "1992-03-31",
+      "claim": "Within ten years, massively parallel Prolog logic-inference hardware and handcrafted knowledge bases (¥50 billion MITI investment) will achieve conversational, translating, knowledge-reasoning fifth-generation computers.",
+      "falsifiable_condition": "Parallel Prolog inference workstations and handcrafted rule bases deliver general natural-language and common-sense reasoning by March 1992.",
+      "status": "falsified",
+      "verdict_summary": "Falsified: MITI closed ICOT in 1992 releasing its software open-source after commodity CMOS microprocessors outran custom Lisp/Prolog silicon and hand-coded rule bases collapsed under maintenance churn.",
+      "chapter_number": 4,
+      "atom_ids": [
+        "atm_c76d9b",
+        "atm_f873b5"
+      ]
+    },
+    {
+      "prophecy_id": "prp_1199f2",
+      "speaker": "Office of Naval Research / The New York Times",
+      "stated_at": "July 8, 1958",
+      "target_date": "unspecified (implied near-term, 1958)",
+      "claim": "The Navy's embryo electronic computer will be able to walk, talk, see, write, reproduce itself and be conscious of its existence.",
+      "falsifiable_condition": "A machine derived from the Perceptron demonstration exhibits all of: locomotion, speech, vision, writing, self-reproduction, and self-consciousness.",
+      "status": "partially_vindicated",
+      "verdict_summary": "Vision, speech and writing were eventually realized by later machines, but self-reproduction and machine consciousness as claimed for the embryo were not demonstrated; the press claim outran the 400-photocell pattern classifier.",
+      "chapter_number": 4,
+      "atom_ids": [
+        "atm_7187f2",
+        "atm_4f304d"
+      ]
+    },
+    {
+      "prophecy_id": "prp_62883e",
+      "speaker": "Marvin Minsky and Seymour Papert",
+      "stated_at": "1969",
+      "target_date": "1969",
+      "claim": "Extension of perceptrons to multiple layers is sterile / without scientific value problem to elucidate or reject.",
+      "falsifiable_condition": "Multi-layer perceptrons are shown to compute XOR and learn useful non-linear functions in practice.",
+      "status": "falsified",
+      "verdict_summary": "Falsified as a general verdict: authors acknowledged a hidden layer suffices to represent XOR, and later multi-layer gradient methods made the extension central to neural networks; the proof applied strictly to single-layer nets.",
+      "chapter_number": 4,
+      "atom_ids": [
+        "atm_e740c5",
+        "atm_93eba3"
+      ]
+    },
+    {
+      "prophecy_id": "prp_e57d4b",
+      "speaker": "John Pierce / ALPAC Committee",
+      "stated_at": "November 1966",
+      "target_date": "1966",
+      "claim": "There is no immediate or predictable prospect of useful machine translation; post-edited MT is slower, less accurate, and twice as expensive as human translation.",
+      "falsifiable_condition": "Machine translation output, even post-edited, costs less than human translation at comparable accuracy in the immediate term.",
+      "status": "vindicated",
+      "verdict_summary": "Vindicated for its era: the ALPAC report found MT twice as expensive after ~$20 million spent since 1954, abruptly shutting down U.S. MT funding.",
+      "chapter_number": 4,
+      "atom_ids": [
+        "atm_5ce7f7"
+      ]
+    },
+    {
+      "prophecy_id": "prp_1bf0ea",
+      "speaker": "Roger Schank and Marvin Minsky",
+      "stated_at": "August 1984",
+      "target_date": "1987-1993",
+      "claim": "Roger Schank and Marvin Minsky warn of a coming 'AI Winter' if commercial Expert Systems promises outran brittle reality.",
+      "falsifiable_condition": "Within a few years, the ~$1 billion expert-systems / Lisp-machine market collapses with cascading customer, press, venture and funding withdrawal.",
+      "status": "vindicated",
+      "verdict_summary": "Vindicated: XCON maintenance churn, MITI Fifth Generation wound down in 1992 without general intelligence, and Symbolics peaked at ~$114M in FY1987 before Chapter 11 in 1993 as commodity workstations displaced Lisp machines.",
+      "chapter_number": 4,
+      "atom_ids": [
+        "atm_628c80",
+        "atm_f873b5",
+        "atm_c76d9b"
+      ]
+    },
+    {
+      "prophecy_id": "prp_1c5fb5",
+      "speaker": "MITI / Japan Fifth Generation Program",
+      "stated_at": "October 1981",
+      "target_date": "1992",
+      "claim": "Japan MITI's ¥50 billion (~$400M) ten-year Fifth Generation project will deliver general intelligence via Prolog-based systems.",
+      "falsifiable_condition": "MITI ICOT completes its ten-year plan by 1992 having produced general intelligence systems competitive beyond narrow expert applications.",
+      "status": "falsified",
+      "verdict_summary": "Falsified: MITI quietly wound down the project in 1992 without delivering general intelligence, amid the second AI winter and brittle rule-maintenance costs.",
+      "chapter_number": 4,
+      "atom_ids": [
+        "atm_c76d9b",
+        "atm_f873b5"
+      ]
+    }
+  ],
+  "cross_stratum_links": [
+    {
+      "link_id": "lnk_97ae04",
+      "from_chapter": 4,
+      "from_block_id": "blk_5987e8",
+      "to_chapter": 5,
+      "to_block_id": "ch05-s1",
+      "relation": "overturns",
+      "synthesis_note": "Minsky & Papert's 1969 conjecture that multi-layer perceptron extensions were 'sterile' is directly overturned by Rumelhart, Hinton & Williams's 1986 Nature backpropagation paper.",
+      "supporting_atom_ids": [
+        "atm_e740c5",
+        "atm_93eba3"
+      ]
+    },
+    {
+      "link_id": "lnk_5a6194",
+      "from_chapter": 4,
+      "from_block_id": "blk_e3087c",
+      "to_chapter": 13,
+      "to_block_id": "ch13-s2",
+      "relation": "echoes",
+      "synthesis_note": "The 1980–1987 custom Lisp-machine hardware boom and 1987–1993 crash remain the primary historical baseline invoked by skeptics auditing 2024–2027 gigawatt GPU capex.",
+      "supporting_atom_ids": [
+        "atm_f873b5",
+        "atm_146775"
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "artifact_id": "art_d3f1e3",
+      "source_id": "stratum_1_winters",
+      "title": "Frank Rosenblatt, 'The Perceptron' (Psych. Review 65:6, 1958) & The New York Times p. 25 (July 8, 1958)",
+      "canonical_url": "https://doi.org/10.1037/h0042519",
+      "published_at": "1958-07-08",
+      "media_type": "paper",
+      "content_sha256": "9f8c44aedd20cf2901de44f8295c89e55749558b6526365833c430fbf09e69ad",
+      "authors": [
+        "Frank Rosenblatt"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_3795fb",
+      "source_id": "stratum_1_winters",
+      "title": "Language and Machines: Computers in Translation and Linguistics (ALPAC Report, NAS Pub. 1416)",
+      "canonical_url": "https://doi.org/10.17226/9547",
+      "published_at": "1966-11-01",
+      "media_type": "book",
+      "content_sha256": "5e108fb9df99dc671b1cd0e80e9aae0b82bf3b45bca2a7b47e779e9517454461",
+      "authors": [
+        "John R. Pierce",
+        "John B. Carroll",
+        "Eric P. Hamp",
+        "David G. Hays",
+        "Charles F. Hockett",
+        "Anthony G. Oettinger",
+        "Alan Perlis"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_6cfac4",
+      "source_id": "stratum_1_winters",
+      "title": "Perceptrons: An Introduction to Computational Geometry (MIT Press, 1969)",
+      "canonical_url": "https://mitpress.mit.edu/9780262630221/perceptrons/",
+      "published_at": "1969-01-01",
+      "media_type": "book",
+      "content_sha256": "9f8c44aedd20cf2901de44f8295c89e55749558b6526365833c430fbf09e69ad",
+      "authors": [
+        "Marvin Minsky",
+        "Seymour Papert"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_7c9774",
+      "source_id": "stratum_1_winters",
+      "title": "Artificial Intelligence: A General Survey (UK Science Research Council Paper Symposium, 1973)",
+      "canonical_url": "http://www.chilton-computing.org.uk/inf/literature/reports/lighthill_report/p001.htm",
+      "published_at": "1973-03-01",
+      "media_type": "web",
+      "content_sha256": "2189f12803cb2cee3a80c429efcab1c2398f34ae7d90e038e688084583b36694",
+      "authors": [
+        "Sir James Lighthill"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_c99579",
+      "source_id": "stratum_1_winters",
+      "title": "MITI Fifth Generation Plan (1981), DEC XCON/R1 Operational Reports, & Symbolics Inc. Reorganization Filings (1987–1993)",
+      "canonical_url": "https://en.wikipedia.org/wiki/Symbolics",
+      "published_at": "1987-06-30",
+      "media_type": "paper",
+      "content_sha256": "508a78ae38feadf18ab7a656678d33e08d490689b6354a49cfa0ab3a6b2adab7",
+      "authors": [
+        "Edward A. Feigenbaum",
+        "John McDermott",
+        "MITI ICOT",
+        "Symbolics Inc."
+      ],
+      "archive_uri": null
+    }
+  ],
+  "edition": "2026.12",
+  "compiled_at": "2026-12-10T07:25:19+00:00"
+}

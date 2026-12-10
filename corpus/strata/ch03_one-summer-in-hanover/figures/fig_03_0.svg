@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 440" width="980" height="440">
+  <rect width="980" height="440" fill="#FAFAFA"/>
+  <line x1="0" y1="0.5" x2="980" y2="0.5" stroke="#0A0A0B" stroke-width="1.5"/>
+  <line x1="0" y1="439.5" x2="980" y2="439.5" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="46" y="26" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="600" letter-spacing="1.4" fill="#FF3B00">FIGURE 03.0 · PROPHECY HORIZON RECONSTRUCTION</text>
+  <text x="46" y="48" font-family="Inter, -apple-system, Helvetica Neue, sans-serif" font-size="17" font-weight="600" letter-spacing="-0.2" fill="#0A0A0B">The Dartmouth Horizon Error: Promised vs. Actual Milestones Across 70 Years</text>
+  <text x="46" y="66" font-family="Inter, -apple-system, Helvetica Neue, sans-serif" font-size="12" fill="#52525B">Founding target dates promised between 1954 and 1967 versus empirical benchmark fulfillment (1997–2025).</text>
+  <text x="46" y="96" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" font-weight="600" letter-spacing="0.6" fill="#71717A">BENCHMARK DOMAIN &amp; PROPHECY</text>
+  <circle cx="344" cy="92" r="4.0" fill="#FAFAFA" stroke="#0A0A0B" stroke-width="1.8"/>
+  <text x="354" y="96" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.3" fill="#0A0A0B">PROMISED TARGET</text>
+  <line x1="486" y1="92" x2="506" y2="92" stroke="#FF3B00" stroke-width="2.4"/>
+  <circle cx="509" cy="92" r="4.2" fill="#FF3B00"/>
+  <text x="519" y="96" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.3" font-weight="600" fill="#FF3B00">EMPIRICAL MILESTONE (+SLIPPAGE)</text>
+  <text x="944" y="96" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" font-weight="600" letter-spacing="0.6" fill="#71717A">HORIZON ERROR</text>
+  <line x1="46" y1="112" x2="944" y2="112" stroke="#0A0A0B" stroke-width="1"/>
+  <line x1="310.0" y1="112" x2="310.0" y2="356" stroke="#E4E4E7" stroke-width="1"/>
+  <line x1="310.0" y1="356" x2="310.0" y2="361" stroke="#0A0A0B" stroke-width="1"/>
+  <text x="310.0" y="374" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#52525B">1950</text>
+  <line x1="377.0" y1="112" x2="377.0" y2="356" stroke="#E4E4E7" stroke-width="1"/>
+  <line x1="377.0" y1="356" x2="377.0" y2="361" stroke="#0A0A0B" stroke-width="1"/>
+  <text x="377.0" y="374" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#52525B">1960</text>
+  <line x1="444.0" y1="112" x2="444.0" y2="356" stroke="#E4E4E7" stroke-width="1"/>
+  <line x1="444.0" y1="356" x2="444.0" y2="361" stroke="#0A0A0B" stroke-width="1"/>
+  <text x="444.0" y="374" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#52525B">1970</text>
+  <line x1="511.0" y1="112" x2="511.0" y2="356" stroke="#E4E4E7" stroke-width="1"/>
+  <line x1="511.0" y1="356" x2="511.0" y2="361" stroke="#0A0A0B" stroke-width="1"/>
+  <text x="511.0" y="374" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#52525B">1980</text>
+  <line x1="578.0" y1="112" x2="578.0" y2="356" stroke="#E4E4E7" stroke-width="1"/>
+  <line x1="578.0" y1="356" x2="578.0" y2="361" stroke="#0A0A0B" stroke-width="1"/>
+  <text x="578.0" y="374" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#52525B">1990</text>
+  <line x1="645.0" y1="112" x2="645.0" y2="356" stroke="#E4E4E7" stroke-width="1"/>
+  <line x1="645.0" y1="356" x2="645.0" y2="361" stroke="#0A0A0B" stroke-width="1"/>
+  <text x="645.0" y="374" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#52525B">2000</text>
+  <line x1="712.0" y1="112" x2="712.0" y2="356" stroke="#E4E4E7" stroke-width="1"/>
+  <line x1="712.0" y1="356" x2="712.0" y2="361" stroke="#0A0A0B" stroke-width="1"/>
+  <text x="712.0" y="374" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#52525B">2010</text>
+  <line x1="779.0" y1="112" x2="779.0" y2="356" stroke="#E4E4E7" stroke-width="1"/>
+  <line x1="779.0" y1="356" x2="779.0" y2="361" stroke="#0A0A0B" stroke-width="1"/>
+  <text x="779.0" y="374" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#52525B">2020</text>
+  <line x1="846.0" y1="112" x2="846.0" y2="356" stroke="#E4E4E7" stroke-width="1"/>
+  <line x1="846.0" y1="356" x2="846.0" y2="361" stroke="#0A0A0B" stroke-width="1"/>
+  <text x="846.0" y="374" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#52525B">2030</text>
+  <line x1="46" y1="356" x2="944" y2="356" stroke="#0A0A0B" stroke-width="1.2"/>
+  <line x1="354.2" y1="112" x2="354.2" y2="356" stroke="#71717A" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="359.2" y="125" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.8" fill="#71717A">1956 DARTMOUTH</text>
+  <text x="46" y="149" font-family="Inter, -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#0A0A0B">World Chess Champion</text>
+  <text x="46" y="165" font-family="Inter, -apple-system, sans-serif" font-size="10.5" fill="#71717A">Simon &amp; Newell (Nov 1957): &#x27;within 10 years&#x27;</text>
+  <line x1="310" y1="152" x2="846" y2="152" stroke="#F4F4F5" stroke-width="2"/>
+  <line x1="423.9" y1="152" x2="627.6" y2="152" stroke="#FF3B00" stroke-width="2.4"/>
+  <circle cx="423.9" cy="152" r="4.3" fill="#FAFAFA" stroke="#0A0A0B" stroke-width="2.0"/>
+  <text x="423.9" y="169" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" font-weight="600" fill="#0A0A0B">1967</text>
+  <circle cx="627.6" cy="152" r="4.6" fill="#FF3B00"/>
+  <text x="635.6" y="143" text-anchor="start" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" font-weight="600" fill="#FF3B00">1997 · IBM Deep Blue</text>
+  <text x="944" y="156" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11" font-weight="600" fill="#FF3B00">+30 YRS</text>
+  <line x1="46" y1="181" x2="944" y2="181" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="46" y="207" font-family="Inter, -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#0A0A0B">General Machine Translation</text>
+  <text x="46" y="223" font-family="Inter, -apple-system, sans-serif" font-size="10.5" fill="#71717A">Georgetown-IBM (1954) &amp; Dartmouth §2 (3–5 yr)</text>
+  <line x1="310" y1="210" x2="846" y2="210" stroke="#F4F4F5" stroke-width="2"/>
+  <line x1="383.7" y1="210" x2="798.4" y2="210" stroke="#FF3B00" stroke-width="2.4"/>
+  <line x1="757.6" y1="210" x2="798.4" y2="210" stroke="#FF3B00" stroke-width="6.5" stroke-linecap="round" stroke-opacity="0.32"/>
+  <circle cx="757.6" cy="210" r="3.4" fill="#FF3B00"/>
+  <circle cx="383.7" cy="210" r="4.3" fill="#FAFAFA" stroke="#0A0A0B" stroke-width="2.0"/>
+  <text x="383.7" y="227" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" font-weight="600" fill="#0A0A0B">1961</text>
+  <circle cx="798.4" cy="210" r="4.6" fill="#FF3B00"/>
+  <text x="800.4" y="201" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" font-weight="600" fill="#FF3B00">2016–23 · Neural / LLM MT</text>
+  <text x="944" y="214" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11" font-weight="600" fill="#FF3B00">+55–62 YRS</text>
+  <line x1="46" y1="239" x2="944" y2="239" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="46" y="265" font-family="Inter, -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#0A0A0B">Open-Domain Dialogue Fluency</text>
+  <text x="46" y="281" font-family="Inter, -apple-system, sans-serif" font-size="10.5" fill="#71717A">ELIZA optimism (1966) &amp; Minsky 3–8 yr claim</text>
+  <line x1="310" y1="268" x2="846" y2="268" stroke="#F4F4F5" stroke-width="2"/>
+  <line x1="430.6" y1="268" x2="798.4" y2="268" stroke="#FF3B00" stroke-width="2.4"/>
+  <circle cx="430.6" cy="268" r="4.3" fill="#FAFAFA" stroke="#0A0A0B" stroke-width="2.0"/>
+  <text x="430.6" y="285" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" font-weight="600" fill="#0A0A0B">1966–70</text>
+  <circle cx="798.4" cy="268" r="4.6" fill="#FF3B00"/>
+  <text x="800.4" y="259" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" font-weight="600" fill="#FF3B00">2022 · ChatGPT (5-min pass)</text>
+  <text x="944" y="272" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11" font-weight="600" fill="#FF3B00">+54 YRS</text>
+  <line x1="46" y1="297" x2="944" y2="297" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="46" y="323" font-family="Inter, -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#0A0A0B">Olympiad Theorem &amp; Math Proof</text>
+  <text x="46" y="339" font-family="Inter, -apple-system, sans-serif" font-size="10.5" fill="#71717A">Simon &amp; Newell (1957): &#x27;important theorem by 1967&#x27;</text>
+  <line x1="310" y1="326" x2="846" y2="326" stroke="#F4F4F5" stroke-width="2"/>
+  <line x1="423.9" y1="326" x2="813.2" y2="326" stroke="#FF3B00" stroke-width="2.4"/>
+  <line x1="809.2" y1="326" x2="813.2" y2="326" stroke="#FF3B00" stroke-width="6.5" stroke-linecap="round" stroke-opacity="0.32"/>
+  <circle cx="809.2" cy="326" r="3.4" fill="#FF3B00"/>
+  <circle cx="423.9" cy="326" r="4.3" fill="#FAFAFA" stroke="#0A0A0B" stroke-width="2.0"/>
+  <text x="423.9" y="343" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" font-weight="600" fill="#0A0A0B">1967</text>
+  <circle cx="813.2" cy="326" r="4.6" fill="#FF3B00"/>
+  <text x="815.2" y="317" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" font-weight="600" fill="#FF3B00">2024–25 · AlphaProof / R1</text>
+  <text x="944" y="330" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11" font-weight="600" fill="#FF3B00">+57 YRS</text>
+  <text x="578.0" y="394" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" letter-spacing="0.8" fill="#71717A">CALENDAR YEAR (1950–2030)</text>
+  <text x="46" y="425" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.2" fill="#71717A">SOURCE: MCCARTHY ET AL. (1955); SIMON &amp; NEWELL (1958); ALPAC (1966); WEIZENBAUM (1966); TURING (1950); BOTM PROPHECY LEDGER.</text>
+</svg>

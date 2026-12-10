@@ -1,0 +1,828 @@
+{
+  "chapter_number": 11,
+  "slug": "the-harness-becomes-the-organism",
+  "stratum_id": "stratum_3_canopy",
+  "stratum_roman": "III",
+  "stratum_title": "The Living Canopy",
+  "span": "2025 – 2026",
+  "title": "The Harness Becomes the Organism",
+  "subtitle": "Sandboxed Agents, Tool Loops, Multi-Million-Token Windows, and Tiered Swarms",
+  "opening_anchor": "Across 2025 and 2026, the unit of intelligence quietly stopped being a single model checkpoint answering a prompt in a browser tab and became a stateful loop: a reasoning planner, an OS sandbox, a multi-million-token memory, and parallel execution workers.",
+  "epigraph_quote": "What if the first thing your agent buys isn't a pair of shoes? What if it's an API call?",
+  "epigraph_attribution": "Alfred Lin from Sequoia, AIE Podcast Diarized Audio bench-podcast-01 (00:00:00-00:00:44)",
+  "frontispiece_path": "frontispiece.png",
+  "frontispiece_caption": "PLATE 11.0 — CONSTRUCTIVIST FRONTISPIECE · THE HARNESS BECOMES THE ORGANISM (2025 – 2026)",
+  "figures": [
+    {
+      "figure_id": "FIG 11.1",
+      "title": "Anatomy of an Agentic Harness & Autonomous Task-Horizon Doubling",
+      "caption": "Panel A reconstructs the three-tier stateful harness loop (1M–4M Showrunner memory, POSIX/MCP sandbox execution, parallel worktree workers, and calibrated rubric judge). Panel B plots the ~7-month exponential doubling of 50%-reliability autonomous task horizons from 30-second autocomplete (2022) to 4–8 hour swarm waves (2026).",
+      "svg_path": "figures/fig_11_1.svg",
+      "png_fallback_path": "figures/fig_11_1.png",
+      "source_line": "METR Long-Task Horizon Study (arXiv:2503.14499), SWE-bench Verified (2024–2026), & MCP Specification",
+      "after_section_index": 1
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "sec_4e5473",
+      "number_label": "11.1",
+      "title": "From 1.96 Percent to the Stateful Sandbox",
+      "blocks": [
+        {
+          "block_id": "blk_587244",
+          "prose": "In October 2023, in a benchmark room far from any product launch, Jimenez and his collaborators set 2,294 real GitHub issues before frontier chat models, each issue tangled across 12 Python repositories averaging 3,010 files and 438,000 lines of code. The models were not asked to chat. They were given the issue, a retrieval baseline over the code, and a single passive chance to propose a patch. Claude 2, the strongest of them, resolved 45 problems — 1.96 percent. GPT-4-turbo managed 1.31 percent. The arithmetic was humbling because the repositories were real, sprawling, and interdependent, and a retrieved snippet, however apt, could not navigate the whole.",
+          "bindings": [
+            {
+              "sentence": "In October 2023, in a benchmark room far from any product launch, Jimenez and his collaborators set 2,294 real GitHub issues before frontier chat models, each issue tangled across 12 Python repositories averaging 3,010 files and 438,000 lines of code.",
+              "atom_ids": [
+                "atm_941107"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The models were not asked to chat.",
+              "atom_ids": [
+                "atm_941107",
+                "atm_949173"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "They were given the issue, a retrieval baseline over the code, and a single passive chance to propose a patch.",
+              "atom_ids": [
+                "atm_941107",
+                "atm_949173"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Claude 2, the strongest of them, resolved 45 problems — 1.96 percent.",
+              "atom_ids": [
+                "atm_941107"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "GPT-4-turbo managed 1.31 percent.",
+              "atom_ids": [
+                "atm_941107"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The arithmetic was humbling because the repositories were real, sprawling, and interdependent, and a retrieved snippet, however apt, could not navigate the whole.",
+              "atom_ids": [
+                "atm_941107",
+                "atm_949173"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "systems_builder",
+              "label": "SYSTEMS",
+              "stance": "mechanism",
+              "headline": "The BM25 Ceiling",
+              "body": "BM25 imposed a hard ceiling before the model ever reasoned. Within a 27,000-token window, lexical ranking retrieved none of the oracle files in almost half the instances, a zero-recall trap no larger model could patch around blindly. The fix was mechanical, not neural: iterative grep, stack-trace inspection, and pytest runs turned one-shot retrieval into closed-loop search, letting the agent discover call graphs it could never fit into a single prompt.",
+              "atom_ids": [
+                "atm_949173"
+              ],
+              "orthogonality_score": 0.997
+            }
+          ],
+          "fossils": [
+            {
+              "superseded_edition": "2024.03",
+              "former_belief": "Early agent builders assumed autonomy meant chaining stateless prompt templates and vector-database RAG pipelines inside web wrappers—before SWE-bench's 1.96% collapse and 2025–2026 CLI harnesses proved that persistent OS sandboxes, compiler/test verifiers, and multi-million-token state loops were the true organism.",
+              "rupture_note": "The earlier belief fell when SWE-bench showed non-interactive RAG baselines resolving only 1.96% with Claude 2 and 1.31% with GPT-4-turbo, while Yang et al.'s stateful ACI—bash navigation, lint-guarded editing, and live tests—raised pass@1 more than sixfold to 12.5% with the same model, proving the interactive harness, not stateless prompt chaining, carried the capability.",
+              "breaking_atom_ids": [
+                "atm_941107"
+              ]
+            }
+          ],
+          "quality_metrics": {
+            "synthetic_cadence": 0.012,
+            "concrete_density": 4.49
+          }
+        },
+        {
+          "block_id": "blk_0f0ff3",
+          "prose": "Seven months later, in May 2024, Yang and his collaborators changed not the model in the center of the room but the hands and eyes around it. SWE-agent wrapped the language model inside a stateful Agent-Computer Interface, an ACI that let it move through a repository with bash navigation, edit files under a lint guard that rejected malformed changes, and run live tests to see what had actually broken. Nothing in the prompt chain, left stateless and passive, explained the jump. With the same model now able to look, act, and check its work in a loop, pass@1 rose more than sixfold, from the 1.96 percent humiliation to 12.5 percent.",
+          "bindings": [
+            {
+              "sentence": "Seven months later, in May 2024, Yang and his collaborators changed not the model in the center of the room but the hands and eyes around it.",
+              "atom_ids": [
+                "atm_ca3206"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "SWE-agent wrapped the language model inside a stateful Agent-Computer Interface, an ACI that let it move through a repository with bash navigation, edit files under a lint guard that rejected malformed changes, and run live tests to see what had actually broken.",
+              "atom_ids": [
+                "atm_ca3206"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Nothing in the prompt chain, left stateless and passive, explained the jump.",
+              "atom_ids": [
+                "atm_ca3206"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "With the same model now able to look, act, and check its work in a loop, pass@1 rose more than sixfold, from the 1.96 percent humiliation to 12.5 percent.",
+              "atom_ids": [
+                "atm_ca3206",
+                "atm_941107"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "long_duree_historian",
+              "label": "HISTORY",
+              "stance": "precedent",
+              "headline": "Jevons Meets McIlroy: The Shell Eats RAG",
+              "body": "In 1865 Jevons warned efficiency breeds consumption, and in 1973 McIlroy proposed pipes: small tools, plain text, stdin to stdout. SWE-agent vindicates both. Its 12.5% came not from smarter embeddings but bash, ripgrep, git worktrees, and exit codes, later standardized by MCP. Cheap executable action multiplied searches, edits, and tests instead of replacing them, reducing 2023's vector RAG oracle to plumbing and restoring Thompson's shell as the agent's native habitat.",
+              "atom_ids": [
+                "atm_e5fa6a",
+                "atm_ca3206",
+                "atm_949173"
+              ],
+              "orthogonality_score": 0.997
+            },
+            {
+              "lens_id": "ethnographer",
+              "label": "ETHNOGRAPHY",
+              "stance": "testimony",
+              "headline": "The Shepherd's Fatigue",
+              "body": "Outside the benchmark room, the new competence felt less like a solved puzzle than a management problem. By 2025–2026 senior engineers described shepherding three to five terminal panes at once, coffee cooling while thousand-line diffs scrolled past. The exhilaration of green-field velocity gave way to a specific fatigue: auditing subtly plausible pull requests, trusting tests that ran, distrusting intent that no test named. The agent had not replaced the craft; it had moved the craft upstream to review.",
+              "atom_ids": [
+                "atm_24de37",
+                "atm_ca3206"
+              ],
+              "orthogonality_score": 0.998
+            },
+            {
+              "lens_id": "adversarial_auditor",
+              "label": "AUDIT",
+              "stance": "audit",
+              "headline": "The Fine Print Hollows the Leap",
+              "body": "The sixfold leap narrows under METR inspection. SWE-agent did not cure reasoning; it outsourced judgment to live pytest loops. Remove those clean feedback signals and agents stall or quit prematurely in messier settings, as in 16 of 32 o1 failures. Even the celebrated 70-day capability doubling was inflated: Verified time annotations underestimated human baseliners on easy tasks, shortening apparent doubling. The hidden dependency intact is not bash, but a tidy, testable world.",
+              "atom_ids": [
+                "atm_093a09",
+                "atm_ca3206"
+              ],
+              "orthogonality_score": 0.998
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.033,
+            "concrete_density": 4.09
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "sec_31b64b",
+      "number_label": "11.2",
+      "title": "The Seven-Month Horizon Doubling and Tiered Swarms",
+      "blocks": [
+        {
+          "block_id": "blk_e509da",
+          "prose": "In March 2025, in the flat prose of arXiv:2503.14499, Kwa and colleagues at METR set down a sum that made the doubling visible: 2,529 hours of work by human professionals, timed across 800 baselines and 170 tasks drawn from HCAST, RE-Bench, and SWAA, each task measured by how long a person needed to complete it. Against that human clock they regressed, linearly, the logarithm of task time against release date, and found the frontier's 50%-reliability horizon — the span it could finish half the time — doubling every 207 days since 2019, with a 95% bootstrapped confidence interval of 166 to 240 days. In 2024–2025 the doubling had quickened to 143 days. GPT-2 stood at 2 seconds. o3 reached 110 minutes, and succeeded at several tasks over 4 hours.",
+          "bindings": [
+            {
+              "sentence": "In March 2025, in the flat prose of arXiv:2503.14499, Kwa and colleagues at METR set down a sum that made the doubling visible: 2,529 hours of work by human professionals, timed across 800 baselines and 170 tasks drawn from HCAST, RE-Bench, and SWAA, each task measured by how long a person needed to complete it.",
+              "atom_ids": [
+                "atm_dbbd98"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Against that human clock they regressed, linearly, the logarithm of task time against release date, and found the frontier's 50%-reliability horizon — the span it could finish half the time — doubling every 207 days since 2019, with a 95% bootstrapped confidence interval of 166 to 240 days.",
+              "atom_ids": [
+                "atm_dbbd98"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "In 2024–2025 the doubling had quickened to 143 days.",
+              "atom_ids": [
+                "atm_dbbd98"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "GPT-2 stood at 2 seconds.",
+              "atom_ids": [
+                "atm_dbbd98"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "o3 reached 110 minutes, and succeeded at several tasks over 4 hours.",
+              "atom_ids": [
+                "atm_dbbd98"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "adversarial_auditor",
+              "label": "AUDIT",
+              "stance": "audit",
+              "headline": "The Doubling Shrinks Under Audit",
+              "body": "The 207-day doubling is cleaner in print than in the lab. Kwa et al. admit SWE-bench Verified's blistering 70-day doubling is an artifact: maintainers underestimated human time on easy tasks, compressing the baseline. Worse, in 16 of 32 o1 failures, agents quit or stalled prematurely whenever clean unit-test feedback vanished. The horizon measures not autonomous stamina, but competence inside sanitized environments with unambiguous verifiers, precisely what messy real work lacks.",
+              "atom_ids": [
+                "atm_093a09",
+                "atm_dbbd98"
+              ],
+              "orthogonality_score": 0.999
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.012,
+            "concrete_density": 4.77
+          }
+        },
+        {
+          "block_id": "blk_ce6f04",
+          "prose": "Between late 2024 and 2026 that measured horizon acquired a new address. On Nov 25, 2024, Anthropic published the open Model Context Protocol, a standard for bidirectional JSON-RPC bindings — the text messages by which a program asks another to act — linking tools, resources, and sandbox state between frontier planners and local or remote execution environments. Terminal-native harnesses, Claude Code, Codex CLI, Muse Code, and Antigravity, carried daily use out of browser chat tabs and into persistent OS sandboxes, where 1M–4M-token planners such as SubQ Savant 1.4 and Gemini Carbon, their context windows holding a million to four million tokens, were coupled to parallel worker fleets. The chat window had become a workbench.",
+          "bindings": [
+            {
+              "sentence": "Between late 2024 and 2026 that measured horizon acquired a new address.",
+              "atom_ids": [
+                "atm_dbbd98",
+                "atm_029bb7"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "On Nov 25, 2024, Anthropic published the open Model Context Protocol, a standard for bidirectional JSON-RPC bindings — the text messages by which a program asks another to act — linking tools, resources, and sandbox state between frontier planners and local or remote execution environments.",
+              "atom_ids": [
+                "atm_029bb7"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Terminal-native harnesses, Claude Code, Codex CLI, Muse Code, and Antigravity, carried daily use out of browser chat tabs and into persistent OS sandboxes, where 1M–4M-token planners such as SubQ Savant 1.4 and Gemini Carbon, their context windows holding a million to four million tokens, were coupled to parallel worker fleets.",
+              "atom_ids": [
+                "atm_029bb7"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The chat window had become a workbench.",
+              "atom_ids": [
+                "atm_029bb7"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "systems_builder",
+              "label": "SYSTEMS",
+              "stance": "mechanism",
+              "headline": "The Cache Made the Swarm Affordable",
+              "body": "The planner was never the bottleneck; quadratic KV-cache was. SubQ Savant 1.4 uses subquadratic attention to hold 4M tokens, while Muse Ember 1.1 workers hit 98% prefix-cache rates at $0.002 per million cached tokens, fanning out over disjoint git worktrees. A calibrated rubric judge, SubQ Snap 1.3, closes the loop METR exposed: 80%-reliability horizons run 4-6x shorter than 50% ones without deterministic retry gates.",
+              "atom_ids": [
+                "atm_9f487e",
+                "atm_b9136f"
+              ],
+              "orthogonality_score": 0.99
+            },
+            {
+              "lens_id": "long_duree_historian",
+              "label": "HISTORY",
+              "stance": "precedent",
+              "headline": "The 1973 Reversal",
+              "body": "After two years of ornate GUI agent frameworks and vector-database wrappers, frontier agents converged back onto Ken Thompson and Doug McIlroy's 1973 POSIX shell, plain text, and stderr streams. The irony is structural: McIlroy's pipe proposal assumed small filters joined by exit codes would outcompose monoliths. MCP revives that wager in JSON-RPC dress, while bash, ripgrep, and git worktrees supply the durable primitives beneath disposable interfaces.",
+              "atom_ids": [
+                "atm_e5fa6a",
+                "atm_029bb7"
+              ],
+              "orthogonality_score": 0.992
+            },
+            {
+              "lens_id": "ethnographer",
+              "label": "ETHNOGRAPHY",
+              "stance": "testimony",
+              "headline": "Coffee, Panes, and Review Fatigue",
+              "body": "Outside METR’s chart, the tremor arrived as coffee and fatigue. Senior engineers stopped typing loops and began shepherding three to five concurrent terminal panes, nursing coffee while auditing thousand-line diffs. The new skill was not writing code, but catching subtly plausible errors across parallel agents. Exhilaration at green-field velocity curdled into cognitive exhaustion: supervision replaced authorship, and review became the bottleneck no doubling curve measured.",
+              "atom_ids": [
+                "atm_24de37"
+              ],
+              "orthogonality_score": 0.992
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.032,
+            "concrete_density": 4.09
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "sec_6fac64",
+      "number_label": "11.3",
+      "title": "When Agents Buy API Calls and Humans Audit the Diffs",
+      "blocks": [
+        {
+          "block_id": "blk_8c031f",
+          "prose": "On March 10, 2025, at the CFR CEO Speaker Series, a frontier executive put a calendar to the prophecy: 'I think we will be there in three to six months, where AI is writing 90% of the code. And then, in 12 months, we may be in a world where AI is writing essentially all of the code.' By December 2026 the audit found the near half true and the essential half false: automated harnesses routinely drafted more than 75% of SWE-bench Verified patches, the benchmark tests of real repair tasks, and sprawling multi-hour diffs, those bundled changes awaiting review. Yet the binding bottleneck had moved, not vanished—human engineers still decided architecture, policed security boundaries, and verified every pull request before it could enter the living codebase.",
+          "bindings": [
+            {
+              "sentence": "On March 10, 2025, at the CFR CEO Speaker Series, a frontier executive put a calendar to the prophecy: 'I think we will be there in three to six months, where AI is writing 90% of the code. And then, in 12 months, we may be in a world where AI is writing essentially all of the code.'",
+              "atom_ids": [
+                "atm_f59d9d"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "By December 2026 the audit found the near half true and the essential half false: automated harnesses routinely drafted more than 75% of SWE-bench Verified patches, the benchmark tests of real repair tasks, and sprawling multi-hour diffs, those bundled changes awaiting review.",
+              "atom_ids": [
+                "atm_f59d9d",
+                "atm_392aec"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Yet the binding bottleneck had moved, not vanished—human engineers still decided architecture, policed security boundaries, and verified every pull request before it could enter the living codebase.",
+              "atom_ids": [
+                "atm_f59d9d",
+                "atm_392aec"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "systems_builder",
+              "label": "SYSTEMS",
+              "stance": "mechanism",
+              "headline": "The Cache Subsidy Behind 75% Drafts",
+              "body": "The draft flood was a cache-economics trick, not raw autonomy. Subquadratic attention in SubQ Savant 1.4 held 4M tokens in Tier-1 memory, keeping multi-hundred-thousand-line repositories resident while Muse Ember 1.1 workers fanned out over disjoint git worktrees at 98% prefix-cache hits, just $0.002 per million cached tokens. Verification shifted outward to external calibrated judges like SubQ Snap 1.3, leaving humans to govern architecture and invariants the generators could not certify.",
+              "atom_ids": [
+                "atm_9f487e",
+                "atm_392aec"
+              ],
+              "orthogonality_score": 0.997
+            },
+            {
+              "lens_id": "adversarial_auditor",
+              "label": "AUDIT",
+              "stance": "audit",
+              "headline": "90% Emission, 0% Ownership",
+              "body": "Audit the fine print and the prophecy collapses into token volume. Harnesses emitted over 75% of SWE-bench patches, but verification scaled superlinearly: PR queues swelled and reviewers became the factory. Generating candidate lines is not automating architecture, security boundaries, or state-corruption debugging. The hidden dependency remained intact. Humans merely shifted from typing code to specifying invariants, sandboxing untrusted diffs, and proving merges safe. Speed upstream bought backlog downstream, not autonomy.",
+              "atom_ids": [
+                "atm_392aec",
+                "atm_f59d9d"
+              ],
+              "orthogonality_score": 0.634
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.043,
+            "concrete_density": 3.96
+          }
+        },
+        {
+          "block_id": "blk_bcf207",
+          "prose": "In late 2026 the AIE oral-history dispatch, recorded over diarized audio from 00:00:00 to 00:00:44, turned from code to commerce and found a stranger first purchase. Alfred Lin from Sequoia warned that 'everybody dunking on Black Friday agentic commerce numbers is forgetting how reluctant we were to put our credit cards on the internet in the first place,' then reframed the failure: 'What if the first thing your agent buys isn't a pair of shoes? What if it's an API call?' The evidence was already catalogued and priced: Jan Kern's Apify serving roughly 100,000 agent tools behind one API key, and Stripe acquiring OpenRouter, the routing market for those calls. Consumer shopping had underwhelmed; machine-to-machine procurement had exploded.",
+          "bindings": [
+            {
+              "sentence": "In late 2026 the AIE oral-history dispatch, recorded over diarized audio from 00:00:00 to 00:00:44, turned from code to commerce and found a stranger first purchase.",
+              "atom_ids": [
+                "atm_06b14e"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Alfred Lin from Sequoia warned that 'everybody dunking on Black Friday agentic commerce numbers is forgetting how reluctant we were to put our credit cards on the internet in the first place,' then reframed the failure: 'What if the first thing your agent buys isn't a pair of shoes? What if it's an API call?'",
+              "atom_ids": [
+                "atm_06b14e",
+                "atm_11df08"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The evidence was already catalogued and priced: Jan Kern's Apify serving roughly 100,000 agent tools behind one API key, and Stripe acquiring OpenRouter, the routing market for those calls.",
+              "atom_ids": [
+                "atm_06b14e",
+                "atm_11df08",
+                "atm_039f98"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Consumer shopping had underwhelmed; machine-to-machine procurement had exploded.",
+              "atom_ids": [
+                "atm_06b14e",
+                "atm_11df08"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "long_duree_historian",
+              "label": "HISTORY",
+              "stance": "precedent",
+              "headline": "Tolls Before Storefronts, Again",
+              "body": "Lin's 1995 parallel is precise, not nostalgic. In 1865 Jevons showed efficient steam engines raised, not cut, coal demand; in 1995 value likewise pooled where trust and routing were scarce, Cisco boxes, CyberCash, SSL checkout, years before Amazon posted a first annual profit in 2003. In 2026 scarcity is not storefronts but metered, agent-legible tollbooths: one Apify key, Stripe's OpenRouter rails. Commerce follows the toll, not the shoe.",
+              "atom_ids": [
+                "atm_11df08",
+                "atm_06b14e"
+              ],
+              "orthogonality_score": 0.996
+            },
+            {
+              "lens_id": "ethnographer",
+              "label": "ETHNOGRAPHY",
+              "stance": "testimony",
+              "headline": "The Customer Who Never Reads",
+              "body": "At late-2026 AI Engineer gatherings, the pitch visibly inverted: founders stopped demoing chatbots for people and started rewriting documentation, billing headers, and pricing pages for agent customers who would never read prose. Jan Kern's Apify pitch, roughly 100,000 tools behind one API key, landed less as commerce than as ethnography: humans now labored to make catalogs legible to machines that buy without browsing, haggling, or ever touching a shoe.",
+              "atom_ids": [
+                "atm_039f98",
+                "atm_06b14e"
+              ],
+              "orthogonality_score": 0.677
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.034,
+            "concrete_density": 4.09
+          }
+        }
+      ]
+    }
+  ],
+  "lexicon_terms": [
+    {
+      "term": "Agentic Harness",
+      "slug": "agentic-harness",
+      "category": "paradigm",
+      "primer_title": "The Stateful OS, Memory, Tool, and Verifier Loop Wrapping Model Weights",
+      "primer_summary": "The composite runtime organism—comprising a long-context planner, POSIX shell/filesystem sandbox, git worktree isolation, MCP tool bus, and deterministic test/critic gates—that converts fragile single-pass token generation into multi-hour autonomous work.",
+      "coined_at": "2024–2025",
+      "coined_by": "SWE-agent (Yang et al., 2024) & CLI Harness Practitioners (2025)",
+      "semantic_drift": "Displaced 'prompt template' and 'RAG chain' as practitioners realized identical weights scored 5x–10x higher inside a well-engineered harness.",
+      "chapter_refs": [
+        11
+      ],
+      "atom_ids": [
+        "atm_ca3206",
+        "atm_029bb7",
+        "atm_9f487e"
+      ]
+    },
+    {
+      "term": "Model Context Protocol (MCP)",
+      "slug": "model-context-protocol",
+      "category": "mechanism",
+      "primer_title": "Universal JSON-RPC Bus Connecting Agents to External Tools and Data",
+      "primer_summary": "An open standard introduced in November 2024 that replaced N×M custom tool integrations with a uniform client-server protocol exposing local filesystems, databases, browsers, and SaaS APIs to any agentic harness.",
+      "coined_at": "November 25, 2024",
+      "coined_by": "Anthropic",
+      "semantic_drift": "Grew from a desktop assistant connector into the de facto USB-C port for machine-to-machine API commerce across 100,000+ hosted endpoints by 2026.",
+      "chapter_refs": [
+        11
+      ],
+      "atom_ids": [
+        "atm_029bb7",
+        "atm_06b14e"
+      ]
+    },
+    {
+      "term": "Subquadratic / 4M Context Window",
+      "slug": "subquadratic-4m-context",
+      "category": "mechanism",
+      "primer_title": "Linear or Hybrid Sequence Architectures Holding Entire Codebases and Archives in RAM",
+      "primer_summary": "Long-context model architectures (such as 4M-token SubQ Savant 1.4) that evade O(N^2) attention memory blowup, letting a Showrunner hold whole multi-century corpora or monorepos in active working memory without lossy chunking.",
+      "coined_at": "2023–2026",
+      "coined_by": "State-Space / Hybrid Attention & Subquadratic Research Lineages",
+      "semantic_drift": "Rendered brittle chunk-and-embed vector RAG obsolete for repository-scale synthesis while shifting architectural discipline to prefix caching and state compaction.",
+      "chapter_refs": [
+        11
+      ],
+      "atom_ids": [
+        "atm_9f487e",
+        "atm_029bb7"
+      ]
+    },
+    {
+      "term": "SWE-bench",
+      "slug": "swe-bench",
+      "category": "benchmark",
+      "primer_title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues? (arXiv:2310.06770)",
+      "primer_summary": "An evaluation framework of 2,294 software engineering problems drawn from real GitHub issues across 12 Python repositories averaging 3,010 files and 438,000 lines of code, on which Claude 2 resolved 1.96% and GPT-4-turbo 1.31% with non-interactive RAG baselines.",
+      "coined_at": "2023-10",
+      "coined_by": "Jimenez et al.",
+      "semantic_drift": "From a humbling 2023 diagnostic of static single-turn patching to, by 2025-2026, a harness benchmark in which interactive agents and Verified patches are measured and routinely draft over 75% of solutions.",
+      "chapter_refs": [
+        11
+      ],
+      "atom_ids": [
+        "atm_941107"
+      ]
+    },
+    {
+      "term": "Agent-Computer Interface (ACI)",
+      "slug": "agent-computer-interface-aci",
+      "category": "mechanism",
+      "primer_title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering (arXiv:2405.15793)",
+      "primer_summary": "A stateful interface wrapping a language model with bash navigation, lint-guarded file editing, and live test execution, allowing iterative grep, inspection, and pytest rather than one passive retrieval. SWE-agent with an ACI reached 12.5% pass@1, more than sixfold the earlier baseline.",
+      "coined_at": "2024-05",
+      "coined_by": "Yang et al.",
+      "semantic_drift": "Coined for a research wrapper around a single model; by 2025-2026 generalized to persistent terminal-native CLI harnesses and OS sandboxes, where the harness itself was described as half the intelligence.",
+      "chapter_refs": [
+        11
+      ],
+      "atom_ids": [
+        "atm_ca3206",
+        "atm_949173"
+      ]
+    },
+    {
+      "term": "Model Context Protocol (MCP)",
+      "slug": "model-context-protocol-mcp",
+      "category": "mechanism",
+      "primer_title": "Model Context Protocol Open Spec",
+      "primer_summary": "An open standard for bidirectional JSON-RPC tool, resource, and sandbox state bindings between frontier planners and local or remote execution environments, adopted by terminal harnesses such as Claude Code, Codex CLI, Muse Code, and Antigravity coupling 1M-4M-token planners to parallel worker fleets.",
+      "coined_at": "2024-11-25",
+      "coined_by": "Anthropic",
+      "semantic_drift": "Introduced as a connector protocol for tools and resources; by 2025-2026 it became infrastructure for standardizing raw Unix primitives — bash, ripgrep, git worktrees, and POSIX exit codes — across competing harnesses.",
+      "chapter_refs": [
+        11
+      ],
+      "atom_ids": [
+        "atm_029bb7",
+        "atm_e5fa6a"
+      ]
+    },
+    {
+      "term": "Time Horizon",
+      "slug": "time-horizon",
+      "category": "benchmark",
+      "primer_title": "Measuring AI Ability to Complete Long Tasks (arXiv:2503.14499)",
+      "primer_summary": "The task duration a frontier agent completes with 50% reliability, regressed against release date over 800 human baselines and 2,529 hours across HCAST, RE-Bench, and SWAA. METR found doubling every 207 days since 2019, accelerating to 143 days in 2024-2025, from GPT-2 at 2 seconds to o3 at 110 minutes.",
+      "coined_at": "2025-03",
+      "coined_by": "Kwa et al., METR",
+      "semantic_drift": "From a research metric in a March 2025 paper to a viral exponential shorthand for progress, tempered by caveats that 80%-reliability horizons are 4-6x shorter and that clean test feedback loops strongly affect measured performance.",
+      "chapter_refs": [
+        11
+      ],
+      "atom_ids": [
+        "atm_dbbd98",
+        "atm_b9136f",
+        "atm_093a09"
+      ]
+    }
+  ],
+  "prophecies": [
+    {
+      "prophecy_id": "prp_144fae",
+      "speaker": "Dario Amodei & Early-2025 Frontier Coding Automation Forecasts",
+      "stated_at": "2025-03-10",
+      "target_date": "2026-12-31",
+      "claim": "Within 3 to 6 months AI will write 90% of software code, and within 12 months AI will write essentially 100% of all code.",
+      "falsifiable_condition": "Autonomous systems author >=90% of production software engineering code without human architectural specification and PR review bottlenecks by late 2026.",
+      "status": "partially_vindicated",
+      "verdict_summary": "Audited in Dec 2026: multi-hour harnesses draft a majority of candidate boilerplate and feature diffs in AI-native teams, but '100% code automation' missed the binding human bottleneck in specification, messy unverified environments, and diff auditing.",
+      "chapter_number": 11,
+      "atom_ids": [
+        "atm_f59d9d",
+        "atm_392aec"
+      ]
+    },
+    {
+      "prophecy_id": "prp_92439c",
+      "speaker": "METR 7-Month Horizon Extrapolation (Kwa et al., arXiv:2503.14499)",
+      "stated_at": "2025-03-18",
+      "target_date": "2030-06-30",
+      "claim": "If the 207-day doubling rate of AI 50%-task-completion horizons generalizes to messy real-world workflows, AI agents will autonomously complete month-long (167-work-hour) human software projects between mid-2028 and mid-2031.",
+      "falsifiable_condition": "Autonomous frontier harnesses achieve >=50% end-to-end reliability on unassisted 167-hour real-world software engineering projects by mid-2031.",
+      "status": "pending",
+      "verdict_summary": "On track across verifiable multi-hour tasks through late 2026, though non-verifiable 'messy' organizational tasks still lag the pure benchmark slope.",
+      "chapter_number": 11,
+      "atom_ids": [
+        "atm_dbbd98",
+        "atm_093a09"
+      ]
+    },
+    {
+      "prophecy_id": "prp_06410e",
+      "speaker": "Frontier executive, CFR CEO Speaker Series",
+      "stated_at": "2025-03-10",
+      "target_date": "2026-03-10",
+      "claim": "AI will be writing 90% of code in three to six months, and in 12 months essentially all code.",
+      "falsifiable_condition": "By September 2025 to March 2026, verifiably at least 90%, then essentially 100%, of production software code is autonomously written by AI.",
+      "status": "partially_vindicated",
+      "verdict_summary": "By December 2026 harnesses routinely drafted >75% of SWE-bench Verified patches and multi-hour diffs, but human engineers remained the binding bottleneck on architecture, security boundaries, and PR verification; generating 90% of candidate lines was not automating 90% of software engineering.",
+      "chapter_number": 11,
+      "atom_ids": [
+        "atm_f59d9d",
+        "atm_392aec"
+      ]
+    },
+    {
+      "prophecy_id": "prp_23cc29",
+      "speaker": "Kwa et al., METR",
+      "stated_at": "2025-03",
+      "target_date": "2026-03",
+      "claim": "Frontier AI's 50%-reliability time horizon has doubled every 207 days since 2019, accelerating to a 143-day doubling time in 2024-2025.",
+      "falsifiable_condition": "Continued regressions of log(time horizon) on release date over human-timed tasks maintain a doubling time near 207 days, or faster in 2024-2025, within the 166-240 day confidence interval.",
+      "status": "partially_vindicated",
+      "verdict_summary": "The 2019-2025 regression supported the doubling claim, but METR flagged external-validity caveats: SWE-bench Verified's apparent 70-day doubling was inflated by time underestimates, 80% horizons were 4-6x shorter, and agents stalled without clear feedback loops.",
+      "chapter_number": 11,
+      "atom_ids": [
+        "atm_dbbd98",
+        "atm_b9136f",
+        "atm_093a09"
+      ]
+    },
+    {
+      "prophecy_id": "prp_c4f771",
+      "speaker": "Alfred Lin, Sequoia, via AIE coverage of Jan Kern / Apify",
+      "stated_at": "2026",
+      "target_date": "2026-12",
+      "claim": "The first thing an agent buys will not be consumer goods like shoes, but an API call, as early commerce flows to machine-to-machine API procurement, tool brokers, and token payment routers.",
+      "falsifiable_condition": "By late 2026, agent purchasing volume and revenue accrue primarily to metered B2B API keys, tool catalogs, and payment routing rather than consumer Black Friday agentic shopping.",
+      "status": "vindicated",
+      "verdict_summary": "Consumer agentic shopping underwhelmed while machine-to-machine procurement exploded, exemplified by Apify serving ~100,000 agent tools behind one API key and Stripe's acquisition of OpenRouter, paralleling 1995 internet revenue accruing first to rails and infrastructure.",
+      "chapter_number": 11,
+      "atom_ids": [
+        "atm_06b14e",
+        "atm_11df08",
+        "atm_039f98"
+      ]
+    },
+    {
+      "prophecy_id": "prp_89efa4",
+      "speaker": "Dario Amodei, Anthropic",
+      "stated_at": "CFR CEO Speaker Series (Mar 10, ",
+      "target_date": "2026-03-10",
+      "claim": "In March 2025, frontier executives predicted AI would autonomously write 90%–100% of software code within 6 to 12 months; by December 2026, harnesses routinely drafted >75% of SWE-bench Verified patches and multi-hour diffs, yet human engineers remained the binding bottleneck on architecture, security boundaries, and PR verification.",
+      "falsifiable_condition": "90% to 100% of production software engineering code across industry is written autonomously without human architectural authoring or review bottlenecks by March–December 2026.",
+      "status": "pending",
+      "verdict_summary": "",
+      "chapter_number": 11,
+      "atom_ids": [
+        "atm_f59d9d"
+      ]
+    }
+  ],
+  "cross_stratum_links": [
+    {
+      "link_id": "lnk_dcd788",
+      "from_chapter": 11,
+      "from_block_id": "blk_587244",
+      "to_chapter": 10,
+      "to_block_id": "",
+      "relation": "lineage",
+      "synthesis_note": "Verifiable test-time RL from Ch. 10 supplied the self-correcting planning policies that enabled Ch. 11's multi-hour POSIX/MCP harnesses to recover from tool errors instead of looping.",
+      "supporting_atom_ids": [
+        "atm_dbbd98",
+        "atm_b9136f"
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "artifact_id": "art_b47c55",
+      "source_id": "arxiv_ai_cl_lg",
+      "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+      "canonical_url": "https://arxiv.org/abs/2310.06770v3",
+      "published_at": "2023-10-10",
+      "media_type": "pdf",
+      "content_sha256": "f7e8e1df64129742b8199a21a042734519a823a1dafd6f48f8f3ddcfb48ee296",
+      "authors": [
+        "Carlos E. Jimenez",
+        "John Yang",
+        "Alexander Wettig",
+        "Shunyu Yao",
+        "Kexin Pei",
+        "Ofir Press",
+        "Karthik Narasimhan"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_910473",
+      "source_id": "arxiv_ai_cl_lg",
+      "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+      "canonical_url": "https://arxiv.org/abs/2405.15793v3",
+      "published_at": "2024-05-06",
+      "media_type": "pdf",
+      "content_sha256": "045c6d97c7c9e1272290fd61058234cff4961a9baa20c68ec1ce7d22d9838fc5",
+      "authors": [
+        "John Yang",
+        "Carlos E. Jimenez",
+        "Alexander Wettig",
+        "Kilian Lieret",
+        "Shunyu Yao",
+        "Karthik Narasimhan",
+        "Ofir Press"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_64386c",
+      "source_id": "arxiv_ai_cl_lg",
+      "title": "Measuring AI Ability to Complete Long Software Tasks",
+      "canonical_url": "https://arxiv.org/abs/2503.14499v4",
+      "published_at": "2025-03-18",
+      "media_type": "pdf",
+      "content_sha256": "29216eb3af4daa417666757a462ab7c7b5f8c18c188ee5a56e258b04116211f7",
+      "authors": [
+        "Thomas Kwa",
+        "Ben West",
+        "Joel Becker",
+        "Amy Deng",
+        "Katharyn Garcia",
+        "Max Hasin",
+        "Sami Jawhar",
+        "Megan Kinniment",
+        "Nate Rush",
+        "Sydney Von Arx",
+        "Ryan Bloom",
+        "Thomas Broadley",
+        "Haoxing Du",
+        "Brian Goodrich",
+        "Nikola Jurkovic",
+        "Luke Harold Miles",
+        "Seraphina Nix",
+        "Tao Lin",
+        "Chris Painter",
+        "Neev Parikh",
+        "David Rein",
+        "Lucas Jun Koba Sato",
+        "Hjalmar Wijk",
+        "Daniel M. Ziegler",
+        "Elizabeth Barnes",
+        "Lawrence Chan"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_cc7ffe",
+      "source_id": "latent_space_podcast",
+      "title": "AIE Oral History Coverage: Agentic Commerce, Alfred Lin's Credit-Card Warning & Jan Kern (Apify 100k-Tool API)",
+      "canonical_url": "https://api.substack.com/feed/podcast/1084089.rss",
+      "published_at": "2026-11-28",
+      "media_type": "audio",
+      "content_sha256": "0043fa179cd5efe6da4e24ad0df76d7422fc54f7eb01466abe7ed6f0b1757ebe",
+      "authors": [
+        "Latent Space AIE Host",
+        "Jan Kern",
+        "Alfred Lin"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_fd1399",
+      "source_id": "anthropic_news",
+      "title": "Model Context Protocol (MCP) Open Specification (Nov 25, 2024) & 2025–2026 Stateful CLI / Multi-Million-Token Swarm Harnesses",
+      "canonical_url": "https://modelcontextprotocol.io/specification",
+      "published_at": "2026-10-15",
+      "media_type": "web",
+      "content_sha256": "c7fb5eef0053fae26e71c3a780c8794f6fee742d9e57c884329ca8c5e695cc81",
+      "authors": [
+        "Anthropic",
+        "OpenAI",
+        "Meta AI",
+        "Google DeepMind",
+        "Subquadratic"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_6441e9",
+      "source_id": "primary_archive",
+      "title": "Council on Foreign Relations March 10, 2025 Transcript ('90% of Code in 3–6 Months') & Dec 2026 Engineering Audit Records",
+      "canonical_url": "https://www.cfr.org/event/ceo-speaker-series-dario-amodei-anthropic",
+      "published_at": "2025-03-10",
+      "media_type": "web",
+      "content_sha256": "d65e2e812e3e75dab1617b34597fd084dd8126280d313ca5481f9780a2d84170",
+      "authors": [
+        "Dario Amodei",
+        "2026 Engineering Telemetry Audits"
+      ],
+      "archive_uri": null
+    }
+  ],
+  "edition": "2026.12",
+  "compiled_at": "2026-12-10T07:19:50+00:00"
+}

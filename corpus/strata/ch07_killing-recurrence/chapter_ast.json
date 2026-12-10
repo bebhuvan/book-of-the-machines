@@ -1,0 +1,708 @@
+{
+  "chapter_number": 7,
+  "slug": "killing-recurrence",
+  "stratum_id": "stratum_2_ignition",
+  "stratum_roman": "II",
+  "stratum_title": "The Ignition",
+  "span": "2017 – 2019",
+  "title": "Killing Recurrence",
+  "subtitle": "Transformers, Parallel Silicon, and the Bitter Lesson Written Down",
+  "opening_anchor": "June 12, 2017: eight Google researchers post arXiv:1706.03762 ('Attention Is All You Need'), discarding both recurrence and convolutions so every token in a passage attends directly to every other token in a single parallel matrix multiply.",
+  "epigraph_quote": "The biggest lesson that can be read from 70 years of AI research is that general methods that leverage computation are ultimately the most effective, and by a large margin.",
+  "epigraph_attribution": "Richard S. Sutton, 'The Bitter Lesson' (March 13, 2019)",
+  "frontispiece_path": "frontispiece.png",
+  "frontispiece_caption": "PLATE 07.0 — CONSTRUCTIVIST FRONTISPIECE · KILLING RECURRENCE (2017 – 2019)",
+  "figures": [
+    {
+      "figure_id": "FIG 07.1",
+      "title": "Sequential Recurrence Bottleneck vs. Parallel All-to-All Self-Attention (arXiv:1706.03762)",
+      "caption": "Architectural comparison of recurrent hidden-state chains (Panel A, O(n) sequential operations starving parallel GPU warps) against Scaled Dot-Product Self-Attention (Panel B, O(1) sequential depth and O(1) maximum token-to-token path length via dense matrix multiplication), paired with Vaswani et al. Table 2 WMT 2014 EN-DE BLEU and training FLOP efficiency (Panel C).",
+      "svg_path": "figures/fig_07_1.svg",
+      "png_fallback_path": "figures/fig_07_1.png",
+      "source_line": "Vaswani et al., 'Attention Is All You Need,' arXiv:1706.03762v7 (June 2017), Eq. 1, Table 1 (p. 6) & Table 2 (p. 8)",
+      "after_section_index": 0
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "sec_141089",
+      "number_label": "07.1",
+      "title": "Dispensing with Recurrence",
+      "blocks": [
+        {
+          "block_id": "blk_e09f4d",
+          "prose": "On June 12, 2017, eight co-authors from Google Brain and Google Research posted arXiv:1706.03762, 'Attention Is All You Need,' proposing a new architecture based solely on attention, dispensing with recurrence and convolutions entirely. The constraint they abandoned was physical. A recurrent model factors computation along the symbol positions of the input and output sequences, aligning each position to a step in computation time and generating a sequence of hidden states h_t, each as a function of the previous hidden state h_{t-1}. Token two could not be processed until token one had cleared, and token three waited for token two, so the long chain left parallel GPU silicon largely idle, forced to move at the pace of a single-file line.",
+          "bindings": [
+            {
+              "sentence": "On June 12, 2017, eight co-authors from Google Brain and Google Research posted arXiv:1706.03762, 'Attention Is All You Need,' proposing a new architecture based solely on attention, dispensing with recurrence and convolutions entirely.",
+              "atom_ids": [
+                "atm_b51f4c"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The constraint they abandoned was physical.",
+              "atom_ids": [
+                "atm_b51f4c"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "A recurrent model factors computation along the symbol positions of the input and output sequences, aligning each position to a step in computation time and generating a sequence of hidden states h_t, each as a function of the previous hidden state h_{t-1}.",
+              "atom_ids": [
+                "atm_4416e6"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Token two could not be processed until token one had cleared, and token three waited for token two, so the long chain left parallel GPU silicon largely idle, forced to move at the pace of a single-file line.",
+              "atom_ids": [
+                "atm_4416e6"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "long_duree_historian",
+              "label": "HISTORY",
+              "stance": "precedent",
+              "headline": "A Twenty-Year Orthodoxy Meets Jevons",
+              "body": "Google did not discard recurrence lightly; it discarded its own production orthodoxy. Hochreiter and Schmidhuber's 1997 LSTM survived vanishing gradients for twenty years, peaked in Google's September 2016 GNMT rollout, and absorbed Bahdanau's 2014 attention merely as an alignment bridge inside bidirectional RNNs. Like Jevons's 1865 coal paradox, where efficient engines multiplied coal use, collapsing path length to O(1) cut compute to one-seventh, then made vastly larger parallel training economically irresistible.",
+              "atom_ids": [
+                "atm_7d5125",
+                "atm_4416e6"
+              ],
+              "orthogonality_score": 0.998
+            },
+            {
+              "lens_id": "ethnographer",
+              "label": "ETHNOGRAPHY",
+              "stance": "testimony",
+              "headline": "Random Byline, Cafeteria Revolution",
+              "body": "The paper's own footnote, buried below the title, refuses heroic order: listing is random, contribution equal. Jakob Uszkoreit pitched discarding RNNs over Mountain View lunches; Ashish Vaswani and Illia Polosukhin coded the first models; Noam Shazeer derived scaled multi-head attention; twenty-year-old intern Aidan Gomez and Łukasz Kaiser ground through countless long days building tensor2tensor. Revolution here looks sociable and tired, not solitary: cafeteria argument turned into shared code by eight named hands.",
+              "atom_ids": [
+                "atm_6bd03e"
+              ],
+              "orthogonality_score": 0.998
+            }
+          ],
+          "fossils": [
+            {
+              "superseded_edition": "Sequence Modeling Orthodoxy (1997–2017)",
+              "former_belief": "Sequential language transduction requires gated recurrent hidden states (LSTMs or GRUs) advancing one token step at a time, with attention serving solely as an alignment bridge attached to a recurrent encoder-decoder backbone.",
+              "rupture_note": "The purely attentional Transformer, dispensing with recurrence and convolutions, beat prior ensembles by over 2 BLEU at 28.4 on WMT 2014 English-to-German and set 41.8 BLEU on English-to-French after 3.5 days on eight P100 GPUs, with its 65M-parameter base reaching 27.3 BLEU in 12 hours at 3.3×10^18 FLOPs versus 24.6 BLEU at 2.3×10^19 FLOPs for an 8-layer LSTM GNMT+RL. Sequence modeling therefore did not require gated recurrent states advancing token by token; O(1) attention alone sufficed.",
+              "breaking_atom_ids": [
+                "atm_b51f4c"
+              ]
+            }
+          ],
+          "quality_metrics": {
+            "synthetic_cadence": 0.015,
+            "concrete_density": 4.22
+          }
+        },
+        {
+          "block_id": "blk_569b54",
+          "prose": "In its place they put Scaled Dot-Product Attention, a mechanism that let every token look directly at every other token in one parallel operation, collapsing sequential operations to O(1) and maximum token-to-token path length from O(n) to O(1). The arithmetic was immediate. The 65-million-parameter base Transformer reached 27.3 BLEU on WMT 2014 English-to-German in 12 hours on eight NVIDIA P100 GPUs, using 3.3×10^18 FLOPs, against an 8-layer LSTM GNMT+RL at 24.6 BLEU and 2.3×10^19 FLOPs, roughly one-seventh the compute. The resulting model reached 28.4 BLEU on English-to-German, more than 2 BLEU above ensembles, and 41.8 BLEU on English-to-French after training for 3.5 days on eight GPUs. Recurrence had never been necessary.",
+          "bindings": [
+            {
+              "sentence": "In its place they put Scaled Dot-Product Attention, a mechanism that let every token look directly at every other token in one parallel operation, collapsing sequential operations to O(1) and maximum token-to-token path length from O(n) to O(1).",
+              "atom_ids": [
+                "atm_b78e01",
+                "atm_4416e6"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The arithmetic was immediate.",
+              "atom_ids": [
+                "atm_b51f4c"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The 65-million-parameter base Transformer reached 27.3 BLEU on WMT 2014 English-to-German in 12 hours on eight NVIDIA P100 GPUs, using 3.3×10^18 FLOPs, against an 8-layer LSTM GNMT+RL at 24.6 BLEU and 2.3×10^19 FLOPs, roughly one-seventh the compute.",
+              "atom_ids": [
+                "atm_4416e6"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The resulting model reached 28.4 BLEU on English-to-German, more than 2 BLEU above ensembles, and 41.8 BLEU on English-to-French after training for 3.5 days on eight GPUs.",
+              "atom_ids": [
+                "atm_b51f4c"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Recurrence had never been necessary.",
+              "atom_ids": [
+                "atm_b51f4c"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "systems_builder",
+              "label": "SYSTEMS",
+              "stance": "mechanism",
+              "headline": "Scaling Saved the Softmax",
+              "body": "The real bottleneck was variance, not sequence. With d_k=64 in each of eight heads splitting d_model=512, raw QK^T dot products grow with dimension, shoving softmax into flat, low-gradient regions. Shazeer's 1/sqrt(d_k) scaling held scores near unit variance, keeping gradients alive. The cost: O(n²·d) attention matrices, dense GEMMs GPUs love, but quadratic memory and -infinity causal masks that still had to be applied pairwise.",
+              "atom_ids": [
+                "atm_b78e01"
+              ],
+              "orthogonality_score": 0.991
+            },
+            {
+              "lens_id": "adversarial_auditor",
+              "label": "AUDIT",
+              "stance": "audit",
+              "headline": "The Ablations Narrow the Claim",
+              "body": "Table 3 quietly narrows the triumph. On newstest2013, not WMT 2014 test, single-head attention loses 0.9 BLEU, while 32 heads at d_k=16 also degrade compatibility scoring — eight heads at 64 is a tuned sweet spot, not a law. Removing dropout crashes BLEU from 25.8 to 24.6. Fixed sinusoids merely tie learned embeddings, 25.8 versus 25.7, offering no proven unbounded extrapolation, while O(n²·d) cost remains intact.",
+              "atom_ids": [
+                "atm_f7651e",
+                "atm_b78e01"
+              ],
+              "orthogonality_score": 0.998
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.017,
+            "concrete_density": 4.58
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "sec_5e7d4a",
+      "number_label": "07.2",
+      "title": "Forty Gigabytes of Outbound Reddit and the Unicorn Embargo",
+      "blocks": [
+        {
+          "block_id": "blk_676665",
+          "prose": "On February 14, 2019, Valentine's Day, OpenAI released Radford et al., 'Language Models are Unsupervised Multitask Learners,' with the arithmetic laid flat on page one: 'Our largest model, GPT-2, is a 1.5B parameter Transformer that achieves state of the art results on 7 out of 8 tested language modeling datasets in a zero-shot setting but still underfits WebText.' The machine was pure next-token prediction, guessing the word that follows, trained on 40 gigabytes of Reddit-curated WebText, 8 million web documents linked by human votes. It followed GPT-1, at 117 million parameters, and BERT-Large, at 340 million, which had reached 80.5% on GLUE. GPT-2 beat prior state-of-the-art zero-shot perplexity, predicting unseen text without task supervision, on seven of eight datasets.",
+          "bindings": [
+            {
+              "sentence": "On February 14, 2019, Valentine's Day, OpenAI released Radford et al., 'Language Models are Unsupervised Multitask Learners,' with the arithmetic laid flat on page one: 'Our largest model, GPT-2, is a 1.5B parameter Transformer that achieves state of the art results on 7 out of 8 tested language modeling datasets in a zero-shot setting but still underfits WebText.'",
+              "atom_ids": [
+                "atm_51e626",
+                "atm_cf4b1e"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The machine was pure next-token prediction, guessing the word that follows, trained on 40 gigabytes of Reddit-curated WebText, 8 million web documents linked by human votes.",
+              "atom_ids": [
+                "atm_51e626"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "It followed GPT-1, at 117 million parameters, and BERT-Large, at 340 million, which had reached 80.5% on GLUE.",
+              "atom_ids": [
+                "atm_51e626"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "GPT-2 beat prior state-of-the-art zero-shot perplexity, predicting unseen text without task supervision, on seven of eight datasets.",
+              "atom_ids": [
+                "atm_51e626"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "systems_builder",
+              "label": "SYSTEMS",
+              "stance": "mechanism",
+              "headline": "Bytes, Not Words: The 50,257-Token Interface",
+              "body": "Under the headline scale sat a tokenization workaround that made scale usable. GPT-2 ran byte-level BPE directly on raw UTF-8: a 256-byte base vocabulary expanded through merges to 50,257 tokens, with no pre-tokenizer assumptions and therefore no UNK-token failures. Each prediction attended across a 1,024-token causal window through Pre-LayerNorm residual blocks, letting the same weights ingest arbitrary prose, punctuation, or code without retraining the input interface.",
+              "atom_ids": [
+                "atm_0ed841"
+              ],
+              "orthogonality_score": 0.997
+            },
+            {
+              "lens_id": "adversarial_auditor",
+              "label": "AUDIT",
+              "stance": "audit",
+              "headline": "The Audit: Leakage and Looping Beneath the Headline",
+              "body": "Audit narrows the triumph. WebText leaked 3.2% to 6.3% verbatim 8-grams into public test benchmarks, so part of the celebrated zero-shot perplexity measured memorized overlap, not clean generalization. Worse, greedy and beam decoding, maximizing probability faithfully, collapsed into bland repetition loops, the model chanting itself into a corner. Ari Holtzman's April 2019 nucleus sampling rescued fluency by truncating unreliable tails, revealing a hidden dependency: headline competence survived only once decoding stopped obeying the model.",
+              "atom_ids": [
+                "atm_4fcf91"
+              ],
+              "orthogonality_score": 0.999
+            }
+          ],
+          "fossils": [
+            {
+              "superseded_edition": "February 2019 GPT-2 Staged-Release Forecast",
+              "former_belief": "Publishing open weights for a 1.5-billion-parameter autoregressive language model would immediately unleash uncontrollable automated disinformation, impersonation, and synthetic spam across public institutions.",
+              "rupture_note": "Archival note: The February 2019 forecast of immediate, uncontrollable misuse was overturned by OpenAI's November 5, 2019 assessment that, after the staged release of the smaller 124M checkpoint, it had 'seen no strong evidence of misuse so far,' prompting release of the full 1.5B weights.",
+              "breaking_atom_ids": [
+                "atm_51e626",
+                "atm_cf4b1e"
+              ]
+            }
+          ],
+          "quality_metrics": {
+            "synthetic_cadence": 0.008,
+            "concrete_density": 4.42
+          }
+        },
+        {
+          "block_id": "blk_66e48b",
+          "prose": "That same Valentine's Day, OpenAI refused to ship the thing it had just described. 'Due to our concerns about malicious applications of the technology, we are not releasing the trained model,' the authors wrote in 'Better Language Models and Their Implications,' calling the staged release 'an experiment in responsible disclosure' and sending out only a 124M checkpoint for researchers to experiment with. The stated fear was concrete and near at hand: automated fake news, impersonation, and spam, produced at machine speed by a model that had learned, from those 8 million documents, how public speech sounds. Nine months later, on November 5, 2019, the alarm reversed in plain print: 'We're releasing the 1.5B parameter GPT-2 model; we've seen no strong evidence of misuse so far.' The weights went out whole. The forecast flood had not arrived.",
+          "bindings": [
+            {
+              "sentence": "That same Valentine's Day, OpenAI refused to ship the thing it had just described.",
+              "atom_ids": [
+                "atm_cf4b1e"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "'Due to our concerns about malicious applications of the technology, we are not releasing the trained model,' the authors wrote in 'Better Language Models and Their Implications,' calling the staged release 'an experiment in responsible disclosure' and sending out only a 124M checkpoint for researchers to experiment with.",
+              "atom_ids": [
+                "atm_cf4b1e"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The stated fear was concrete and near at hand: automated fake news, impersonation, and spam, produced at machine speed by a model that had learned, from those 8 million documents, how public speech sounds.",
+              "atom_ids": [
+                "atm_cf4b1e",
+                "atm_51e626"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Nine months later, on November 5, 2019, the alarm reversed in plain print: 'We're releasing the 1.5B parameter GPT-2 model; we've seen no strong evidence of misuse so far.'",
+              "atom_ids": [
+                "atm_cf4b1e"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The weights went out whole.",
+              "atom_ids": [
+                "atm_cf4b1e"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The forecast flood had not arrived.",
+              "atom_ids": [
+                "atm_cf4b1e"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "long_duree_historian",
+              "label": "HISTORY",
+              "stance": "precedent",
+              "headline": "Jevons Comes for the Weight Embargo",
+              "body": "As Jevons warned in The Coal Question of 1865, making Watt's steam engine more efficient did not conserve coal; cheaper power expanded its markets and total consumption soared. OpenAI inverted the lesson, assuming scarcity of weights would ration capability. By August 2019, Gokaslan and Cohen replicated the full 1.5B model for roughly $50,000 in cloud TPU credits, months before the official November release. Published recipes, like published efficiency gains, lowered replication cost and guaranteed diffusion, not containment.",
+              "atom_ids": [
+                "atm_abb6f3",
+                "atm_cf4b1e"
+              ],
+              "orthogonality_score": 0.998
+            },
+            {
+              "lens_id": "ethnographer",
+              "label": "ETHNOGRAPHY",
+              "stance": "testimony",
+              "headline": "A fake unicorn, a real parlour trick",
+              "body": "Before most people touched weights, they read a wire story that never happened. OpenAI's February 14 sample had GPT-2 calmly report English-speaking, four-horned unicorns in the Andes, citing Bolivian biologist Dr. Jorge Pérez of the University of La Paz. In May, Adam King's TalkToTransformer.com turned that press trick into a parlour instrument: type a sentence, watch fluent, eerie continuation unspool sentence by sentence. The tremor was domestic, not apocalyptic—strangers learning to prompt a corpse-fresh newsroom.",
+              "atom_ids": [
+                "atm_7ba694"
+              ],
+              "orthogonality_score": 0.997
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.009,
+            "concrete_density": 4.09
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "sec_4a02aa",
+      "number_label": "07.3",
+      "title": "Seventy Years Compressed into Eleven Hundred Words",
+      "blocks": [
+        {
+          "block_id": "blk_d507f3",
+          "prose": "On March 13, 2019, reinforcement-learning pioneer Richard Sutton posted a 1,100-word essay, 'The Bitter Lesson,' into the continuing argument over what made machines smarter. The biggest lesson that can be read from 70 years of AI research, he wrote, had been learned the hard way again and again: general methods that leverage computation are ultimately the most effective, and by a large margin. Human hand-crafting of domain knowledge, the rules, features, and structures researchers inscribed by hand, consistently lost over the long run to general search and learning algorithms, which scaled smoothly with exponentially falling compute costs under Moore's law, or rather its generalization of continued exponentially falling cost per unit of computation.",
+          "bindings": [
+            {
+              "sentence": "On March 13, 2019, reinforcement-learning pioneer Richard Sutton posted a 1,100-word essay, 'The Bitter Lesson,' into the continuing argument over what made machines smarter.",
+              "atom_ids": [
+                "atm_8c5e4d"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The biggest lesson that can be read from 70 years of AI research, he wrote, had been learned the hard way again and again: general methods that leverage computation are ultimately the most effective, and by a large margin.",
+              "atom_ids": [
+                "atm_8c5e4d"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Human hand-crafting of domain knowledge, the rules, features, and structures researchers inscribed by hand, consistently lost over the long run to general search and learning algorithms, which scaled smoothly with exponentially falling compute costs under Moore's law, or rather its generalization of continued exponentially falling cost per unit of computation.",
+              "atom_ids": [
+                "atm_8c5e4d"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "systems_builder",
+              "label": "SYSTEMS",
+              "stance": "mechanism",
+              "headline": "The tensor core made Sutton's law literal",
+              "body": "Moore's law in Sutton's essay was not abstract progress. It arrived as silicon: NVIDIA's 2017 Volta V100 packed 4x4 FP16 Tensor Cores delivering 125 TFLOPS in mixed-precision GEMM, a twelvefold jump over Pascal, while Google's systolic TPU arrays did the same. Dense matrix multiplication became nearly free, irregular tree traversal stayed on scalar cores. Architectures that fit the tensor core won before learning theory entered the argument.",
+              "atom_ids": [
+                "atm_09b598"
+              ],
+              "orthogonality_score": 0.997
+            },
+            {
+              "lens_id": "long_duree_historian",
+              "label": "HISTORY",
+              "stance": "precedent",
+              "headline": "The Jevons Pattern in Sutton's Seventy Years",
+              "body": "Sutton's seventy-year arc rhymes with Jevons's 1865 coal paradox: efficiency did not conserve steam power, it multiplied its use. Likewise Deep Blue's 1997 defeat of Kasparov by massive deep search, AlphaGo Zero's 2017 refusal of human games, and 2012 CNNs burying SIFT repeated one economic law: cheaper compute rewarded brute-force search, making handcrafted chess heuristics, phoneme rules, and feature engineering stranded capital, exactly as steam efficiency had stranded hand weaving.",
+              "atom_ids": [
+                "atm_1083ac"
+              ],
+              "orthogonality_score": 0.995
+            },
+            {
+              "lens_id": "adversarial_auditor",
+              "label": "AUDIT",
+              "stance": "audit",
+              "headline": "The Fine Print Is Silicon",
+              "body": "Sutton's determinism narrows under audit. Sara Hooker's Hardware Lottery, echoed by Max Welling and Rodney Brooks, argues Transformers did not win in a vacuum of generality: self-attention encodes permutation symmetry, convolutions encode spatial locality, and both align suspiciously with Volta Tensor Cores delivering 125 TFLOP/s for dense GEMM. That silicon was subsidized by gaming graphics, not mathematics. The bitter lesson hides a dependency: methods scale when hardware, energy budgets, and inductive biases already favor them.",
+              "atom_ids": [
+                "atm_0c9d02",
+                "atm_09b598"
+              ],
+              "orthogonality_score": 0.999
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.019,
+            "concrete_density": 3.89
+          }
+        },
+        {
+          "block_id": "blk_73a756",
+          "prose": "Across computational linguistics, the shock arrived already measured. Devlin et al.'s BERT-Large, a 340M-parameter model trained on 16 Cloud TPUs by randomly masking 15% of subwords rather than parsing dependency trees, had swept eleven natural language processing tasks, pushing the GLUE score to 80.5%, a 7.7-point absolute improvement, and reaching 93.2 SQuAD F1. No hand-coded syntax trees guided it. Sutton drew the moral plainly: researchers seeking a shorter-term improvement leverage their human knowledge of the domain, but in the long run only leveraging computation matters; they must stop hand-coding mental structure, build meta-methods that discover arbitrary complexity from raw data, and accept that the contents of minds are tremendously, irredeemably complex.",
+          "bindings": [
+            {
+              "sentence": "Across computational linguistics, the shock arrived already measured.",
+              "atom_ids": [
+                "atm_52435b"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Devlin et al.'s BERT-Large, a 340M-parameter model trained on 16 Cloud TPUs by randomly masking 15% of subwords rather than parsing dependency trees, had swept eleven natural language processing tasks, pushing the GLUE score to 80.5%, a 7.7-point absolute improvement, and reaching 93.2 SQuAD F1.",
+              "atom_ids": [
+                "atm_efbc19"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "No hand-coded syntax trees guided it.",
+              "atom_ids": [
+                "atm_efbc19"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Sutton drew the moral plainly: researchers seeking a shorter-term improvement leverage their human knowledge of the domain, but in the long run only leveraging computation matters; they must stop hand-coding mental structure, build meta-methods that discover arbitrary complexity from raw data, and accept that the contents of minds are tremendously, irredeemably complex.",
+              "atom_ids": [
+                "atm_8c5e4d",
+                "atm_efbc19"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "ethnographer",
+              "label": "ETHNOGRAPHY",
+              "stance": "testimony",
+              "headline": "BERTology: The Hallway Autopsy",
+              "body": "At NAACL in Minneapolis in summer 2019, veteran computational linguists did not debate BERT abstractly; 4,200 attendees felt a professional earthquake. Syntax, morphology and coreference tracks pivoted overnight to probing frozen attention heads, hand-built parsers vanishing from leaderboards in one review cycle. They named the rueful new subgenre BERTology — linguists autopsying a model that learned without them, mourning tools that had defined careers.",
+              "atom_ids": [
+                "atm_52435b"
+              ],
+              "orthogonality_score": 0.996
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.027,
+            "concrete_density": 4.19
+          }
+        }
+      ]
+    }
+  ],
+  "lexicon_terms": [
+    {
+      "term": "Scaled Dot-Product Attention",
+      "slug": "scaled-dot-product-attention",
+      "category": "mechanism",
+      "primer_title": "Attention Is All You Need",
+      "primer_summary": "Attention(Q, K, V) = softmax(Q K^T / sqrt(d_k)) V, with 1/sqrt(d_k) scaling to stabilize dot-product variance, implemented as h=8 parallel heads with d_k=d_v=d_model/h=64 and O(n^2 · d) self-attention complexity per layer.",
+      "coined_at": "June 12, 2017",
+      "coined_by": "Noam Shazeer, in Vaswani et al.",
+      "semantic_drift": "Originally a specific scaling fix for softmax gradients in translation models, it became the canonical multi-head attention primitive underlying masked, causal, and decoder-only models.",
+      "chapter_refs": [
+        7
+      ],
+      "atom_ids": [
+        "atm_b78e01",
+        "atm_4416e6"
+      ]
+    },
+    {
+      "term": "The Bitter Lesson",
+      "slug": "the-bitter-lesson",
+      "category": "doctrine",
+      "primer_title": "The Bitter Lesson",
+      "primer_summary": "A 1,100-word essay arguing that 70 years of AI research show general methods leveraging computation ultimately beat human-crafted domain knowledge, because of exponentially falling cost per unit of computation.",
+      "coined_at": "March 13, 2019",
+      "coined_by": "Richard S. Sutton",
+      "semantic_drift": "Born as a retrospective on chess, Go, speech, and vision, it became a general doctrine invoked for Transformers and large-scale learning, and a target for critics arguing hardware alignment and energy costs shaped the winners.",
+      "chapter_refs": [
+        7
+      ],
+      "atom_ids": [
+        "atm_8c5e4d",
+        "atm_1083ac",
+        "atm_efbc19",
+        "atm_0c9d02"
+      ]
+    },
+    {
+      "term": "Byte-Level BPE",
+      "slug": "byte-level-bpe",
+      "category": "mechanism",
+      "primer_title": "Lossless Subword Merge Vocabulary Over Raw UTF-8 Bytes",
+      "primer_summary": "Iterative merge compression starting from 256 raw byte values (50,257 tokens in GPT-2) so a language model can tokenize and generate any Unicode script, whitespace layout, or programming language without <UNK> tokens.",
+      "coined_at": "2019-02-14",
+      "coined_by": "Radford, Wu et al. (building on Gage 1994 & Sennrich 2015)",
+      "semantic_drift": "Standardized universal text/code tokenization while introducing quirky token-boundary artifacts (such as character-counting blind spots).",
+      "chapter_refs": [
+        7
+      ],
+      "atom_ids": [
+        "atm_51e626",
+        "atm_0ed841"
+      ]
+    },
+    {
+      "term": "Transformer",
+      "slug": "transformer",
+      "category": "paradigm",
+      "primer_title": "Attention Is All You Need",
+      "primer_summary": "Proposed in 'Attention Is All You Need' (arXiv:1706.03762), a network architecture based solely on attention mechanisms, dispensing with recurrence and convolutions entirely, collapsing sequential operations and maximum path length to O(1).",
+      "coined_at": "June 12, 2017",
+      "coined_by": "Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, and Illia Polosukhin",
+      "semantic_drift": "Introduced for machine translation, reaching 28.4 BLEU on WMT 2014 EN-DE and 41.8 BLEU on EN-FR, it drifted from a translation architecture to the generic substrate for GPT-2, BERT, and subsequent large language models.",
+      "chapter_refs": [
+        7
+      ],
+      "atom_ids": [
+        "atm_b51f4c",
+        "atm_4416e6",
+        "atm_7d5125"
+      ]
+    },
+    {
+      "term": "BERTology",
+      "slug": "bertology",
+      "category": "vernacular",
+      "primer_title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding (arXiv:1810.04805)",
+      "primer_summary": "Rueful nickname for the academic subgenre probing what frozen BERT attention heads had learned, as syntax, morphology, and coreference tracks pivoted to probing BERT layers after BERT-Large swept eleven NLP tasks.",
+      "coined_at": "Summer 2019",
+      "coined_by": "Computational linguistics community at NAACL / ACL 2019",
+      "semantic_drift": "Coined to describe post-hoc analysis of BERT, it came to signify the broader identity crisis of computational linguistics as feature-based pipelines vanished from leaderboards.",
+      "chapter_refs": [
+        7
+      ],
+      "atom_ids": [
+        "atm_52435b",
+        "atm_efbc19"
+      ]
+    }
+  ],
+  "prophecies": [
+    {
+      "prophecy_id": "prp_19d6ce",
+      "speaker": "OpenAI Policy & GPT-2 Authors",
+      "stated_at": "2019-02-14",
+      "target_date": "2019-11-05",
+      "claim": "Withholding full 1.5B GPT-2 weights is required because open release poses an acute risk of automated mass disinformation and malicious text generation.",
+      "falsifiable_condition": "Independent replication (OpenGPT-2, Aug 2019) or full weight release (Nov 2019) produces documented high-impact disinformation waves.",
+      "status": "molted",
+      "verdict_summary": "Molted within nine months: Brown students replicated 1.5B OpenGPT-2 for ~$50k in August 2019, and OpenAI released full weights on November 5, 2019 noting 'no strong evidence of misuse so far'—while cementing staged safety warnings as a lasting industry template.",
+      "chapter_number": 7,
+      "atom_ids": [
+        "atm_cf4b1e",
+        "atm_abb6f3"
+      ]
+    },
+    {
+      "prophecy_id": "prp_fdd01d",
+      "speaker": "Richard S. Sutton",
+      "stated_at": "2019-03-13",
+      "target_date": "2019 (tested against 2017-2019 Transformer, BERT, and GPT-2 results; long-run claim open-ended)",
+      "claim": "General methods that leverage computation are ultimately the most effective, and by a large margin; researchers should stop hand-coding mental structure and build meta-methods that discover arbitrary complexity from raw data.",
+      "falsifiable_condition": "Hand-crafted domain-knowledge systems outperforming general search and learning methods over the long run across chess, Go, speech, vision, and language.",
+      "status": "partially_vindicated",
+      "verdict_summary": "Vindicated in-period by Transformer, BERT-Large at 80.5% GLUE sweeping eleven tasks, and GPT-2, amplified by GPU/TPU matrix hardware; critics including Hooker, Welling, and Brooks argued hardware lottery and energy costs qualify the historical determinism.",
+      "chapter_number": 7,
+      "atom_ids": [
+        "atm_8c5e4d",
+        "atm_1083ac",
+        "atm_efbc19",
+        "atm_09b598"
+      ]
+    },
+    {
+      "prophecy_id": "prp_d3ab8c",
+      "speaker": "Radford et al., OpenAI",
+      "stated_at": "2019-02-14",
+      "target_date": "2019-02-14",
+      "claim": "GPT-2, a 1.5B parameter Transformer trained purely on next-token prediction over WebText, achieves state-of-the-art results on 7 out of 8 tested language modeling datasets in a zero-shot setting without task supervision.",
+      "falsifiable_condition": "GPT-2 failing to beat prior state-of-the-art zero-shot perplexity on at least seven of the eight tested language modeling datasets.",
+      "status": "vindicated",
+      "verdict_summary": "Radford et al. reported state-of-the-art zero-shot results on 7 of 8 datasets, though later audits found 3.2%-6.3% verbatim 8-gram WebText overlap with test sets and degenerate repetition under deterministic decoding.",
+      "chapter_number": 7,
+      "atom_ids": [
+        "atm_51e626",
+        "atm_0ed841"
+      ]
+    }
+  ],
+  "cross_stratum_links": [
+    {
+      "link_id": "lnk_d7d880",
+      "from_chapter": 7,
+      "from_block_id": "blk_e09f4d",
+      "to_chapter": 5,
+      "to_block_id": "ch05_deep_blue_lstm",
+      "relation": "overturns",
+      "synthesis_note": "Vaswani et al. retired 1997 LSTM recurrence as the spine of sequence modeling, while Sutton's March 2019 Bitter Lesson unified Deep Blue, AlphaGo, and Transformers under one compute-scaling law.",
+      "supporting_atom_ids": [
+        "atm_b51f4c",
+        "atm_7d5125",
+        "atm_8c5e4d"
+      ]
+    },
+    {
+      "link_id": "lnk_b765f8",
+      "from_chapter": 7,
+      "from_block_id": "blk_e09f4d",
+      "to_chapter": 10,
+      "to_block_id": "ch10_verifiable_rl",
+      "relation": "echoes",
+      "synthesis_note": "Sutton's 2019 Bitter Lesson warning against encoding human thought templates was vindicated again in January 2025 when DeepSeek-R1-Zero discovered chain-of-thought verification purely from rule-based RL.",
+      "supporting_atom_ids": [
+        "atm_8c5e4d",
+        "atm_1083ac"
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "artifact_id": "art_44e029",
+      "source_id": "arxiv_stratum2_primary",
+      "title": "Attention Is All You Need",
+      "canonical_url": "https://arxiv.org/abs/1706.03762v7",
+      "published_at": "2017-06-12",
+      "media_type": "pdf",
+      "content_sha256": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+      "authors": [
+        "Ashish Vaswani",
+        "Noam Shazeer",
+        "Niki Parmar",
+        "Jakob Uszkoreit",
+        "Llion Jones",
+        "Aidan N. Gomez",
+        "Lukasz Kaiser",
+        "Illia Polosukhin"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_3009f8",
+      "source_id": "stratum_2_primary_archive",
+      "title": "Improving Language Understanding by Generative Pre-Training (GPT-1, June 2018) & BERT: Pre-training of Deep Bidirectional Transformers (arXiv:1810.04805)",
+      "canonical_url": "https://arxiv.org/abs/1810.04805",
+      "published_at": "2018-10-11",
+      "media_type": "paper",
+      "content_sha256": "dab1711aeab50aff2f9d043560b2e97036a971d5c0578334766e9aa9470f9398",
+      "authors": [
+        "Alec Radford",
+        "Jacob Devlin",
+        "Ming-Wei Chang",
+        "Kenton Lee",
+        "Kristina Toutanova"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_2e0f6a",
+      "source_id": "stratum_2_primary_archive",
+      "title": "Language Models are Unsupervised Multitask Learners (GPT-2) & OpenAI Staged-Release Announcements (Feb 14 & Nov 5, 2019)",
+      "canonical_url": "https://openai.com/index/better-language-models/",
+      "published_at": "2019-02-14",
+      "media_type": "paper",
+      "content_sha256": "6e0198a730286f6b7b6c2cecfc02160a810509acc6bf8ff1c6ced3dc1391c3a9",
+      "authors": [
+        "Alec Radford",
+        "Jeffrey Wu",
+        "Rewon Child",
+        "David Luan",
+        "Dario Amodei",
+        "Ilya Sutskever"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_61dedd",
+      "source_id": "stratum_2_primary_archive",
+      "title": "The Bitter Lesson & 2019 Hardware-Lottery Rebuttals",
+      "canonical_url": "http://www.incompleteideas.net/IncIdeas/BitterLesson.html",
+      "published_at": "2019-03-13",
+      "media_type": "post",
+      "content_sha256": "ef76a0f480e9c7e9bb90ff087c1a65c2e11b4c4d213db2e359153d2278dfdfde",
+      "authors": [
+        "Richard S. Sutton"
+      ],
+      "archive_uri": null
+    }
+  ],
+  "edition": "2026.12",
+  "compiled_at": "2026-12-10T07:26:52+00:00"
+}

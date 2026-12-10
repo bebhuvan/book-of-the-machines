@@ -1,0 +1,781 @@
+{
+  "chapter_number": 5,
+  "slug": "exile-in-the-basement",
+  "stratum_id": "stratum_1_winters",
+  "stratum_roman": "I",
+  "stratum_title": "The Winters & The Bitter Lesson",
+  "span": "1986 – 2011",
+  "title": "Exile in the Basement",
+  "subtitle": "Backpropagation, Self-Play, and the Quiet Law of Compute",
+  "opening_anchor": "May 11, 1997, Equitable Center, Manhattan: Garry Kasparov walks off the stage after 19 moves in Game 6 against IBM's 30-node RS/6000 Deep Blue, while a far quieter neural revolution—Bell Labs check-readers, Tesauro's TD-Gammon, and Hochreiter & Schmidhuber's LSTM—survives largely ignored.",
+  "epigraph_quote": "As a result of the weight adjustments, internal 'hidden' units which are not part of the input or output come to represent important features of the task domain... Adding a few more connections creates extra dimensions in weight-space and these dimensions provide paths around the barriers that create poor local minima.",
+  "epigraph_attribution": "David Rumelhart, Geoffrey Hinton, and Ronald Williams, Nature Vol. 323 (October 9, 1986), pp. 533, 535",
+  "frontispiece_path": "frontispiece.png",
+  "frontispiece_caption": "PLATE 05.0 — CONSTRUCTIVIST FRONTISPIECE · EXILE IN THE BASEMENT (1986 – 2011)",
+  "figures": [
+    {
+      "figure_id": "FIG 05.1",
+      "title": "The Quiet Law Underneath Exile: Compute Price-Performance (Log10 FLOP/s per $1,000, 1956–2012)",
+      "caption": "Ten-order-of-magnitude log10 climb in floating-point operations per second purchasable per $1,000 (constant 2012 USD), rising from Dartmouth's 1956 IBM 704 (~2 FLOP/s) through LeCun's 1989 AT&T DSP-32C zip-code board and 1997 Deep Blue to 2012 consumer CUDA GPUs (~3.2 billion FLOP/s).",
+      "svg_path": "figures/fig_05_1.svg",
+      "png_fallback_path": "figures/fig_05_1.png",
+      "source_line": "Nordhaus (2007); Moravec (1998); LeCun et al. (1989, p. 549: AT&T DSP-32C 25 MFLOPS); Sutton (2019); Epoch Hardware Database",
+      "after_section_index": 2
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "sec_bf4262",
+      "number_label": "05.1",
+      "title": "Extra Dimensions Around the Barriers: Backpropagation and Buffalo Zip Codes",
+      "blocks": [
+        {
+          "block_id": "blk_f9b238",
+          "prose": "On October 9, 1986, in Nature, Vol. 323, David Rumelhart, Geoffrey Hinton, and Ronald Williams printed a chain-rule calculation, backpropagation, the repeated use of the chain rule to push output error backward through layers and adjust each weight by its share, and watched unprogrammed structure appear. \"As a result of the weight adjustments, internal 'hidden' units which are not part of the input or output come to represent important features of the task domain,\" they wrote on page 533. The network solved parity and 104 two-family kinship triples in 1,500 sweeps. On page 535 they answered the fear of poor local minima directly: \"Adding a few more connections creates extra dimensions in weight-space and these dimensions provide paths around the barriers that create poor local minima.\"",
+          "bindings": [
+            {
+              "sentence": "On October 9, 1986, in Nature, Vol. 323, David Rumelhart, Geoffrey Hinton, and Ronald Williams printed a chain-rule calculation, backpropagation, the repeated use of the chain rule to push output error backward through layers and adjust each weight by its share, and watched unprogrammed structure appear.",
+              "atom_ids": [
+                "atm_25a763"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "\"As a result of the weight adjustments, internal 'hidden' units which are not part of the input or output come to represent important features of the task domain,\" they wrote on page 533.",
+              "atom_ids": [
+                "atm_25a763"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The network solved parity and 104 two-family kinship triples in 1,500 sweeps.",
+              "atom_ids": [
+                "atm_25a763"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "On page 535 they answered the fear of poor local minima directly: \"Adding a few more connections creates extra dimensions in weight-space and these dimensions provide paths around the barriers that create poor local minima.\"",
+              "atom_ids": [
+                "atm_25a763"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "long_duree_historian",
+              "label": "HISTORY",
+              "stance": "precedent",
+              "headline": "Sixteen Years Waiting for a Workstation",
+              "body": "Backpropagation was not born in 1986; it waited sixteen years for cheap cycles. Seppo Linnainmaa derived reverse-mode automatic differentiation in 1970, Paul Werbos applied it to neural thresholds in 1974, Parker and LeCun revisited it in 1985. Like Jevons's 1865 coal paradox, where efficiency multiplied consumption, falling workstation prices multiplied demand for computation: only VAX and Sun machines made 1,500 interactive sweeps feasible enough to watch hidden units crystallize.",
+              "atom_ids": [
+                "atm_32bc10"
+              ],
+              "orthogonality_score": 0.999
+            },
+            {
+              "lens_id": "adversarial_auditor",
+              "label": "AUDIT",
+              "stance": "audit",
+              "headline": "The Fine Print: Engineering, Not Biology",
+              "body": "The triumph narrows on inspection. Rumelhart, Hinton and Williams concede on page 536 that the procedure, in its current form, is not a plausible model of learning in brains - an engineering credit assignment trick, not a neural mechanism. Minsky and Papert's 1988 epilogue warned gradient descent would hit catastrophic scaling walls beyond toy parity and kinship. The hidden dependency was not proof but patience: 1970 and 1974 chain-rule algebra waiting for workstations fast enough to watch representations form.",
+              "atom_ids": [
+                "atm_1754dc",
+                "atm_32bc10"
+              ],
+              "orthogonality_score": 0.998
+            }
+          ],
+          "fossils": [
+            {
+              "superseded_edition": "2005.06 · Convexity & Handcrafted-Feature Consensus",
+              "former_belief": "Multi-layer neural networks are non-convex, unprincipled, and trapped by vanishing gradients and local minima; enduring engineering practice in vision and language belongs permanently to handcrafted descriptors (SIFT, HOG, syntactic parse trees) paired with convex Support Vector Machines and Conditional Random Fields.",
+              "rupture_note": "The 1986 Nature result showed added hidden units route around poor local minima and learn task features, and LeCun's 1989 Bell Labs ConvNet learned directly from raw 16×16 Buffalo zip-code pixels, reaching 5.0% test error (1% with rejection) with 9,760 parameters. That concrete end-to-end learning displaced the consensus that non-convex nets were trapped and that vision required permanent handcrafted descriptors with convex classifiers.",
+              "breaking_atom_ids": [
+                "atm_25a763"
+              ]
+            }
+          ],
+          "quality_metrics": {
+            "synthetic_cadence": 0.008,
+            "concrete_density": 4.62
+          }
+        },
+        {
+          "block_id": "blk_e14831",
+          "prose": "At AT&T Bell Labs in Holmdel in 1989, Yann LeCun and colleagues fed raw 16×16 pixel images directly into the network: 9,298 segmented numerals digitized from handwritten zip codes that appeared on U.S. mail passing through the Buffalo, NY post office, 7,291 for training and 2,007 for test. The weight-sharing convolutional net, which physically reuses the same learned filters across positions so a stroke learned in one corner taught the same detector in another, held 1,256 units, 64,660 connections, and 9,760 independent parameters. On a SUN-4/260 it ran 23 passes in three days, learning its own detectors from pixels alone, and reached 5.0% raw test error, falling to 1% error with rejection.",
+          "bindings": [
+            {
+              "sentence": "At AT&T Bell Labs in Holmdel in 1989, Yann LeCun and colleagues fed raw 16×16 pixel images directly into the network: 9,298 segmented numerals digitized from handwritten zip codes that appeared on U.S. mail passing through the Buffalo, NY post office, 7,291 for training and 2,007 for test.",
+              "atom_ids": [
+                "atm_fd995d"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The weight-sharing convolutional net, which physically reuses the same learned filters across positions so a stroke learned in one corner taught the same detector in another, held 1,256 units, 64,660 connections, and 9,760 independent parameters.",
+              "atom_ids": [
+                "atm_fd995d"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "On a SUN-4/260 it ran 23 passes in three days, learning its own detectors from pixels alone, and reached 5.0% raw test error, falling to 1% error with rejection.",
+              "atom_ids": [
+                "atm_fd995d"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "systems_builder",
+              "label": "SYSTEMS",
+              "stance": "mechanism",
+              "headline": "Weight-Sharing Was Hardware Economics",
+              "body": "Weight-sharing was an economy, not elegance. In H1, shared 5-by-5 kernels collapsed 19,968 connections into 1,068 parameters, shrinking effective capacity and VC dimension while forcing translation-invariant stroke detectors. That thrift made deployment physical: an off-the-shelf AT&T DSP-32C board, 256 kilobytes on-board, peaking at 25 MFLOPS, classified over 30 normalized digits per second. Its LeNet-5 successor later read roughly 10 to 20 percent of American checks in the late 1990s.",
+              "atom_ids": [
+                "atm_e46701"
+              ],
+              "orthogonality_score": 0.995
+            },
+            {
+              "lens_id": "ethnographer",
+              "label": "ETHNOGRAPHY",
+              "stance": "testimony",
+              "headline": "Scrawled Envelopes, Silent Sorting",
+              "body": "Here the tremor leaves Holmdel. Ordinary Americans in Buffalo never met a convolutional net; they scrawled zip codes on envelopes—80322-4129, 14310 in Figure 1—dropped checks in mailboxes, and went to sleep. Overnight, in post-office and clearinghouse basements, Bell Labs weights sorted their handwriting, while journals dismissed neural nets as suspect. By the late 1990s LeNet's descendants silently read 10%–20% of U.S. checks: infrastructure first, encounter later, unnamed.",
+              "atom_ids": [
+                "atm_57d22c",
+                "atm_e46701"
+              ],
+              "orthogonality_score": 0.994
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.005,
+            "concrete_density": 4.85
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "sec_422b5d",
+      "number_label": "05.2",
+      "title": "Game Six at the Equitable Center and the Self-Taught Dice Player",
+      "blocks": [
+        {
+          "block_id": "blk_1be376",
+          "prose": "On May 11, 1997, inside Manhattan's Equitable Center, Garry Kasparov resigned Game 6 after nineteen moves and walked off the stage, losing the match 3.5 to 2.5 to IBM's Deep Blue. The machine opposite him was a 30-node RS/6000 SP supercomputer, its work distributed across 480 custom VLSI chess processors, very-large-scale integrated circuits etched to evaluate chess positions in silicon, searching 200 million positions per second. It was brute force made physical, racks of specialized chips generating, scoring, and discarding variations faster than any human nervous system could follow. The victory fulfilled, thirty years late, Simon's 1957 prophecy that a computer would defeat the world champion within ten years, and it did so not by understanding chess as Kasparov did, but by out-searching him.",
+          "bindings": [
+            {
+              "sentence": "On May 11, 1997, inside Manhattan's Equitable Center, Garry Kasparov resigned Game 6 after nineteen moves and walked off the stage, losing the match 3.5 to 2.5 to IBM's Deep Blue.",
+              "atom_ids": [
+                "atm_69322f"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The machine opposite him was a 30-node RS/6000 SP supercomputer, its work distributed across 480 custom VLSI chess processors, very-large-scale integrated circuits etched to evaluate chess positions in silicon, searching 200 million positions per second.",
+              "atom_ids": [
+                "atm_69322f"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "It was brute force made physical, racks of specialized chips generating, scoring, and discarding variations faster than any human nervous system could follow.",
+              "atom_ids": [
+                "atm_69322f"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The victory fulfilled, thirty years late, Simon's 1957 prophecy that a computer would defeat the world champion within ten years, and it did so not by understanding chess as Kasparov did, but by out-searching him.",
+              "atom_ids": [
+                "atm_69322f"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "long_duree_historian",
+              "label": "HISTORY",
+              "stance": "precedent",
+              "headline": "Bitter Lesson in 480 Chips",
+              "body": "Rich Sutton named the pattern in 2019: for seventy years, researchers baked human intuition into machines, then cheaper computation made them losers. Deep Blue proved it again. Its 480 chips searched 200 million positions per second, but learned nothing. Campbell, Hoane and Hsu disclose an 8,000-feature evaluation hand-tuned with grandmaster Joel Benjamin between games. As with earlier AI winters, falling FLOP costs rewarded general search over crafted knowledge, however expertly engineered.",
+              "atom_ids": [
+                "atm_726a7d",
+                "atm_fbe0cb",
+                "atm_69322f"
+              ],
+              "orthogonality_score": 0.993
+            },
+            {
+              "lens_id": "adversarial_auditor",
+              "label": "AUDIT",
+              "stance": "audit",
+              "headline": "The Hand-Tuned Secret Behind Deep Blue",
+              "body": "Audit the triumph: Deep Blue learned nothing from play. Its 480 chips executed alpha-beta search over 8,000 hand-engineered features, manually tuned between match days with Grandmaster Joel Benjamin. The hidden dependency was invisible expertise, codified as weights human intuition chose in advance. The benchmark therefore narrows: victory proved specialized hardware plus human knowledge could out-search Kasparov, not that a machine had acquired chess understanding or generalizable intelligence.",
+              "atom_ids": [
+                "atm_fbe0cb"
+              ],
+              "orthogonality_score": 0.996
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.037,
+            "concrete_density": 4.19
+          }
+        },
+        {
+          "block_id": "blk_aabb74",
+          "prose": "Five years before that noisy resignation in Manhattan, at IBM, Gerald Tesauro had pursued the opposite path to mastery. His TD-Gammon, a multi-layer neural network beginning from random weights with zero expert rules, trained itself to be an evaluation function for backgammon simply by playing against itself and learning from the outcome, adjusting its judgments through TD(λ) temporal-difference self-play, a method that spreads the final result back through the moves that produced it. After 1.5 million games, version 2.1 reached near-parity with former World Champion Bill Robertie, trailing by only one point over 40 games in March 1995. No 200 million positions per second, no stage, no resignation: a quiet machine that had taught itself where to move.",
+          "bindings": [
+            {
+              "sentence": "Five years before that noisy resignation in Manhattan, at IBM, Gerald Tesauro had pursued the opposite path to mastery.",
+              "atom_ids": [
+                "atm_69322f",
+                "atm_b5ff34"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "His TD-Gammon, a multi-layer neural network beginning from random weights with zero expert rules, trained itself to be an evaluation function for backgammon simply by playing against itself and learning from the outcome, adjusting its judgments through TD(λ) temporal-difference self-play, a method that spreads the final result back through the moves that produced it.",
+              "atom_ids": [
+                "atm_b5ff34"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "After 1.5 million games, version 2.1 reached near-parity with former World Champion Bill Robertie, trailing by only one point over 40 games in March 1995.",
+              "atom_ids": [
+                "atm_b5ff34"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "No 200 million positions per second, no stage, no resignation: a quiet machine that had taught itself where to move.",
+              "atom_ids": [
+                "atm_69322f",
+                "atm_b5ff34"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "systems_builder",
+              "label": "SYSTEMS",
+              "stance": "mechanism",
+              "headline": "Dice as Exploration Engine",
+              "body": "Tesauro's quiet trick was environmental, not architectural. On ordinary 1990s workstations, his network had only 40 to 80 hidden units, yet learned because dice supplied what chess self-play lacked: forced exploration. Random rolls continually diversified board states, prevented narrow self-confirming loops, and smoothed discontinuities in the value function during TD(λ) training. Deterministic self-play collapsed into its own habits; stochastic backgammon could not. Luck, formalized as sampling, became the curriculum.",
+              "atom_ids": [
+                "atm_236f94"
+              ],
+              "orthogonality_score": 0.995
+            },
+            {
+              "lens_id": "ethnographer",
+              "label": "ETHNOGRAPHY",
+              "stance": "testimony",
+              "headline": "The Blunder Players Had to Unlearn",
+              "body": "Outside the lab, the tremor was felt at the table. Former world champion Bill Robertie first read TD-Gammon’s opening splits on 2-1 and 4-1 rolls as beginner blunders—the kind teachers had warned against for thirty years. He tested them anyway, found the machine right, and carried its heresies into tournament play. Grandmasters began splitting routinely, rewriting orthodox theory not from a paper, but from losses they had to unlearn in public.",
+              "atom_ids": [
+                "atm_ad9789"
+              ],
+              "orthogonality_score": 0.997
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.009,
+            "concrete_density": 4.11
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "sec_0ea1bd",
+      "number_label": "05.3",
+      "title": "The Constant Error Carousel and the Quiet Tide of Silicon",
+      "blocks": [
+        {
+          "block_id": "blk_ec29bb",
+          "prose": "In November 1997, on page 1735 of Neural Computation 9:8, Sepp Hochreiter and Jürgen Schmidhuber named the failure plainly: “Learning to store information over extended time intervals by recurrent backpropagation takes a very long time, mostly because of insufficient, decaying error backflow.” Hochreiter had first analyzed this vanishing-gradient barrier in his 1991 Munich diploma thesis, and Bengio et al. returned to it in 1994. A recurrent network, which feeds its own past activations forward as part of its present input, trained backward through time and watched its error signal decay before it could credit distant causes. Their answer was Long Short-Term Memory, a gated linear Constant Error Carousel that held gradient intact, unchanged, across more than 1,000 time steps, letting the network learn what to keep and what to let pass.",
+          "bindings": [
+            {
+              "sentence": "In November 1997, on page 1735 of Neural Computation 9:8, Sepp Hochreiter and Jürgen Schmidhuber named the failure plainly: “Learning to store information over extended time intervals by recurrent backpropagation takes a very long time, mostly because of insufficient, decaying error backflow.”",
+              "atom_ids": [
+                "atm_8875bb"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Hochreiter had first analyzed this vanishing-gradient barrier in his 1991 Munich diploma thesis, and Bengio et al. returned to it in 1994.",
+              "atom_ids": [
+                "atm_8875bb"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "A recurrent network, which feeds its own past activations forward as part of its present input, trained backward through time and watched its error signal decay before it could credit distant causes.",
+              "atom_ids": [
+                "atm_4c9e20"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Their answer was Long Short-Term Memory, a gated linear Constant Error Carousel that held gradient intact, unchanged, across more than 1,000 time steps, letting the network learn what to keep and what to let pass.",
+              "atom_ids": [
+                "atm_8875bb",
+                "atm_4c9e20"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "systems_builder",
+              "label": "SYSTEMS",
+              "stance": "mechanism",
+              "headline": "Jacobian 1.0 Beat Exponential Decay",
+              "body": "The trick was linear algebra wearing a gate. Vanilla recurrent nets backpropagate through time by multiplying the same Jacobian repeatedly, recurrent weights times sigmoid derivatives below 0.25, so error decays as λ^T and credit for distant events vanishes exponentially. LSTM froze the Constant Error Carousel self-connection at Jacobian 1.0, letting input, output and forget gates control access without scaling stored error. Elegant, yet still starved for parallel silicon until NVIDIA's 2007 GeForce 8800 GTX delivered 345 GFLOP/s via CUDA.",
+              "atom_ids": [
+                "atm_4c9e20"
+              ],
+              "orthogonality_score": 0.993
+            }
+          ],
+          "fossils": [
+            {
+              "superseded_edition": "2005.06 · Convexity & Handcrafted-Feature Consensus",
+              "former_belief": "Multi-layer neural networks are non-convex, unprincipled, and trapped by vanishing gradients and local minima; enduring engineering practice in vision and language belongs permanently to handcrafted descriptors (SIFT, HOG, syntactic parse trees) paired with convex Support Vector Machines and Conditional Random Fields.",
+              "rupture_note": "The 2005 belief fell when the 1997 LSTM Constant Error Carousel preserved gradient signals intact across more than 1,000 time steps, disproving permanent entrapment by vanishing gradients, and when compute per $1,000 climbed 10^5-fold to consumer CUDA GPUs by 2007–2012, removing the scarcity on which convex, handcrafted-feature practice had rested.",
+              "breaking_atom_ids": [
+                "atm_8875bb"
+              ]
+            }
+          ],
+          "quality_metrics": {
+            "synthetic_cadence": 0.008,
+            "concrete_density": 4.34
+          }
+        },
+        {
+          "block_id": "blk_92e826",
+          "prose": "Through the 2000s, machine learning consolidated around Vladimir Vapnik's convex Support Vector Machines, classifiers that find a single best separating boundary with a guaranteed optimum, paired with hand-designed features: SIFT in 1999, which described local image patches by their gradient orientations; HOG in 2005, a histogram of edge directions for detecting shapes; and syntactic parse trees for sentences. It was clean, principled engineering. Geoffrey Hinton, Yoshua Bengio, and Yann LeCun, whose multilayer networks were dismissed as non-convex and trapped by vanishing gradients and local minima, survived at the margin in a small fellowship backed in 2004 by CIFAR. Meanwhile, unnoticed by most project budgets, compute per $1,000 climbed 10^5-fold from 1986 workstations to the consumer CUDA GPUs of 2007–2012, the massively more computation that, as they warned, inevitably becomes available over a slightly longer time than a typical research project.",
+          "bindings": [
+            {
+              "sentence": "Through the 2000s, machine learning consolidated around Vladimir Vapnik's convex Support Vector Machines, classifiers that find a single best separating boundary with a guaranteed optimum, paired with hand-designed features: SIFT in 1999, which described local image patches by their gradient orientations; HOG in 2005, a histogram of edge directions for detecting shapes; and syntactic parse trees for sentences.",
+              "atom_ids": [
+                "atm_b155e1",
+                "atm_d56efe"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "It was clean, principled engineering.",
+              "atom_ids": [
+                "atm_8875bb"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Geoffrey Hinton, Yoshua Bengio, and Yann LeCun, whose multilayer networks were dismissed as non-convex and trapped by vanishing gradients and local minima, survived at the margin in a small fellowship backed in 2004 by CIFAR.",
+              "atom_ids": [
+                "atm_b155e1",
+                "atm_ec540f",
+                "atm_4c9e20"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Meanwhile, unnoticed by most project budgets, compute per $1,000 climbed 10^5-fold from 1986 workstations to the consumer CUDA GPUs of 2007–2012, the massively more computation that, as they warned, inevitably becomes available over a slightly longer time than a typical research project.",
+              "atom_ids": [
+                "atm_b155e1"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "long_duree_historian",
+              "label": "HISTORY",
+              "stance": "precedent",
+              "headline": "Jevons at the GPU: Efficiency Created Appetite",
+              "body": "Jevons warned in 1865 that cheaper steam made coal burn faster, not slower. Compute obeyed him: from about 2 FLOP/s per $1,000 on Dartmouth's 1956 IBM 704, to 2.5 million on a 1989 DSP-32C, to 3.2 billion on a 2012 GTX 580, price-performance rose over 10^9-fold. Backprop, ConvNets, TD-RL, and LSTM waited in exile, 1986–1997, until cheap FLOPs changed what researchers demanded.",
+              "atom_ids": [
+                "atm_470757"
+              ],
+              "orthogonality_score": 0.991
+            },
+            {
+              "lens_id": "ethnographer",
+              "label": "ETHNOGRAPHY",
+              "stance": "testimony",
+              "headline": "When Neural Network Became Unsayable",
+              "body": "In mid-2000s corridors outside the Spine's clean story, the orthodoxy was felt as career weather. Graduate students recalled advisors urging them to delete the words neural network from CVPR and NIPS submissions, lest reviewers brand the work non-convex alchemy. Cohorts spent years hand-tuning 128-dimensional SIFT histograms for publishable gains, learning survival meant speaking SVM, even while secretly keeping multilayer nets alive in private notebooks.",
+              "atom_ids": [
+                "atm_ec540f"
+              ],
+              "orthogonality_score": 0.991
+            },
+            {
+              "lens_id": "adversarial_auditor",
+              "label": "AUDIT",
+              "stance": "audit",
+              "headline": "A guaranteed optimum on frozen features",
+              "body": "The convex guarantee audited cleanly for the wrong problem. SVM optimization promised a unique global optimum, but only atop frozen SIFT and HOG descriptors chosen before data spoke. That ceiling was representational, not mathematical: no separator can recover information discarded by 128-dimensional histograms. The fine print hid dependency on human feature design, exactly the brittle, non-scaling labor end-to-end learning would later eliminate by making representation itself trainable.",
+              "atom_ids": [
+                "atm_d56efe",
+                "atm_ec540f"
+              ],
+              "orthogonality_score": 0.894
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.011,
+            "concrete_density": 4.07
+          }
+        }
+      ]
+    }
+  ],
+  "lexicon_terms": [
+    {
+      "term": "Backpropagation",
+      "slug": "backpropagation",
+      "category": "mechanism",
+      "primer_title": "Learning representations by back-propagating errors",
+      "primer_summary": "Repeated application of the chain rule to push output error backward through layers, adjusting each weight by its share and creating distributed internal representations in hidden units.",
+      "coined_at": "1986-10-09",
+      "coined_by": "David Rumelhart, Geoffrey Hinton, and Ronald Williams",
+      "semantic_drift": "The underlying chain-rule algebra existed from Linnainmaa (1970) and Werbos (1974), but only became the practical name for training multi-layer networks after the 1986 Nature demonstration made 1,500-sweep experiments interactive on workstations.",
+      "chapter_refs": [
+        5
+      ],
+      "atom_ids": [
+        "atm_25a763",
+        "atm_32bc10"
+      ]
+    },
+    {
+      "term": "Convolutional Network",
+      "slug": "convolutional-network",
+      "category": "mechanism",
+      "primer_title": "Shift-Invariant Feature Maps with Shared Receptive-Field Kernels",
+      "primer_summary": "Neural architecture introduced in end-to-end backprop form by LeCun et al. (1989) that scans small shared weight kernels across raw pixel grids, slashing free parameters while preserving spatial topology.",
+      "coined_at": "1989",
+      "coined_by": "Yann LeCun et al. (AT&T Bell Laboratories; building on Fukushima's 1980 Neocognitron)",
+      "semantic_drift": "Quietly processed U.S. postal zip codes and bank checks throughout the 1990s before igniting computer vision globally with AlexNet in September 2012.",
+      "chapter_refs": [
+        5
+      ],
+      "atom_ids": [
+        "atm_fd995d",
+        "atm_e46701"
+      ]
+    },
+    {
+      "term": "Temporal-Difference Self-Play",
+      "slug": "temporal-difference-self-play",
+      "category": "mechanism",
+      "primer_title": "Bootstrapping Value Functions from Consecutive Predictions Without Human Labels",
+      "primer_summary": "Reinforcement learning paradigm (Sutton 1988; Tesauro's TD-Gammon 1992–1995) in which a neural agent plays millions of episodes against itself, updating weights from the difference between successive state-value estimates.",
+      "coined_at": "1988 / 1992",
+      "coined_by": "Richard S. Sutton (TD(λ), 1988) & Gerald Tesauro (TD-Gammon, 1992–1995)",
+      "semantic_drift": "Proved in 1992 backgammon that tabula-rasa self-play could surpass human opening orthodoxy, directly foreshadowing AlphaGo Zero (2017) and verifiable RL reasoning (2025).",
+      "chapter_refs": [
+        5
+      ],
+      "atom_ids": [
+        "atm_b5ff34",
+        "atm_236f94"
+      ]
+    },
+    {
+      "term": "Constant Error Carousel (LSTM)",
+      "slug": "constant-error-carousel-lstm",
+      "category": "mechanism",
+      "primer_title": "Gated Linear Memory Cell Arresting Vanishing Recurrent Gradients",
+      "primer_summary": "Core linear unit-recurrence cell inside Hochreiter & Schmidhuber's 1997 Long Short-Term Memory architecture, shielded by multiplicative input, output, and forget gates so error gradients survive >1,000 time steps.",
+      "coined_at": "1997-11-15",
+      "coined_by": "Sepp Hochreiter & Jürgen Schmidhuber (Neural Computation 9:8)",
+      "semantic_drift": "Dominated speech, handwriting, and early neural machine translation from 2012–2016 until parallel self-attention (2017) replaced sequential recurrence on GPUs.",
+      "chapter_refs": [
+        5
+      ],
+      "atom_ids": [
+        "atm_8875bb",
+        "atm_4c9e20"
+      ]
+    },
+    {
+      "term": "Weight-sharing convolutional net",
+      "slug": "weight-sharing-convolutional-net",
+      "category": "mechanism",
+      "primer_title": "Handwritten Digit Recognition with a Back-Propagation Network",
+      "primer_summary": "A network fed raw pixels that physically reuses the same learned filters across positions, so a stroke learned in one corner teaches the same detector in another, drastically reducing independent parameters.",
+      "coined_at": "1989",
+      "coined_by": "Yann LeCun and colleagues at AT&T Bell Labs",
+      "semantic_drift": "From a weight-sharing recognizer for 16x16 Buffalo zip-code digits (9,760 parameters, 5.0% raw test error) to the lineage of LeNet-5 and modern convolutional networks processing images end-to-end.",
+      "chapter_refs": [
+        5
+      ],
+      "atom_ids": [
+        "atm_fd995d",
+        "atm_e46701"
+      ]
+    },
+    {
+      "term": "Long Short-Term Memory (Constant Error Carousel)",
+      "slug": "long-short-term-memory-constant-error-carousel",
+      "category": "mechanism",
+      "primer_title": "Long Short-Term Memory",
+      "primer_summary": "A gated linear Constant Error Carousel that holds a cell's self-connection near 1.0, preserving gradient signals unchanged across over 1,000 time steps and preventing exponential vanishing-gradient decay in recurrent networks.",
+      "coined_at": "1997-11-15",
+      "coined_by": "Sepp Hochreiter and Jürgen Schmidhuber",
+      "semantic_drift": "Introduced to solve the vanishing-gradient barrier first analyzed in 1991; the gated carousel became LSTM, later augmented with forget gates and enduring as a template for gated recurrent memory.",
+      "chapter_refs": [
+        5
+      ],
+      "atom_ids": [
+        "atm_8875bb",
+        "atm_4c9e20"
+      ]
+    },
+    {
+      "term": "The Bitter Lesson",
+      "slug": "the-bitter-lesson",
+      "category": "doctrine",
+      "primer_title": "The Bitter Lesson",
+      "primer_summary": "The lesson of seventy years of AI research that general methods leveraging computation—search and learning—ultimately outperform methods that bake in human domain knowledge, by a large margin.",
+      "coined_at": "2019-03-13",
+      "coined_by": "Richard S. Sutton",
+      "semantic_drift": "Distilled retrospectively from Deep Blue's hand-engineered chess victory and the 2000s SVM era of handcrafted SIFT/HOG features triumphing temporarily, then being overtaken as falling compute costs rewarded general learning.",
+      "chapter_refs": [
+        5
+      ],
+      "atom_ids": [
+        "atm_726a7d",
+        "atm_d56efe",
+        "atm_b155e1"
+      ]
+    }
+  ],
+  "prophecies": [
+    {
+      "prophecy_id": "prp_d89d6f",
+      "speaker": "Marvin Minsky & Seymour Papert (Perceptrons Expanded Edition Epilogue)",
+      "stated_at": "1988-01-01",
+      "target_date": "2012-09-30",
+      "claim": "Multi-layer backpropagation networks will hit insurmountable scaling walls and poor local minima beyond small toy demonstrations without explicit symbolic structure.",
+      "falsifiable_condition": "End-to-end gradient descent trains multi-million-parameter deep networks on raw pixels/text and defeats symbolic/handcrafted baselines.",
+      "status": "falsified",
+      "verdict_summary": "Falsified: as Rumelhart et al. hinted in 1986 (p. 535), high-dimensional overparameterization eliminated poor local-minima traps once 2012 GPUs supplied ~3.2B FLOP/s per $1,000.",
+      "chapter_number": 5,
+      "atom_ids": [
+        "atm_25a763",
+        "atm_1754dc"
+      ]
+    },
+    {
+      "prophecy_id": "prp_b0a21f",
+      "speaker": "2000s Vision & NLP Convexity Orthodoxy (CVPR / NIPS / ACL Mainstream)",
+      "stated_at": "2004-06-01",
+      "target_date": "2012-09-30",
+      "claim": "Handcrafted feature descriptors (SIFT, HOG, Penn Treebank syntax features) paired with convex Support Vector Machines permanently outperform end-to-end deep neural networks.",
+      "falsifiable_condition": "An end-to-end deep neural network trained directly on raw pixels slashes error past all SIFT/HOG + SVM pipelines on large-scale recognition.",
+      "status": "falsified",
+      "verdict_summary": "Falsified on September 30, 2012 when AlexNet cut ImageNet top-5 error from 26.2% (SIFT/Fisher Vectors + SVM) to 15.3% on two bedroom GTX 580 GPUs.",
+      "chapter_number": 5,
+      "atom_ids": [
+        "atm_b155e1",
+        "atm_d56efe"
+      ]
+    },
+    {
+      "prophecy_id": "prp_e6ad98",
+      "speaker": "Herbert Simon",
+      "stated_at": "1957",
+      "target_date": "1967",
+      "claim": "A computer will defeat the world chess champion within ten years.",
+      "falsifiable_condition": "A computer defeats the reigning World Chess Champion in a match by 1967.",
+      "status": "partially_vindicated",
+      "verdict_summary": "Fulfilled thirty years late on May 11, 1997, when IBM's Deep Blue defeated Garry Kasparov 3.5-2.5, Kasparov resigning Game 6 after nineteen moves—vindicated in outcome but long past the ten-year target.",
+      "chapter_number": 5,
+      "atom_ids": [
+        "atm_69322f"
+      ]
+    },
+    {
+      "prophecy_id": "prp_494398",
+      "speaker": "Marvin Minsky and Seymour Papert",
+      "stated_at": "1988",
+      "target_date": "2012",
+      "claim": "Gradient descent / backpropagation will hit catastrophic scaling walls beyond toy networks.",
+      "falsifiable_condition": "Multi-layer backpropagation networks fail to scale beyond toy parity and kinship problems to real-world perception tasks.",
+      "status": "falsified",
+      "verdict_summary": "Falsified by subsequent scaling: LeCun's 1989 convolutional net read raw zip-code digits, TD-Gammon learned by self-play, and by 2012 falling hardware costs made the 1986-1997 connectionist algorithms dominant learners.",
+      "chapter_number": 5,
+      "atom_ids": [
+        "atm_1754dc"
+      ]
+    },
+    {
+      "prophecy_id": "prp_3e986d",
+      "speaker": "Richard S. Sutton",
+      "stated_at": "2019-03-13",
+      "target_date": "2012",
+      "claim": "Over a slightly longer time than a typical research project, massively more computation inevitably becomes available, rewarding general methods that leverage computation.",
+      "falsifiable_condition": "Compute per $1,000 fails to rise by orders of magnitude from 1986 workstations through 2007-2012 CUDA GPUs.",
+      "status": "vindicated",
+      "verdict_summary": "Vindicated by the trajectory from ~2 FLOP/s/$1k in 1956 and 1986 workstations to ~3.2 billion FLOP/s/$1k in 2012—a 10^9-fold rise over fifty-six years—enabling the deep-learning explosion of algorithms written in exile.",
+      "chapter_number": 5,
+      "atom_ids": [
+        "atm_b155e1",
+        "atm_470757"
+      ]
+    }
+  ],
+  "cross_stratum_links": [
+    {
+      "link_id": "lnk_c49028",
+      "from_chapter": 5,
+      "from_block_id": "blk_f9b238",
+      "to_chapter": 6,
+      "to_block_id": "ch06-s1",
+      "relation": "lineage",
+      "synthesis_note": "LeCun's 1989 Buffalo zip-code convolutional architecture (25 MFLOPS AT&T DSP-32C) is the direct structural blueprint scaled 10^5x in compute onto two GTX 580 GPUs by AlexNet in 2012.",
+      "supporting_atom_ids": [
+        "atm_fd995d",
+        "atm_e46701",
+        "atm_470757"
+      ]
+    },
+    {
+      "link_id": "lnk_d4cc02",
+      "from_chapter": 5,
+      "from_block_id": "blk_ec29bb",
+      "to_chapter": 7,
+      "to_block_id": "ch07-s1",
+      "relation": "overturns",
+      "synthesis_note": "Hochreiter & Schmidhuber's 1997 LSTM solved sequential vanishing gradients across >1,000 steps, only for 2017 Transformers to discard recurrence altogether to saturate parallel matrix silicon.",
+      "supporting_atom_ids": [
+        "atm_8875bb",
+        "atm_4c9e20"
+      ]
+    },
+    {
+      "link_id": "lnk_09422a",
+      "from_chapter": 5,
+      "from_block_id": "blk_1be376",
+      "to_chapter": 10,
+      "to_block_id": "ch10-s1",
+      "relation": "echoes",
+      "synthesis_note": "Tesauro's 1992–1995 TD-Gammon discovering non-human backgammon opening moves through pure self-play reward without human demonstrations anticipates AlphaGo Move 37 and DeepSeek-R1-Zero.",
+      "supporting_atom_ids": [
+        "atm_b5ff34",
+        "atm_ad9789"
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "artifact_id": "art_ea9e46",
+      "source_id": "stratum_1_winters",
+      "title": "Learning representations by back-propagating errors (Nature, Vol. 323, pp. 533–536)",
+      "canonical_url": "https://doi.org/10.1038/323533a0",
+      "published_at": "1986-10-09",
+      "media_type": "pdf",
+      "content_sha256": "d26997baf588222109d32545604a2a2ed400dc769a21fd49a5acdc4a955396ae",
+      "authors": [
+        "David E. Rumelhart",
+        "Geoffrey E. Hinton",
+        "Ronald J. Williams"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_417a14",
+      "source_id": "stratum_1_winters",
+      "title": "Backpropagation Applied to Handwritten Zip Code Recognition (Neural Computation 1:4, pp. 541–551)",
+      "canonical_url": "http://yann.lecun.com/exdb/publis/pdf/lecun-89e.pdf",
+      "published_at": "1989-12-01",
+      "media_type": "pdf",
+      "content_sha256": "378c00b2b3e2f461b79848ef88f671eefdf1dcfde28ad945d15751bccc91fff1",
+      "authors": [
+        "Yann LeCun",
+        "Bernhard Boser",
+        "John S. Denker",
+        "Donnie Henderson",
+        "R. E. Howard",
+        "Wayne Hubbard",
+        "Lawrence D. Jackel"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_8c2adc",
+      "source_id": "stratum_1_winters",
+      "title": "Temporal Difference Learning and TD-Gammon (Communications of the ACM 38:3, pp. 58–68)",
+      "canonical_url": "https://doi.org/10.1145/203330.203343",
+      "published_at": "1995-03-01",
+      "media_type": "web",
+      "content_sha256": "beccd4d203cbd0c13f13d4bb80364fb7e3957ed0836cc16a63bd147685f9756b",
+      "authors": [
+        "Gerald Tesauro"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_950304",
+      "source_id": "stratum_1_winters",
+      "title": "Deep Blue vs. Garry Kasparov Rematch Record (Equitable Center, May 11, 1997) & Campbell, Hoane, Hsu (AI 134, 2002)",
+      "canonical_url": "https://doi.org/10.1016/S0004-3702(01)00129-1",
+      "published_at": "1997-05-11",
+      "media_type": "paper",
+      "content_sha256": "bf18bcbb4442f6b6a857e5c5345162f3436297c95e1c3607399d7dc61b1a94ca",
+      "authors": [
+        "Murray Campbell",
+        "A. Joseph Hoane Jr.",
+        "Feng-hsiung Hsu"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_0f319d",
+      "source_id": "stratum_1_winters",
+      "title": "Long Short-Term Memory (Neural Computation 9:8, pp. 1735–1780)",
+      "canonical_url": "https://doi.org/10.1162/neco.1997.9.8.1735",
+      "published_at": "1997-11-15",
+      "media_type": "paper",
+      "content_sha256": "e28917caab6204073851078d7e29628db3eedf580b6028106ded1c5cb9ae9fe8",
+      "authors": [
+        "Sepp Hochreiter",
+        "Jürgen Schmidhuber"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_2dfdd4",
+      "source_id": "stratum_1_winters",
+      "title": "The Bitter Lesson (Retrospective on 70 Years of Compute Scaling in AI, 1956–2019)",
+      "canonical_url": "http://www.incompleteideas.net/IncIdeas/BitterLesson.html",
+      "published_at": "2019-03-13",
+      "media_type": "web",
+      "content_sha256": "f1baabbabfde3e2a368104fe91cb7efcf3566e8a9dd2c5fe50ccd1d96ec1acb6",
+      "authors": [
+        "Richard S. Sutton"
+      ],
+      "archive_uri": null
+    }
+  ],
+  "edition": "2026.12",
+  "compiled_at": "2026-12-10T07:28:01+00:00"
+}

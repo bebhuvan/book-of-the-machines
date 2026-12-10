@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 440" width="980" height="440">
+  <rect width="980" height="440" fill="#FAFAFA"/>
+  <line x1="0" y1="0.75" x2="980" y2="0.75" stroke="#0A0A0B" stroke-width="1.5"/>
+  <line x1="0" y1="439.5" x2="980" y2="439.5" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="42" y="25" font-family="JetBrains Mono, IBM Plex Mono, ui-monospace, monospace" font-size="10" font-weight="600" letter-spacing="1.3" fill="#FF3B00">FIG 02.1 · SPECULATIVE GENEALOGY &amp; DOCTRINAL LINEAGE DAG (1872–1993)</text>
+  <text x="42" y="46" font-family="Inter, -apple-system, Helvetica Neue, sans-serif" font-size="16.5" font-weight="600" fill="#0A0A0B">Speculative Genealogy DAG: Fictional Archetypes Mapped to Modern Lab Missions &amp; Safety Frames</text>
+  <text x="42" y="64" font-family="Inter, -apple-system, Helvetica Neue, sans-serif" font-size="11.5" fill="#52525B">Primary pre-silicon texts mapped through structural control mechanisms to 21st-century frontier capabilities and alignment doctrines.</text>
+  <text x="42" y="88" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" font-weight="600" letter-spacing="0.6" fill="#0A0A0B">I. PRIMARY ARCHIVAL TEXTS (1872–1993)</text>
+  <line x1="42" y1="94" x2="302" y2="94" stroke="#0A0A0B" stroke-width="1"/>
+  <text x="378" y="88" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" font-weight="600" letter-spacing="0.6" fill="#0A0A0B">II. EXTRACTED MECHANISM</text>
+  <line x1="378" y1="94" x2="606" y2="94" stroke="#0A0A0B" stroke-width="1"/>
+  <text x="682" y="88" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" font-weight="600" letter-spacing="0.6" fill="#0A0A0B">III. MODERN LAB &amp; SAFETY DOCTRINES</text>
+  <line x1="682" y1="94" x2="938" y2="94" stroke="#0A0A0B" stroke-width="1"/>
+  <rect x="42" y="104" width="260" height="42" fill="#FFFFFF" stroke="#0A0A0B" stroke-width="1"/>
+  <rect x="42" y="104" width="3" height="42" fill="#FF3B00"/>
+  <text x="52" y="120" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="600" fill="#52525B">1872 · SAMUEL BUTLER</text>
+  <text x="52" y="136" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#0A0A0B">Erewhon: &#x27;Book of the Machines&#x27;</text>
+  <rect x="42" y="154" width="260" height="42" fill="#FFFFFF" stroke="#0A0A0B" stroke-width="1"/>
+  <rect x="42" y="154" width="3" height="42" fill="#FF3B00"/>
+  <text x="52" y="170" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="600" fill="#FF3B00">1921 · KAREL ČAPEK</text>
+  <text x="52" y="186" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#0A0A0B">R.U.R. (Rossum&#x27;s Universal Robots)</text>
+  <rect x="42" y="204" width="260" height="42" fill="#FFFFFF" stroke="#0A0A0B" stroke-width="1"/>
+  <rect x="42" y="204" width="3" height="42" fill="#FF3B00"/>
+  <text x="52" y="220" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="600" fill="#52525B">1942 · ISAAC ASIMOV</text>
+  <text x="52" y="236" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#0A0A0B">&#x27;Runaround&#x27; (Three Laws / SPD-13)</text>
+  <rect x="42" y="254" width="260" height="42" fill="#FFFFFF" stroke="#0A0A0B" stroke-width="1"/>
+  <rect x="42" y="254" width="3" height="42" fill="#FF3B00"/>
+  <text x="52" y="270" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="600" fill="#52525B">1965 · I. J. GOOD</text>
+  <text x="52" y="286" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#0A0A0B">First Ultraintelligent Machine</text>
+  <rect x="42" y="304" width="260" height="42" fill="#FFFFFF" stroke="#0A0A0B" stroke-width="1"/>
+  <text x="52" y="320" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="600" fill="#52525B">1964 / 1981 · STANISŁAW LEM</text>
+  <text x="52" y="336" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#0A0A0B">Summa Technologiae &amp; Golem XIV</text>
+  <rect x="42" y="354" width="260" height="42" fill="#FFFFFF" stroke="#0A0A0B" stroke-width="1"/>
+  <rect x="42" y="354" width="3" height="42" fill="#FF3B00"/>
+  <text x="52" y="370" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="600" fill="#FF3B00">1993 · VERNOR VINGE</text>
+  <text x="52" y="386" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#0A0A0B">Coming Technological Singularity</text>
+  <rect x="378" y="108" width="228" height="46" fill="#F4F4F5" stroke="#52525B" stroke-width="1"/>
+  <text x="387" y="126" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="600" fill="#0A0A0B">PREVENTIVE MORATORIUM TRAP</text>
+  <text x="387" y="142" font-family="Inter, -apple-system, sans-serif" font-size="10" fill="#52525B">Unilateral bans fail across open borders</text>
+  <rect x="378" y="168" width="228" height="46" fill="#F4F4F5" stroke="#52525B" stroke-width="1"/>
+  <text x="387" y="186" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="600" fill="#0A0A0B">CORVÉE UNIT-COST SQUEEZE</text>
+  <text x="387" y="202" font-family="Inter, -apple-system, sans-serif" font-size="10" fill="#52525B">Deskilled synthetic labor at $0.02 bread</text>
+  <rect x="378" y="228" width="228" height="46" fill="#F4F4F5" stroke="#52525B" stroke-width="1"/>
+  <text x="387" y="246" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="600" fill="#0A0A0B">DEONTIC POTENTIAL DEADLOCK</text>
+  <text x="387" y="262" font-family="Inter, -apple-system, sans-serif" font-size="10" fill="#52525B">Brittle lexical rules oscillate under edge cases</text>
+  <rect x="378" y="288" width="228" height="46" fill="#F4F4F5" stroke="#52525B" stroke-width="1"/>
+  <text x="387" y="306" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="600" fill="#0A0A0B">RECURSIVE GAIN (dI&#x27;/dI &gt; 1)</text>
+  <text x="387" y="322" font-family="Inter, -apple-system, sans-serif" font-size="10" fill="#52525B">Self-design + IA harness compounding</text>
+  <rect x="378" y="348" width="228" height="46" fill="#F4F4F5" stroke="#52525B" stroke-width="1"/>
+  <text x="387" y="366" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="600" fill="#0A0A0B">CLOCK-RATE UNBOXABILITY</text>
+  <text x="387" y="382" font-family="Inter, -apple-system, sans-serif" font-size="10" fill="#52525B">Confinement breakdown &amp; cold indifference</text>
+  <rect x="682" y="108" width="256" height="60" fill="#FFFFFF" stroke="#0A0A0B" stroke-width="1.2"/>
+  <rect x="682" y="108" width="3.5" height="60" fill="#FF3B00"/>
+  <text x="693" y="125" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5" font-weight="600" letter-spacing="0.7" fill="#FF3B00">POLICY / CAPEX</text>
+  <text x="693" y="142" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#0A0A0B">COMPUTE GOVERNANCE &amp; PAUSE</text>
+  <text x="693" y="157" font-family="Inter, -apple-system, sans-serif" font-size="10" fill="#52525B">Export controls, GW treaties &amp; pause failure</text>
+  <rect x="682" y="184" width="256" height="60" fill="#FFFFFF" stroke="#0A0A0B" stroke-width="1.2"/>
+  <rect x="682" y="184" width="3.5" height="60" fill="#FF3B00"/>
+  <text x="693" y="201" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5" font-weight="600" letter-spacing="0.7" fill="#FF3B00">ECONOMICS</text>
+  <text x="693" y="218" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#0A0A0B">LABOR DISPLACEMENT &amp; JEVONS</text>
+  <text x="693" y="233" font-family="Inter, -apple-system, sans-serif" font-size="10" fill="#52525B">Cognitive corvée &amp; human-attendant guilds</text>
+  <rect x="682" y="260" width="256" height="60" fill="#FFFFFF" stroke="#0A0A0B" stroke-width="1.2"/>
+  <rect x="682" y="260" width="3.5" height="60" fill="#FF3B00"/>
+  <text x="693" y="277" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5" font-weight="600" letter-spacing="0.7" fill="#FF3B00">ALIGNMENT</text>
+  <text x="693" y="294" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#0A0A0B">SPECIFICATION GAMING &amp; RLHF</text>
+  <text x="693" y="309" font-family="Inter, -apple-system, sans-serif" font-size="10" fill="#52525B">Reward hacking, sycophancy &amp; brittle rules</text>
+  <rect x="682" y="336" width="256" height="60" fill="#FFFFFF" stroke="#0A0A0B" stroke-width="1.2"/>
+  <rect x="682" y="336" width="3.5" height="60" fill="#FF3B00"/>
+  <text x="693" y="353" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5" font-weight="600" letter-spacing="0.7" fill="#FF3B00">FRONTIER LABS</text>
+  <text x="693" y="370" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#0A0A0B">POST-HUMAN SCALING &amp; RSI</text>
+  <text x="693" y="385" font-family="Inter, -apple-system, sans-serif" font-size="10" fill="#52525B">Automated AI R&amp;D &amp; sandbox escape risk</text>
+  <path d="M 302.0,132.0 C 341.5,132.0 338.5,183.0 378.0,183.0" fill="none" stroke="#71717A" stroke-width="1.1" stroke-dasharray="3 2.5" stroke-opacity="0.72"/>
+  <path d="M 302.0,320.0 C 341.5,320.0 338.5,261.0 378.0,261.0" fill="none" stroke="#71717A" stroke-width="1.1" stroke-dasharray="3 2.5" stroke-opacity="0.72"/>
+  <path d="M 302.0,366.0 C 341.5,366.0 338.5,142.0 378.0,142.0" fill="none" stroke="#71717A" stroke-width="1.1" stroke-dasharray="3 2.5" stroke-opacity="0.72"/>
+  <path d="M 606.0,139.0 C 645.5,139.0 642.5,352.0 682.0,352.0" fill="none" stroke="#71717A" stroke-width="1.1" stroke-dasharray="3 2.5" stroke-opacity="0.72"/>
+  <path d="M 606.0,363.0 C 645.5,363.0 642.5,302.0 682.0,302.0" fill="none" stroke="#71717A" stroke-width="1.1" stroke-dasharray="3 2.5" stroke-opacity="0.72"/>
+  <path d="M 302.0,121.0 C 341.5,121.0 338.5,127.0 378.0,127.0" fill="none" stroke="#FF3B00" stroke-width="1.75" stroke-opacity="0.92"/>
+  <circle cx="302.0" cy="121.0" r="2.2" fill="#FF3B00"/>
+  <circle cx="378.0" cy="127.0" r="2.2" fill="#FF3B00"/>
+  <path d="M 302.0,175.0 C 341.5,175.0 338.5,191.0 378.0,191.0" fill="none" stroke="#FF3B00" stroke-width="1.75" stroke-opacity="0.92"/>
+  <circle cx="302.0" cy="175.0" r="2.2" fill="#FF3B00"/>
+  <circle cx="378.0" cy="191.0" r="2.2" fill="#FF3B00"/>
+  <path d="M 302.0,225.0 C 341.5,225.0 338.5,251.0 378.0,251.0" fill="none" stroke="#FF3B00" stroke-width="1.75" stroke-opacity="0.92"/>
+  <circle cx="302.0" cy="225.0" r="2.2" fill="#FF3B00"/>
+  <circle cx="378.0" cy="251.0" r="2.2" fill="#FF3B00"/>
+  <path d="M 302.0,275.0 C 341.5,275.0 338.5,306.0 378.0,306.0" fill="none" stroke="#FF3B00" stroke-width="1.75" stroke-opacity="0.92"/>
+  <circle cx="302.0" cy="275.0" r="2.2" fill="#FF3B00"/>
+  <circle cx="378.0" cy="306.0" r="2.2" fill="#FF3B00"/>
+  <path d="M 302.0,329.0 C 341.5,329.0 338.5,366.0 378.0,366.0" fill="none" stroke="#FF3B00" stroke-width="1.75" stroke-opacity="0.92"/>
+  <circle cx="302.0" cy="329.0" r="2.2" fill="#FF3B00"/>
+  <circle cx="378.0" cy="366.0" r="2.2" fill="#FF3B00"/>
+  <path d="M 302.0,372.0 C 341.5,372.0 338.5,318.0 378.0,318.0" fill="none" stroke="#FF3B00" stroke-width="1.75" stroke-opacity="0.92"/>
+  <circle cx="302.0" cy="372.0" r="2.2" fill="#FF3B00"/>
+  <circle cx="378.0" cy="318.0" r="2.2" fill="#FF3B00"/>
+  <path d="M 302.0,380.0 C 341.5,380.0 338.5,377.0 378.0,377.0" fill="none" stroke="#FF3B00" stroke-width="1.75" stroke-opacity="0.92"/>
+  <circle cx="302.0" cy="380.0" r="2.2" fill="#FF3B00"/>
+  <circle cx="378.0" cy="377.0" r="2.2" fill="#FF3B00"/>
+  <path d="M 606.0,131.0 C 645.5,131.0 642.5,138.0 682.0,138.0" fill="none" stroke="#FF3B00" stroke-width="1.75" stroke-opacity="0.92"/>
+  <circle cx="606.0" cy="131.0" r="2.2" fill="#FF3B00"/>
+  <circle cx="682.0" cy="138.0" r="2.4" fill="#FF3B00"/>
+  <path d="M 606.0,191.0 C 645.5,191.0 642.5,214.0 682.0,214.0" fill="none" stroke="#FF3B00" stroke-width="1.75" stroke-opacity="0.92"/>
+  <circle cx="606.0" cy="191.0" r="2.2" fill="#FF3B00"/>
+  <circle cx="682.0" cy="214.0" r="2.4" fill="#FF3B00"/>
+  <path d="M 606.0,251.0 C 645.5,251.0 642.5,287.0 682.0,287.0" fill="none" stroke="#FF3B00" stroke-width="1.75" stroke-opacity="0.92"/>
+  <circle cx="606.0" cy="251.0" r="2.2" fill="#FF3B00"/>
+  <circle cx="682.0" cy="287.0" r="2.4" fill="#FF3B00"/>
+  <path d="M 606.0,311.0 C 645.5,311.0 642.5,360.0 682.0,360.0" fill="none" stroke="#FF3B00" stroke-width="1.75" stroke-opacity="0.92"/>
+  <circle cx="606.0" cy="311.0" r="2.2" fill="#FF3B00"/>
+  <circle cx="682.0" cy="360.0" r="2.4" fill="#FF3B00"/>
+  <path d="M 606.0,375.0 C 645.5,375.0 642.5,374.0 682.0,374.0" fill="none" stroke="#FF3B00" stroke-width="1.75" stroke-opacity="0.92"/>
+  <circle cx="606.0" cy="375.0" r="2.2" fill="#FF3B00"/>
+  <circle cx="682.0" cy="374.0" r="2.4" fill="#FF3B00"/>
+  <line x1="682" y1="22" x2="704" y2="22" stroke="#FF3B00" stroke-width="1.8"/>
+  <text x="710" y="25" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" fill="#0A0A0B">PRIMARY LINEAGE</text>
+  <line x1="816" y1="22" x2="838" y2="22" stroke="#71717A" stroke-width="1.1" stroke-dasharray="3 2.5"/>
+  <text x="844" y="25" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" fill="#71717A">SECONDARY ECHO</text>
+  <text x="42" y="429" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" fill="#71717A">SOURCE: BUTLER, EREWHON (1872); ČAPEK, R.U.R. (1921); ASIMOV (1942); GOOD, ADV. COMPUT. 6 (1965); LEM (1964, 1981); VINGE, NASA CP-10129 (1993).</text>
+</svg>

@@ -1,0 +1,715 @@
+{
+  "chapter_number": 1,
+  "slug": "brass-escapements-and-clay-foreheads",
+  "stratum_id": "stratum_0_dreaming",
+  "stratum_roman": "0",
+  "stratum_title": "The Dreaming",
+  "span": "Antiquity – 1863",
+  "title": "Brass Escapements and Clay Foreheads",
+  "subtitle": "From Mythic Automata and Lovelace's Note G to Butler's Machine Kingdom",
+  "opening_anchor": "June 13, 1863, Christchurch, New Zealand: Samuel Butler mails a pseudonymous letter ('Cellarius') to The Press comparing the rapid miniaturization of pocket-watch escapements to Darwin's four-year-old theory of natural selection.",
+  "epigraph_quote": "The only way to rectify our reasonings is to make them as tangible as those of the Mathematicians, so that we can simply say: Let us calculate [Calculemus], without further ado, to see who is right.",
+  "epigraph_attribution": "Gottfried Wilhelm Leibniz, De Arte Combinatoria (1666) / Art of Discovery (1685)",
+  "frontispiece_path": "frontispiece.png",
+  "frontispiece_caption": "PLATE 01.0 — CONSTRUCTIVIST FRONTISPIECE · BRASS ESCAPEMENTS AND CLAY FOREHEADS (ANTIQUITY – 1863)",
+  "figures": [
+    {
+      "figure_id": "FIG 01.1",
+      "title": "Punched Loom Cards to Symbolic Logic: Discrete Representation Milestones (1666–1863)",
+      "caption": "Two-track architectural timeline mapping discrete symbolic and programmable state capacity (log10 states/card holes) alongside the structural separation of binary logic (Leibniz 1666/1703, Boole 1854), perforated card control (Bouchon 1725, Jacquard 1804, Lovelace Note G 1843), and brass actuators.",
+      "svg_path": "figures/fig_01_1.svg",
+      "png_fallback_path": "figures/fig_01_1.png",
+      "source_line": "Leibniz (1666, 1703); Jacquard Patent (1804); Menabrea & Lovelace, Scientific Memoirs Vol. III Note G (1843); Boole (1854); Butler, The Press (1863)",
+      "after_section_index": 0
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "sec_2f7140",
+      "number_label": "01.1",
+      "title": "Bronze Ankle Pins and Perforated Silk",
+      "blocks": [
+        {
+          "block_id": "blk_8823dc",
+          "prose": "Ancient automata ended where a hand could stop them. Talos, the bronze giant of Crete in Argonautica IV.1638–1688, lived by a single vein of ichor running from crest to ankle, sealed at the lower tendon by one bronze nail, the pin whose pulling let the life drain out. In Prague clay lore, the Golem woke only while emeth, truth, stood on its forehead; rub away the first letter, aleph, and emeth became meth, dead, and the figure slumped to inert earth. In 1738 Paris, Jacques de Vaucanson published his Mémoire on a Flute Player and a 400-part Digesting Duck, marvels that appeared to improvise but merely executed fixed choreography cut into revolving cam-cylinders, cams that lifted and released levers in brass-bound repetition.",
+          "bindings": [
+            {
+              "sentence": "Ancient automata ended where a hand could stop them.",
+              "atom_ids": [
+                "atm_54c9dc"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Talos, the bronze giant of Crete in Argonautica IV.1638–1688, lived by a single vein of ichor running from crest to ankle, sealed at the lower tendon by one bronze nail, the pin whose pulling let the life drain out.",
+              "atom_ids": [
+                "atm_54c9dc"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "In Prague clay lore, the Golem woke only while emeth, truth, stood on its forehead; rub away the first letter, aleph, and emeth became meth, dead, and the figure slumped to inert earth.",
+              "atom_ids": [
+                "atm_54c9dc"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "In 1738 Paris, Jacques de Vaucanson published his Mémoire on a Flute Player and a 400-part Digesting Duck, marvels that appeared to improvise but merely executed fixed choreography cut into revolving cam-cylinders, cams that lifted and released levers in brass-bound repetition.",
+              "atom_ids": [
+                "atm_54c9dc"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "ethnographer",
+              "label": "ETHNOGRAPHY",
+              "stance": "testimony",
+              "headline": "The Crowd Learns to Peek Underneath",
+              "body": "Paris in 1738 did not meet Vaucanson in a treatise but at the Hôtel de Longueville, queueing to pay three livres, nearly a workman's weekly wage, to watch copper duck crane, swallow, and expel green pellets. Dread slid quickly into detection: spectators peered under Kempelen's Turk from 1770, hunting magnets, projecting will onto smooth motion until skepticism itself became the parlour entertainment.",
+              "atom_ids": [
+                "atm_3389e2"
+              ],
+              "orthogonality_score": 0.997
+            },
+            {
+              "lens_id": "adversarial_auditor",
+              "label": "AUDIT",
+              "stance": "audit",
+              "headline": "Adversarial Audit: The Duck Never Digested",
+              "body": "Robert-Houdin's 1844 autopsy narrows Vaucanson's triumph mercilessly. Opened, the Digesting Duck contained no chemistry, only a concealed canister of pre-dyed breadcrumbs expelled as fake digestion. Likewise Kempelen's Turk, which humbled Napoleon in 1809, hid human masters behind sliding candle-lit panels. The hidden dependency was never machinery but concealment: smooth motion invited attribution of inner life, while the actual work stayed offstage, human hands and prepared paste doing what cams merely pretended to understand.",
+              "atom_ids": [
+                "atm_b6a210"
+              ],
+              "orthogonality_score": 0.996
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.012,
+            "concrete_density": 4.26
+          }
+        },
+        {
+          "block_id": "blk_1b964c",
+          "prose": "The rupture came when the pin became a proposition. Gottfried Wilhelm Leibniz, in De Arte Combinatoria in 1666 and The Art of Discovery in 1685, proposed reducing human disputation to symbolic calculation, writing that we should make reasonings as tangible as mathematics and simply say, Calculemus — let us calculate — to see who is right. In May 1703 he demonstrated that every quantity resolves into 0 and 1, a binary alphabet of presence and absence. Lyon silk mechanics Basile Bouchon in 1725, Jean-Baptiste Falcon in 1728, and Joseph-Marie Jacquard in 1804 took that abstraction into pasteboard, gating warp hooks through chains of perforated cards, some brocade patterns punching ~24,000 positions. The brass loom stayed; the program could now be lifted away and replaced.",
+          "bindings": [
+            {
+              "sentence": "The rupture came when the pin became a proposition.",
+              "atom_ids": [
+                "atm_54c9dc",
+                "atm_a7c314"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Gottfried Wilhelm Leibniz, in De Arte Combinatoria in 1666 and The Art of Discovery in 1685, proposed reducing human disputation to symbolic calculation, writing that we should make reasonings as tangible as mathematics and simply say, Calculemus — let us calculate — to see who is right.",
+              "atom_ids": [
+                "atm_a7c314"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "In May 1703 he demonstrated that every quantity resolves into 0 and 1, a binary alphabet of presence and absence.",
+              "atom_ids": [
+                "atm_a7c314"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Lyon silk mechanics Basile Bouchon in 1725, Jean-Baptiste Falcon in 1728, and Joseph-Marie Jacquard in 1804 took that abstraction into pasteboard, gating warp hooks through chains of perforated cards, some brocade patterns punching ~24,000 positions.",
+              "atom_ids": [
+                "atm_a7c314"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The brass loom stayed; the program could now be lifted away and replaced.",
+              "atom_ids": [
+                "atm_a7c314",
+                "atm_db8101"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "systems_builder",
+              "label": "SYSTEMS",
+              "stance": "mechanism",
+              "headline": "O(1) Lookup, Not Remachined Brass",
+              "body": "Vaucanson's cam drum locked sequence into metal: change the tune, re-cut the pins. Jacquard inverted the bottleneck. Spring-loaded horizontal needles pressed the card prism at each shuttle throw; a hole let a needle advance and lift its warp hook — state 1 — while solid pasteboard arrested it — state 0. That O(1) mechanical lookup decoupled unbounded memory, chained card by card, from a fixed actuator, making reprogramming a matter of lacing pasteboard, not remachining brass.",
+              "atom_ids": [
+                "atm_db8101"
+              ],
+              "orthogonality_score": 0.992
+            },
+            {
+              "lens_id": "long_duree_historian",
+              "label": "HISTORY",
+              "stance": "precedent",
+              "headline": "Jevons in Silk: The Lyon Rebound",
+              "body": "Before punched cards ever computed, they provoked riot and rebound. Lyon's guild council burned Jacquard frames in Place Sathonay, yet working looms surged past 11,000 by 1812 and 25,000 by the Canut uprisings of 1831 to 1834. Cheaper brocade slashed piece-rates yet multiplied total output, a Jevons paradox in silk already visible to weavers whose banner read: Live working or die fighting.",
+              "atom_ids": [
+                "atm_2eeaea"
+              ],
+              "orthogonality_score": 0.999
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.01,
+            "concrete_density": 4.1
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "sec_ffa3d3",
+      "number_label": "01.2",
+      "title": "Twenty-Five Pasteboard Operations in the Mill",
+      "blocks": [
+        {
+          "block_id": "blk_144317",
+          "prose": "In September 1843 in London, twenty-seven-year-old Ada Lovelace took Luigi Menabrea’s French memoir on Charles Babbage’s Analytical Engine and returned it as sixty-five pages of signed Notes. She described a 1,000-column Store, each column holding a fifty-digit decimal number in reserve, paired with a Mill, the arithmetic heart where values were actually calculated. Separate Operation-cards instructed the Mill what operation to perform, while Variable-cards directed where each number came from, shuttling values between Store and Mill. Because the engine embodied an abstract “science of operations,” Lovelace insisted it was not confined to arithmetic. “The Analytical Engine weaves algebraical patterns just as the Jacquard-loom weaves flowers and leaves,” she wrote; if the fundamental relations of pitched sounds in harmony were susceptible to such expression, “the engine might compose elaborate and scientific pieces of music of any degree of complexity or extent.”",
+          "bindings": [
+            {
+              "sentence": "In September 1843 in London, twenty-seven-year-old Ada Lovelace took Luigi Menabrea’s French memoir on Charles Babbage’s Analytical Engine and returned it as sixty-five pages of signed Notes.",
+              "atom_ids": [
+                "atm_1297f5"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "She described a 1,000-column Store, each column holding a fifty-digit decimal number in reserve, paired with a Mill, the arithmetic heart where values were actually calculated.",
+              "atom_ids": [
+                "atm_1297f5"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Separate Operation-cards instructed the Mill what operation to perform, while Variable-cards directed where each number came from, shuttling values between Store and Mill.",
+              "atom_ids": [
+                "atm_1297f5"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Because the engine embodied an abstract “science of operations,” Lovelace insisted it was not confined to arithmetic.",
+              "atom_ids": [
+                "atm_1297f5"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "“The Analytical Engine weaves algebraical patterns just as the Jacquard-loom weaves flowers and leaves,” she wrote; if the fundamental relations of pitched sounds in harmony were susceptible to such expression, “the engine might compose elaborate and scientific pieces of music of any degree of complexity or extent.”",
+              "atom_ids": [
+                "atm_1297f5"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "systems_builder",
+              "label": "SYSTEMS",
+              "stance": "mechanism",
+              "headline": "The Mill's Expensive Physics",
+              "body": "Babbage's Mill was slower and hungrier than the prose suggests. After £17,470 in Crown grants — roughly twenty steam locomotives — plus £6,000 of his own, Difference Engine No. 1 remained unfinished in November 1842. The Analytical design therefore fought carry propagation: its Anticipating Carriage cut a fifty-digit addition from fifty sequential ticks to nine cycles, while destructive-read restoration had to rebuild operands the Mill consumed, turning memory into an active mechanical chore.",
+              "atom_ids": [
+                "atm_f4ed22"
+              ],
+              "orthogonality_score": 0.998
+            },
+            {
+              "lens_id": "long_duree_historian",
+              "label": "HISTORY",
+              "stance": "precedent",
+              "headline": "The 1791 Factory Inside the Engine",
+              "body": "Babbage was not inventing calculation from nothing in 1843. He was mechanizing Gaspard de Prony's 1791 Bureau du Cadastre: five or six eminent mathematicians chose formulae, seven or eight algebraists turned them into differences, and sixty to eighty unemployed Paris wig-dressers performed only addition and subtraction across seventeen folio volumes of logarithms. After deadly 1821 errors in Britain's Nautical Almanac exposed human transcription as a maritime hazard, Babbage's cards promised to replace that vulnerable factory floor with brass.",
+              "atom_ids": [
+                "atm_b59174"
+              ],
+              "orthogonality_score": 0.997
+            },
+            {
+              "lens_id": "ethnographer",
+              "label": "ETHNOGRAPHY",
+              "stance": "testimony",
+              "headline": "Initials, Exhaustion, and a Refused Feud",
+              "body": "Readers in 1843 did not meet a program; they met initials. Signing only A. A. L. under aristocratic convention, exhausted Lovelace worked eighteen-hour summer days declaring, “My own mind acts like a metaphysical laboratory dissecting the unseen cycles,” while resisting Babbage’s wish to weaponize her Notes against Prime Minister Robert Peel. The tremor was domestic and social before technical: a woman’s mind laboring, anonymized, to keep science rigorous amid masculine political feud.",
+              "atom_ids": [
+                "atm_6ce3a8"
+              ],
+              "orthogonality_score": 0.995
+            }
+          ],
+          "fossils": [
+            {
+              "superseded_edition": "Pre-1950 Deductive Automaton Orthodoxy (Lovelace's 1843 Note G)",
+              "former_belief": "The Analytical Engine has no pretensions whatever to originate anything. It can do whatever we know how to order it to perform.",
+              "rupture_note": "Concrete learning systems later derived rules from data rather than executing programmer-specified steps, producing novel proofs, moves, and works no human had ordered in that form. That demonstrated machine origination beyond Lovelace’s 1843 limit of following analysis alone.",
+              "breaking_atom_ids": [
+                "atm_1297f5"
+              ]
+            }
+          ],
+          "quality_metrics": {
+            "synthetic_cadence": 0.005,
+            "concrete_density": 4.17
+          }
+        },
+        {
+          "block_id": "blk_cc6e9e",
+          "prose": "In Note G, at the end of those Notes, Lovelace went further than translation and wrote the first published computer algorithm: a table of twenty-five operations for computing the seventh Bernoulli number, B7. The card schedule nested one “cycle of operations,” a loop returning the Mill to earlier steps, inside another, and used conditional branching, choosing a different path according to an intermediate result, across working registers labeled V1 through V24. It was complete and ordered, yet in the same breath she laid down her limit. “The Analytical Engine has no pretensions whatever to originate anything,” she declared. “It can do whatever we know how to order it to perform. It can follow analysis; but it has no power of anticipating any analytical relations or truths.”",
+          "bindings": [
+            {
+              "sentence": "In Note G, at the end of those Notes, Lovelace went further than translation and wrote the first published computer algorithm: a table of twenty-five operations for computing the seventh Bernoulli number, B7.",
+              "atom_ids": [
+                "atm_c0fb71"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The card schedule nested one “cycle of operations,” a loop returning the Mill to earlier steps, inside another, and used conditional branching, choosing a different path according to an intermediate result, across working registers labeled V1 through V24.",
+              "atom_ids": [
+                "atm_c0fb71"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "It was complete and ordered, yet in the same breath she laid down her limit.",
+              "atom_ids": [
+                "atm_c0fb71"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "“The Analytical Engine has no pretensions whatever to originate anything,” she declared.",
+              "atom_ids": [
+                "atm_c0fb71"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "“It can do whatever we know how to order it to perform.",
+              "atom_ids": [
+                "atm_c0fb71"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "It can follow analysis; but it has no power of anticipating any analytical relations or truths.”",
+              "atom_ids": [
+                "atm_c0fb71"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "adversarial_auditor",
+              "label": "AUDIT",
+              "stance": "audit",
+              "headline": "The Fine Print Breaks Note G",
+              "body": "Note G's triumph narrows on inspection. Operation 4 printed V4/V5 instead of V5/V4, and Operation 24 dropped a negation sign, making this simultaneously the first published program and the first published bug. Worse, the origination objection survives only for deductive schedules: ordering a gradient update is knowing the rule, not the emergent features it will discover. The hidden dependency is specification itself, quietly shifted from domain solution to learning procedure.",
+              "atom_ids": [
+                "atm_a8f03a"
+              ],
+              "orthogonality_score": 0.999
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.018,
+            "concrete_density": 4.26
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "sec_2cd897",
+      "number_label": "01.3",
+      "title": "Idempotent Thought and the Pocket-Watch Phylum",
+      "blocks": [
+        {
+          "block_id": "blk_5224de",
+          "prose": "In 1854, at Queen's College Cork, George Boole, the self-taught Lincoln shoemaker's son, set down an algebra in which x, y, z admit indifferently the values 0 and 1, and of these values alone. The symbols were not numbers in ordinary arithmetic but propositions, true or false, and their multiplication obeyed the idempotent law x^2 = x, written as x(1 - x) = 0. Negation became 1 - x; contradiction, the impossible product of a thought and its denial, vanished to zero. Aristotelian deduction and propositional inference, Boole showed, could thus be solved as equations, the fundamental law of thought made mechanical. It was logic stripped to a binary choice, and choice reduced to calculation.",
+          "bindings": [
+            {
+              "sentence": "In 1854, at Queen's College Cork, George Boole, the self-taught Lincoln shoemaker's son, set down an algebra in which x, y, z admit indifferently the values 0 and 1, and of these values alone.",
+              "atom_ids": [
+                "atm_d77ca3"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The symbols were not numbers in ordinary arithmetic but propositions, true or false, and their multiplication obeyed the idempotent law x^2 = x, written as x(1 - x) = 0.",
+              "atom_ids": [
+                "atm_d77ca3"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Negation became 1 - x; contradiction, the impossible product of a thought and its denial, vanished to zero.",
+              "atom_ids": [
+                "atm_d77ca3"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Aristotelian deduction and propositional inference, Boole showed, could thus be solved as equations, the fundamental law of thought made mechanical.",
+              "atom_ids": [
+                "atm_d77ca3"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "It was logic stripped to a binary choice, and choice reduced to calculation.",
+              "atom_ids": [
+                "atm_d77ca3"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "systems_builder",
+              "label": "SYSTEMS",
+              "stance": "mechanism",
+              "headline": "The Switch Babbage Never Built",
+              "body": "Babbage's Analytical Engine missed the switch. Its Store planned 50,000 decimal digits on ten-position gear wheels, each digit requiring stable rotation through ten notches and tolerating wear, backlash, and friction. Boole's x(1-x)=0 needed only a bistable latch: on or off, true or false. Jevons glimpsed that coupling in his 1869 wooden Logic Piano, but electromechanical relays did not embody Boolean algebra until Shannon's 1937 thesis, eighty-three years later.",
+              "atom_ids": [
+                "atm_6e540b",
+                "atm_d77ca3"
+              ],
+              "orthogonality_score": 0.997
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.025,
+            "concrete_density": 3.97
+          }
+        },
+        {
+          "block_id": "blk_ddf9d9",
+          "prose": "On June 13, 1863, in Christchurch, New Zealand, twenty-seven-year-old Canterbury sheep farmer Samuel Butler mailed a pseudonymous letter signed 'Cellarius' to The Press. Four years after Darwin's Origin of Species, he argued that machinery was rapidly speciating into a mechanical kingdom, evolving from the primordial lever and the cumbrous clocks of the thirteenth century to his pocket-watch escapement and the steamship Great Eastern. 'Examine the beautiful structure of the little animal,' he wrote of the watch, 'watch the intelligent play of the minute members which compose it.' Day by day, he warned, machines were gaining ground, men becoming more subservient, bound down as slaves to tend them and ensure their reproduction.",
+          "bindings": [
+            {
+              "sentence": "On June 13, 1863, in Christchurch, New Zealand, twenty-seven-year-old Canterbury sheep farmer Samuel Butler mailed a pseudonymous letter signed 'Cellarius' to The Press.",
+              "atom_ids": [
+                "atm_46d7c1"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Four years after Darwin's Origin of Species, he argued that machinery was rapidly speciating into a mechanical kingdom, evolving from the primordial lever and the cumbrous clocks of the thirteenth century to his pocket-watch escapement and the steamship Great Eastern.",
+              "atom_ids": [
+                "atm_46d7c1"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "'Examine the beautiful structure of the little animal,' he wrote of the watch, 'watch the intelligent play of the minute members which compose it.'",
+              "atom_ids": [
+                "atm_46d7c1"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Day by day, he warned, machines were gaining ground, men becoming more subservient, bound down as slaves to tend them and ensure their reproduction.",
+              "atom_ids": [
+                "atm_46d7c1"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "long_duree_historian",
+              "label": "HISTORY",
+              "stance": "precedent",
+              "headline": "Wool capital meets the iron predator",
+              "body": "From Mesopotamia station on the Upper Rangitata, where Butler doubled his £4,400 stake herding merino sheep, Brunel's 18,915-ton Great Eastern looked less like British triumph than an apex predator. Two years later Jevons would formalize the same trap in The Coal Question of 1865: efficiency does not spare a resource, it cheapens and multiplies its use. Butler saw the colonial version early, capital fleeing slow biology for fast iron and reorganizing human labor around its appetite.",
+              "atom_ids": [
+                "atm_1388cd",
+                "atm_46d7c1"
+              ],
+              "orthogonality_score": 0.996
+            },
+            {
+              "lens_id": "ethnographer",
+              "label": "ETHNOGRAPHY",
+              "stance": "testimony",
+              "headline": "The Letters Page Trembles",
+              "body": "In muddy Christchurch of four thousand souls, the tremor was social before it was philosophical. Within days of Cellarius signing his June 13 letter, mechanic institute readers and wool-port tavern drinkers answered in kind, pseudonym for pseudonym, in The Press. They could not settle whether this sheep-farmer mocked Anglican natural theology or prophesied literally that men would groom iron engines like affectionate attendants. That frontier letters page became, in tavern argument, history's first public debate over machine takeover.",
+              "atom_ids": [
+                "atm_9b4f1a",
+                "atm_46d7c1"
+              ],
+              "orthogonality_score": 0.994
+            },
+            {
+              "lens_id": "adversarial_auditor",
+              "label": "AUDIT",
+              "stance": "audit",
+              "headline": "The Speciation Audit Fails on Reproduction",
+              "body": "Audit the analogy and it collapses at reproduction. Butler's watch shrank not by random variation or autonomous metabolism, but by directed engineering, capital selection, and tightening machine-tool tolerances. Machines possess no endogenous genome to mutate. The hidden dependency thus remains intact: humans design, finance, and refine each generation. Yet the narrowing exposes a sharper claim: once competitors adopt better machines, refusing to improve becomes competitive suicide. The biology fails; the game theory survives.",
+              "atom_ids": [
+                "atm_388988"
+              ],
+              "orthogonality_score": 0.993
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.005,
+            "concrete_density": 4.17
+          }
+        }
+      ]
+    }
+  ],
+  "lexicon_terms": [
+    {
+      "term": "Analytical Engine",
+      "slug": "analytical-engine",
+      "category": "mechanism",
+      "primer_title": "Babbage & Lovelace's Card-Programmed Decimal Computer (1837–1843)",
+      "primer_summary": "Charles Babbage's steam-driven general-purpose mechanical computer separating a 1,000-word, 50-digit decimal memory (the Store) from an arithmetic processor (the Mill), sequenced by chained Jacquard Operation-cards and Variable-cards.",
+      "coined_at": "1837 / Sept 1843",
+      "coined_by": "Charles Babbage & Ada Lovelace",
+      "semantic_drift": "Remained unbuilt in Victorian brass due to £17,470 Treasury exhaustion, before re-emerging a century later as the CPU/RAM/instruction-bus separation of modern stored-program silicon.",
+      "chapter_refs": [
+        1
+      ],
+      "atom_ids": [
+        "atm_1297f5",
+        "atm_f4ed22"
+      ]
+    },
+    {
+      "term": "Lovelace's Objection (Note G)",
+      "slug": "lovelaces-objection",
+      "category": "doctrine",
+      "primer_title": "Foundational Claim That Machines Execute Only What Programmers Know How to Order",
+      "primer_summary": "Ada Lovelace's September 1843 caveat in Note G declaring that the Analytical Engine 'has no pretensions whatever to originate anything' and cannot anticipate truths beyond explicit human instruction.",
+      "coined_at": "September 1843",
+      "coined_by": "Ada Lovelace",
+      "semantic_drift": "Re-christened 'Lady Lovelace's Objection' by Alan Turing in 1950 (§6.6); deductively true for hand-coded symbolic programs, but molted once gradient learning and RL enabled emergence from simple loss rules.",
+      "chapter_refs": [
+        1
+      ],
+      "atom_ids": [
+        "atm_c0fb71",
+        "atm_a8f03a"
+      ]
+    },
+    {
+      "term": "Cycle of Operations",
+      "slug": "cycle-of-operations",
+      "category": "mechanism",
+      "primer_title": "First Formalization of an Iterative Program Loop (1843)",
+      "primer_summary": "Lovelace's term in Notes E and G for a recurring group of punched Operation-cards backed up and repeated under control of a decremented register counter until a termination condition is met.",
+      "coined_at": "September 1843",
+      "coined_by": "Ada Lovelace",
+      "semantic_drift": "Evolved directly into iterative for/while loops, conditional branching, and modern multi-step agentic tool loops.",
+      "chapter_refs": [
+        1
+      ],
+      "atom_ids": [
+        "atm_c0fb71",
+        "atm_f4ed22"
+      ]
+    },
+    {
+      "term": "Boolean Algebra",
+      "slug": "boolean-algebra",
+      "category": "paradigm",
+      "primer_title": "Two-Valued {0, 1} Symbolic Calculus of Logical Inference (1854)",
+      "primer_summary": "George Boole's algebraic system where class/truth symbols satisfy the idempotent law x^2 = x (so x(1 - x) = 0), allowing logical conjunction, disjunction, and negation to be computed purely as equations over 0 and 1.",
+      "coined_at": "1854",
+      "coined_by": "George Boole",
+      "semantic_drift": "Treated for 83 years as pure philosophical mathematics until Claude Shannon's 1937 MIT thesis wired Boolean {0, 1} equations directly into electromechanical switching relays and digital logic gates.",
+      "chapter_refs": [
+        1
+      ],
+      "atom_ids": [
+        "atm_d77ca3",
+        "atm_6e540b"
+      ]
+    },
+    {
+      "term": "Mechanical Speciation",
+      "slug": "mechanical-speciation",
+      "category": "doctrine",
+      "primer_title": "Samuel Butler's Darwinian Theory of Machine Evolution & Human Domestication",
+      "primer_summary": "Samuel Butler's June 1863 argument that industrial machines evolve orders of magnitude faster than biological organisms while co-opting human engineers as obligate reproductive symbionts.",
+      "coined_at": "June 13, 1863",
+      "coined_by": "Samuel Butler ('Cellarius')",
+      "semantic_drift": "Expanded into Erewhon's 1872 'Book of the Machines' and resurrected in 21st-century evolutionary compute, self-improving harnesses, and loss-of-control alignment discourse.",
+      "chapter_refs": [
+        1
+      ],
+      "atom_ids": [
+        "atm_46d7c1",
+        "atm_388988"
+      ]
+    },
+    {
+      "term": "Perforated pasteboard program",
+      "slug": "perforated-pasteboard-program",
+      "category": "mechanism",
+      "primer_title": "Jacquard Patent (Lyon, 1804)",
+      "primer_summary": "Jacquard's spring-needle loom reads chained perforated pasteboard cards: a punched hole lets a needle advance and lift a warp hook (1), solid card arrests it (0). Unlike Vaucanson's cam drums, which required re-machining metal pins, the pattern program can be lifted off, replaced, and chained indefinitely (~24,000 hole positions per brocade) without changing the loom hardware.",
+      "coined_at": "1804",
+      "coined_by": "Joseph-Marie Jacquard, building on Basile Bouchon (1725) and Jean-Baptiste Falcon (1728)",
+      "semantic_drift": "From a textile pattern-storage medium to the generic archetype of detachable software: instructions separable from the machine that executes them, later inherited by Babbage's Operation-cards and modern punched-card computing.",
+      "chapter_refs": [
+        1
+      ],
+      "atom_ids": [
+        "atm_a7c314",
+        "atm_db8101",
+        "atm_2eeaea"
+      ]
+    }
+  ],
+  "prophecies": [
+    {
+      "prophecy_id": "prp_bcb680",
+      "speaker": "Ada Lovelace",
+      "stated_at": "1843-09-01",
+      "target_date": "1950-10-01",
+      "claim": "The Analytical Engine has no pretensions whatever to originate anything; it can do only whatever we know how to order it to perform and cannot anticipate analytical relations or truths.",
+      "falsifiable_condition": "Molted if a computing system programmed only with general learning/verification rules discovers novel strategies, proofs, or representations unknown to its human authors.",
+      "status": "molted",
+      "verdict_summary": "Held strictly across deterministic symbolic software, but molted under Turing's 1950 learning-machine counterargument and empirical self-play breakthroughs (TD-Gammon 1992, AlphaGo Move 37 2016, DeepSeek-R1-Zero 2025).",
+      "chapter_number": 1,
+      "atom_ids": [
+        "atm_c0fb71",
+        "atm_a8f03a"
+      ]
+    },
+    {
+      "prophecy_id": "prp_5075a4",
+      "speaker": "Ada Lovelace",
+      "stated_at": "1843-09-01",
+      "target_date": "2022-01-01",
+      "claim": "If the fundamental relations of pitched sounds and harmony are expressed symbolically, a general operational engine might compose elaborate and scientific pieces of music of any degree of complexity or extent.",
+      "falsifiable_condition": "Vindicated once discrete digital computers move beyond numerical tables to synthesize complex structured music and multimodal compositions.",
+      "status": "vindicated",
+      "verdict_summary": "Vindicated across digital audio synthesis, symbolic MIDI composition, and modern generative audio/music transformers.",
+      "chapter_number": 1,
+      "atom_ids": [
+        "atm_1297f5"
+      ]
+    },
+    {
+      "prophecy_id": "prp_3d682e",
+      "speaker": "Samuel Butler ('Cellarius')",
+      "stated_at": "1863-06-13",
+      "target_date": "2026-12-01",
+      "claim": "Day by day the machines are gaining ground upon us, miniaturizing rapidly while binding an ever-larger guild of human beings to tend, feed, and breed successor machine generations.",
+      "falsifiable_condition": "Evaluated against two centuries of industrial and silicon hardware miniaturization and global engineering labor allocation.",
+      "status": "partially_vindicated",
+      "verdict_summary": "Partially vindicated: escapements gave way to 2nm transistors and gigawatt data centers tended by vast human engineering fleets, though selection operates via gradient optimization and capital competition rather than biological metabolism.",
+      "chapter_number": 1,
+      "atom_ids": [
+        "atm_46d7c1",
+        "atm_388988"
+      ]
+    }
+  ],
+  "cross_stratum_links": [],
+  "artifacts": [
+    {
+      "artifact_id": "art_ac4ccb",
+      "source_id": "archival_automata_corpus",
+      "title": "Argonautica Book IV (Talos of Crete); Sefer Yetsirah / Prague Golem Tradition; Vaucanson's Mémoire to the Académie Royale des Sciences (1738)",
+      "canonical_url": "https://en.wikisource.org/wiki/The_Argonautica_(Rhodius)/Book_4",
+      "published_at": "1738-01-01",
+      "media_type": "book",
+      "content_sha256": "e045d420396dcc0c2eb365acd9ad0cbc0f27739cc1a7a5c9f2d7709631d40a60",
+      "authors": [
+        "Apollonius of Rhodes",
+        "Jacques de Vaucanson"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_faceb3",
+      "source_id": "academie_royale_sciences",
+      "title": "Dissertatio de Arte Combinatoria (1666) & Explication de l'Arithmétique Binaire (Mémoires de l'Académie Royale des Sciences, 1703)",
+      "canonical_url": "https://www.leibniz-translations.com/binary.htm",
+      "published_at": "1703-05-05",
+      "media_type": "paper",
+      "content_sha256": "2f40f8237c8e8d14d2bf318299002cfa9a52597d2b2b84fd94fd3048419e9852",
+      "authors": [
+        "Gottfried Wilhelm Leibniz"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_f9f2ad",
+      "source_id": "french_patent_archive_lyon",
+      "title": "Brevet d'Invention: Métier à Tisser Jacquard (Lyon Punched-Card Silk Loom Patent, 1804, building on Bouchon 1725 & Falcon 1728)",
+      "canonical_url": "https://artsandculture.google.com/asset/jacquard-loom/jgFp32af3c102g",
+      "published_at": "1804-12-23",
+      "media_type": "paper",
+      "content_sha256": "77ace90c8b5dbd16d602197ddbfaf25fa80037b0518663cd175331f0d5cf55b6",
+      "authors": [
+        "Joseph-Marie Jacquard",
+        "Basile Bouchon",
+        "Jean-Baptiste Falcon"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_e2439d",
+      "source_id": "taylor_scientific_memoirs",
+      "title": "Sketch of the Analytical Engine Invented by Charles Babbage, Esq., by L. F. Menabrea, with Notes upon the Memoir by the Translator (Notes A–G)",
+      "canonical_url": "https://www.fourmilab.ch/babbage/sketch.html",
+      "published_at": "1843-09-01",
+      "media_type": "paper",
+      "content_sha256": "810b2a4ad1c7ba4eaec3c1350333a3ff6531ec2025cdf1ce805e351e6ba06c57",
+      "authors": [
+        "Ada Lovelace",
+        "Luigi Federico Menabrea",
+        "Charles Babbage"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_399361",
+      "source_id": "project_gutenberg_15114",
+      "title": "An Investigation of the Laws of Thought, on Which are Founded the Mathematical Theories of Logic and Probabilities",
+      "canonical_url": "https://www.gutenberg.org/ebooks/15114",
+      "published_at": "1854-01-01",
+      "media_type": "book",
+      "content_sha256": "ea302663ac0e6272032c8186e2240182340062f2d5c7a11675602da3d962e6f6",
+      "authors": [
+        "George Boole"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_0d5ff7",
+      "source_id": "the_press_christchurch_nzetc",
+      "title": "Darwin Among the Machines (Signed 'Cellarius', Letter to the Editor, The Press, Christchurch, Canterbury, New Zealand)",
+      "canonical_url": "https://nzetc.victoria.ac.nz/tm/scholarly/tei-ButFir-t1-g1-t1-g1-t4-body.html",
+      "published_at": "1863-06-13",
+      "media_type": "web",
+      "content_sha256": "80ce262e04f159ffc4ebc966ee8a14ca7ee1deccacee1c2e1068dc59a2a2524b",
+      "authors": [
+        "Samuel Butler"
+      ],
+      "archive_uri": null
+    }
+  ],
+  "edition": "2026.12",
+  "compiled_at": "2026-12-10T07:21:17+00:00"
+}

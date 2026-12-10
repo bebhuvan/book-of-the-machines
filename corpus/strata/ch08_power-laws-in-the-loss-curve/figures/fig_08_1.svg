@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 440" width="980" height="440">
+  <rect width="980" height="440" fill="#FAFAFA"/>
+  <line x1="0" y1="0.5" x2="980" y2="0.5" stroke="#0A0A0B" stroke-width="1.5"/>
+  <line x1="0" y1="439.5" x2="980" y2="439.5" stroke="#D4D4D8" stroke-width="1"/>
+  <text x="52" y="27" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="600" letter-spacing="1.4" fill="#FF3B00">FIGURE 08.1 · PRIMARY DATA RECONSTRUCTION</text>
+  <text x="52" y="49" font-family="Inter, -apple-system, Helvetica Neue, sans-serif" font-size="17" font-weight="600" letter-spacing="-0.2" fill="#0A0A0B">Log-Log Compute-Optimal Frontier: Kaplan (2020) Parameter Bias vs. Chinchilla (2022)</text>
+  <text x="52" y="68" font-family="Inter, -apple-system, Helvetica Neue, sans-serif" font-size="12" fill="#52525B">First-generation giant models fixed training data near 300B tokens; Hoffmann et al. proved parameters (N) and tokens (D) must scale equally.</text>
+  <text x="68" y="89" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600" letter-spacing="0.5" fill="#0A0A0B">A. PARAMETERS N vs. TRAINING TOKENS D (LOG₁₀–LOG₁₀)</text>
+  <text x="632" y="89" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600" letter-spacing="0.5" fill="#0A0A0B">B. SCALING ALLOCATION (N ∝ Cᵃ, D ∝ Cᵇ)</text>
+  <line x1="68" y1="356.0" x2="566" y2="356.0" stroke="#0A0A0B" stroke-width="1.2"/>
+  <text x="58" y="359.5" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#71717A">1B</text>
+  <line x1="68" y1="272.0" x2="566" y2="272.0" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="58" y="275.5" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#71717A">10B</text>
+  <line x1="68" y1="188.0" x2="566" y2="188.0" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="58" y="191.5" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#71717A">100B</text>
+  <line x1="68" y1="104.0" x2="566" y2="104.0" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="58" y="107.5" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#71717A">1,000B</text>
+  <line x1="68.0" y1="356" x2="68.0" y2="361" stroke="#0A0A0B" stroke-width="1"/>
+  <text x="68.0" y="375" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#52525B">10B</text>
+  <line x1="234.0" y1="104" x2="234.0" y2="356" stroke="#E4E4E7" stroke-width="1"/>
+  <line x1="234.0" y1="356" x2="234.0" y2="361" stroke="#0A0A0B" stroke-width="1"/>
+  <text x="234.0" y="375" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#52525B">100B</text>
+  <line x1="400.0" y1="104" x2="400.0" y2="356" stroke="#E4E4E7" stroke-width="1"/>
+  <line x1="400.0" y1="356" x2="400.0" y2="361" stroke="#0A0A0B" stroke-width="1"/>
+  <text x="400.0" y="375" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#52525B">1T</text>
+  <line x1="566.0" y1="104" x2="566.0" y2="356" stroke="#E4E4E7" stroke-width="1"/>
+  <line x1="566.0" y1="356" x2="566.0" y2="361" stroke="#0A0A0B" stroke-width="1"/>
+  <text x="566.0" y="375" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#52525B">10T</text>
+  <line x1="162.7" y1="356.0" x2="347.2" y2="104.0" stroke="#71717A" stroke-width="1.3" stroke-dasharray="5 3"/>
+  <text x="353.2" y="118.0" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="600" fill="#52525B">KAPLAN 2020 PATH</text>
+  <text x="353.2" y="129.0" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5" fill="#71717A">(N ∝ C⁰·⁷³, D ∝ C⁰·²⁷)</text>
+  <line x1="317.2" y1="152.4" x2="419.3" y2="198.0" stroke="#0A0A0B" stroke-width="1.2" stroke-dasharray="2 3"/>
+  <text x="344.0" y="144.4" text-anchor="start" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="600" fill="#0A0A0B">ISO-FLOP SHIFT (5.76×10²³)</text>
+  <text x="344.0" y="156.4" text-anchor="start" font-family="Inter, -apple-system, sans-serif" font-size="9.5" fill="#52525B">4× smaller N · 4.7× tokens</text>
+  <line x1="118.0" y1="356.0" x2="566.0" y2="129.3" stroke="#FF3B00" stroke-width="2.3"/>
+  <text x="513.1" y="156.1" transform="rotate(-26.84 513.1 156.1)" dy="-7" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="600" fill="#FF3B00">CHINCHILLA FRONTIER (20 TOK/PARAM)</text>
+  <circle cx="305.6" cy="127.2" r="3.2" fill="#FAFAFA" stroke="#0A0A0B" stroke-width="1.6"/>
+  <text x="297.6" y="130.7" text-anchor="end" font-family="Inter, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#0A0A0B">MT-NLG 530B <tspan font-family="JetBrains Mono, monospace" font-weight="400" font-size="9" fill="#71717A">(270B tok)</tspan></text>
+  <circle cx="313.2" cy="150.4" r="3.2" fill="#FAFAFA" stroke="#0A0A0B" stroke-width="1.6"/>
+  <text x="305.2" y="153.9" text-anchor="end" font-family="Inter, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#0A0A0B">Gopher 280B <tspan font-family="JetBrains Mono, monospace" font-weight="400" font-size="9" fill="#71717A">(300B tok)</tspan></text>
+  <circle cx="313.2" cy="167.6" r="3.2" fill="#FAFAFA" stroke="#0A0A0B" stroke-width="1.6"/>
+  <line x1="296" y1="167.6" x2="309.2" y2="167.6" stroke="#A1A1AA" stroke-width="0.9"/>
+  <text x="293" y="171.1" text-anchor="end" font-family="Inter, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#0A0A0B">GPT-3 175B <tspan font-family="JetBrains Mono, monospace" font-weight="400" font-size="9" fill="#71717A">(300B tok)</tspan></text>
+  <circle cx="424.3" cy="201.0" r="4.2" fill="#FF3B00"/>
+  <text x="433.3" y="213.0" text-anchor="start" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#FF3B00">Chinchilla 70B</text>
+  <text x="433.3" y="226.0" text-anchor="start" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" fill="#0A0A0B">1.4T tok (20 tok/param)</text>
+  <circle cx="400.0" cy="285.0" r="2.8" fill="#0A0A0B"/>
+  <circle cx="450.0" cy="285.0" r="2.8" fill="#0A0A0B"/>
+  <line x1="400.0" y1="285.0" x2="450.0" y2="285.0" stroke="#0A0A0B" stroke-width="1.2"/>
+  <text x="425.0" y="301.0" text-anchor="middle" font-family="Inter, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#0A0A0B">LLaMA-7B (1T→2T tok)</text>
+  <text x="425.0" y="313.0" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.8" fill="#71717A">Inference-optimal (143–286 tok/p)</text>
+  <text x="317.0" y="394" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" fill="#71717A">TRAINING DATASET TOKENS (D, LOG₁₀ SCALE)</text>
+  <rect x="632" y="106" width="294" height="106" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="644" y="125" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" font-weight="600" fill="#52525B">10× COMPUTE BUDGET ALLOCATION</text>
+  <text x="644" y="146" font-family="Inter, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#52525B">Kaplan et al. (Jan 2020)</text>
+  <rect x="644" y="152" width="197.1" height="15" fill="#52525B"/>
+  <rect x="841.1" y="152" width="72.9" height="15" fill="#D4D4D8"/>
+  <text x="650" y="163" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" fill="#FAFAFA">N^0.73 (5.4× params)</text>
+  <text x="846.1" y="163" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" fill="#0A0A0B">D^0.27</text>
+  <text x="644" y="184" font-family="Inter, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#0A0A0B">Hoffmann / Chinchilla (Mar 2022)</text>
+  <rect x="644" y="190" width="135.0" height="15" fill="#FF3B00"/>
+  <rect x="779.0" y="190" width="135.0" height="15" fill="#0A0A0B"/>
+  <text x="650" y="201" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" fill="#FAFAFA">N^0.50 (3.16×)</text>
+  <text x="785.0" y="201" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" fill="#FAFAFA">D^0.50 (3.16× tok)</text>
+  <rect x="632" y="228" width="294" height="128" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="644" y="247" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" font-weight="600" fill="#0A0A0B">MMLU 5-SHOT ACCURACY AT FIXED FLOPS</text>
+  <text x="644" y="270" font-family="Inter, -apple-system, sans-serif" font-size="10.5" font-weight="400" fill="#52525B">GPT-3 175B (300B tok)</text>
+  <rect x="644" y="275" width="91.3" height="8" fill="#71717A"/>
+  <text x="741.3" y="283" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="400" fill="#71717A">43.9%</text>
+  <text x="644" y="301" font-family="Inter, -apple-system, sans-serif" font-size="10.5" font-weight="400" fill="#52525B">Gopher 280B (300B tok)</text>
+  <rect x="644" y="306" width="124.8" height="8" fill="#52525B"/>
+  <text x="774.8" y="314" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="400" fill="#52525B">60.0%</text>
+  <text x="644" y="332" font-family="Inter, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#0A0A0B">Chinchilla 70B (1.4T tok)</text>
+  <rect x="644" y="337" width="140.6" height="8" fill="#FF3B00"/>
+  <text x="790.6" y="345" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="600" fill="#FF3B00">67.6%</text>
+  <text x="52" y="425" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" fill="#71717A">SOURCE: KAPLAN ET AL. (ARXIV:2001.08361); BROWN ET AL. (ARXIV:2005.14165); HOFFMANN ET AL. (ARXIV:2203.15556, TABLE 1 &amp; TABLE 3); TOUVRON ET AL. (LLAMA, 2023).</text>
+</svg>

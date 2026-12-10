@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 440" width="980" height="440">
+  <rect width="980" height="440" fill="#FAFAFA"/>
+  <line x1="0" y1="0.5" x2="980" y2="0.5" stroke="#0A0A0B" stroke-width="1.5"/>
+  <line x1="0" y1="439.5" x2="980" y2="439.5" stroke="#D4D4D8" stroke-width="1"/>
+  <text x="52" y="27" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="600" letter-spacing="1.4" fill="#FF3B00">FIGURE 06.1 · PRIMARY DATA RECONSTRUCTION</text>
+  <text x="52" y="49" font-family="Inter, -apple-system, Helvetica Neue, sans-serif" font-size="17" font-weight="600" letter-spacing="-0.2" fill="#0A0A0B">ImageNet ILSVRC Top-5 Classification Error Collapse vs. 5.1% Human Baseline (2010–2017)</text>
+  <text x="52" y="68" font-family="Inter, -apple-system, Helvetica Neue, sans-serif" font-size="12" fill="#52525B">Top-5 error across 1,000 visual object classes (1.2M training images): handcrafted feature pipelines vs. GPU-trained deep convolutional nets.</text>
+  <text x="68" y="89" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="600" letter-spacing="0.6" fill="#0A0A0B">TOP-5 TEST ERROR (%)</text>
+  <line x1="68" y1="362.0" x2="818" y2="362.0" stroke="#0A0A0B" stroke-width="1.2"/>
+  <text x="58" y="365.5" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#71717A">0</text>
+  <line x1="68" y1="318.7" x2="818" y2="318.7" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="58" y="322.2" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#71717A">5</text>
+  <line x1="68" y1="275.3" x2="818" y2="275.3" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="58" y="278.8" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#71717A">10</text>
+  <line x1="68" y1="232.0" x2="818" y2="232.0" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="58" y="235.5" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#71717A">15</text>
+  <line x1="68" y1="188.7" x2="818" y2="188.7" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="58" y="192.2" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#71717A">20</text>
+  <line x1="68" y1="145.3" x2="818" y2="145.3" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="58" y="148.8" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#71717A">25</text>
+  <line x1="68" y1="102.0" x2="818" y2="102.0" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="58" y="105.5" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#71717A">30%</text>
+  <line x1="96.0" y1="362" x2="96.0" y2="367" stroke="#0A0A0B" stroke-width="1"/>
+  <text x="96.0" y="381" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#52525B">2010</text>
+  <line x1="195.1" y1="362" x2="195.1" y2="367" stroke="#0A0A0B" stroke-width="1"/>
+  <text x="195.1" y="381" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#52525B">2011</text>
+  <line x1="294.3" y1="362" x2="294.3" y2="367" stroke="#0A0A0B" stroke-width="1"/>
+  <text x="294.3" y="381" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#52525B">2012</text>
+  <line x1="393.4" y1="362" x2="393.4" y2="367" stroke="#0A0A0B" stroke-width="1"/>
+  <text x="393.4" y="381" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#52525B">2013</text>
+  <line x1="492.6" y1="362" x2="492.6" y2="367" stroke="#0A0A0B" stroke-width="1"/>
+  <text x="492.6" y="381" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#52525B">2014</text>
+  <line x1="591.7" y1="362" x2="591.7" y2="367" stroke="#0A0A0B" stroke-width="1"/>
+  <text x="591.7" y="381" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#52525B">2015</text>
+  <line x1="690.9" y1="362" x2="690.9" y2="367" stroke="#0A0A0B" stroke-width="1"/>
+  <text x="690.9" y="381" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#52525B">2016</text>
+  <line x1="790.0" y1="362" x2="790.0" y2="367" stroke="#0A0A0B" stroke-width="1"/>
+  <text x="790.0" y="381" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#52525B">2017</text>
+  <line x1="68" y1="317.8" x2="818" y2="317.8" stroke="#71717A" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="80" y="309.8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" font-weight="600" fill="#52525B">HUMAN ANNOTATOR BASELINE · 5.1% (KARPATHY, 2014)</text>
+  <text x="828" y="321.3" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#71717A">5.1% human</text>
+  <line x1="294.3" y1="102" x2="294.3" y2="362" stroke="#E4E4E7" stroke-width="1" stroke-dasharray="2 3"/>
+  <line x1="294.3" y1="138.9" x2="294.3" y2="224.4" stroke="#FF3B00" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <polygon points="294.3,225.4 290.8,219.4 297.8,219.4" fill="#FF3B00"/>
+  <text x="304.3" y="180.2" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" font-weight="600" fill="#FF3B00">−10.9 pp DROP</text>
+  <text x="304.3" y="193.2" font-family="Inter, -apple-system, sans-serif" font-size="10" fill="#52525B">2× GTX 580 (3GB)</text>
+  <polyline fill="none" stroke="#71717A" stroke-width="1.5" stroke-dasharray="4 3" points="96.0,117.6 195.1,138.4 294.3,134.9"/>
+  <circle cx="96.0" cy="117.6" r="3.0" fill="#FAFAFA" stroke="#52525B" stroke-width="1.5"/>
+  <circle cx="195.1" cy="138.4" r="3.0" fill="#FAFAFA" stroke="#52525B" stroke-width="1.5"/>
+  <circle cx="294.3" cy="134.9" r="3.0" fill="#FAFAFA" stroke="#52525B" stroke-width="1.5"/>
+  <text x="96.0" y="109.6" text-anchor="start" font-family="Inter, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#52525B">NEC-UIUC 28.2% (SIFT + SVM)</text>
+  <text x="195.1" y="155.4" text-anchor="middle" font-family="Inter, -apple-system, sans-serif" font-size="10" fill="#52525B">XRCE 25.8%</text>
+  <text x="304.3" y="137.9" text-anchor="start" font-family="Inter, -apple-system, sans-serif" font-size="10" fill="#71717A">2012 shallow runner-up: 26.2% (Fisher vectors)</text>
+  <polyline fill="none" stroke="#FF3B00" stroke-width="2.3" points="294.3,229.4 393.4,233.7 492.6,303.9 591.7,331.1 690.9,336.1 790.0,342.5"/>
+  <circle cx="294.3" cy="229.4" r="3.6" fill="#FF3B00"/>
+  <circle cx="393.4" cy="233.7" r="2.9" fill="#FF3B00"/>
+  <circle cx="492.6" cy="303.9" r="2.9" fill="#FF3B00"/>
+  <circle cx="591.7" cy="331.1" r="3.6" fill="#FF3B00"/>
+  <circle cx="690.9" cy="336.1" r="2.9" fill="#FF3B00"/>
+  <circle cx="790.0" cy="342.5" r="3.6" fill="#FF3B00"/>
+  <circle cx="492.6" cy="298.7" r="2.3" fill="#0A0A0B"/>
+  <text x="284.3" y="233.4" text-anchor="end" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#FF3B00">AlexNet 15.3%</text>
+  <text x="284.3" y="246.4" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" fill="#52525B">8 layers · ReLU</text>
+  <text x="401.4" y="226.7" text-anchor="start" font-family="Inter, -apple-system, sans-serif" font-size="10.5" fill="#0A0A0B">ZFNet 14.8%</text>
+  <text x="502.6" y="288.7" text-anchor="start" font-family="Inter, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#0A0A0B">GoogLeNet 6.7%</text>
+  <text x="502.6" y="301.7" text-anchor="start" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" fill="#71717A">(VGG-19: 7.3%)</text>
+  <text x="591.7" y="349.1" text-anchor="middle" font-family="Inter, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#FF3B00">ResNet-152 · 3.57%</text>
+  <text x="690.9" y="328.1" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" fill="#71717A">2.99%</text>
+  <text x="828" y="344.5" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#FF3B00">2.25% SENet</text>
+  <text x="828" y="357.5" font-family="Inter, -apple-system, sans-serif" font-size="9.5" fill="#71717A">154 layers (final yr)</text>
+  <text x="443.0" y="399" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" fill="#71717A">IMAGENET LARGE SCALE VISUAL RECOGNITION CHALLENGE (ILSVRC) EDITION</text>
+  <text x="52" y="425" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" fill="#71717A">SOURCE: RUSSAKOVSKY ET AL. (ARXIV:1409.0575); KRIZHEVSKY ET AL. (NIPS 2012); HE ET AL. (ARXIV:1512.03385); HU ET AL. (SENET, 2017).</text>
+</svg>

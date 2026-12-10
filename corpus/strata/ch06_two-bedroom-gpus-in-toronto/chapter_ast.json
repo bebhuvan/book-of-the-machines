@@ -1,0 +1,732 @@
+{
+  "chapter_number": 6,
+  "slug": "two-bedroom-gpus-in-toronto",
+  "stratum_id": "stratum_2_ignition",
+  "stratum_roman": "II",
+  "stratum_title": "The Ignition",
+  "span": "2012 – 2016",
+  "title": "Two Bedroom GPUs in Toronto",
+  "subtitle": "AlexNet, Move 37, and the Radiologist Misread",
+  "opening_anchor": "September 30, 2012, Florence, Italy: Alex Krizhevsky, Ilya Sutskever, and Geoffrey Hinton submit an eight-layer convolutional network trained for six days across two consumer GTX 580 graphics cards in Krizhevsky's bedroom, cutting ImageNet top-5 error from 26.2% to 15.3%.",
+  "epigraph_quote": "It's not a human move. I've never seen a human play this move. So beautiful.",
+  "epigraph_attribution": "Fan Hui (2-dan European Go Champion, March 10, 2016)",
+  "frontispiece_path": "frontispiece.png",
+  "frontispiece_caption": "PLATE 06.0 — CONSTRUCTIVIST FRONTISPIECE · TWO BEDROOM GPUS IN TORONTO (2012 – 2016)",
+  "figures": [
+    {
+      "figure_id": "FIG 06.1",
+      "title": "ImageNet ILSVRC Top-5 Classification Error Collapse vs. 5.1% Human Baseline (2010–2017)",
+      "caption": "Annual ILSVRC winning top-5 classification error across 1,000 object classes. On September 30, 2012, AlexNet (two 3GB GTX 580 GPUs) dropped error 10.9 percentage points below the 26.2% shallow Fisher-vector runner-up; within three years Kaiming He's 152-layer ResNet (3.57%) crossed below Andrej Karpathy's 5.1% human annotator baseline.",
+      "svg_path": "figures/fig_06_1.svg",
+      "png_fallback_path": "figures/fig_06_1.png",
+      "source_line": "Russakovsky et al. (arXiv:1409.0575); Krizhevsky, Sutskever & Hinton (NIPS 2012); He et al. (arXiv:1512.03385); Hu et al. (SENet, 2017)",
+      "after_section_index": 0
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "sec_943b1d",
+      "number_label": "06.1",
+      "title": "Six Days on Bedroom Silicon",
+      "blocks": [
+        {
+          "block_id": "blk_ceb135",
+          "prose": "On September 30, 2012, Alex Krizhevsky, Ilya Sutskever, and Geoffrey Hinton submitted an eight-layer convolutional neural network—sixty million parameters, 650,000 neurons, trained for five to six days across two 3GB NVIDIA GTX 580 graphics cards—to the ImageNet Large Scale Visual Recognition Challenge. The model did not receive handcrafted descriptors. It received 1.2 million high-resolution images across 1,000 classes and learned its own features, layer upon layer, directly from pixels. At the Florence ECCV workshop it won with a top-5 test error of 15.3 percent. The second-best entry, built on Fisher vectors, stood at 26.2 percent. Eleven full points opened like a fault.",
+          "bindings": [
+            {
+              "sentence": "On September 30, 2012, Alex Krizhevsky, Ilya Sutskever, and Geoffrey Hinton submitted an eight-layer convolutional neural network—sixty million parameters, 650,000 neurons, trained for five to six days across two 3GB NVIDIA GTX 580 graphics cards—to the ImageNet Large Scale Visual Recognition Challenge.",
+              "atom_ids": [
+                "atm_93c0cc"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The model did not receive handcrafted descriptors.",
+              "atom_ids": [
+                "atm_762f29"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "It received 1.2 million high-resolution images across 1,000 classes and learned its own features, layer upon layer, directly from pixels.",
+              "atom_ids": [
+                "atm_93c0cc",
+                "atm_762f29"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "At the Florence ECCV workshop it won with a top-5 test error of 15.3 percent.",
+              "atom_ids": [
+                "atm_93c0cc"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The second-best entry, built on Fisher vectors, stood at 26.2 percent.",
+              "atom_ids": [
+                "atm_93c0cc"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Eleven full points opened like a fault.",
+              "atom_ids": [
+                "atm_93c0cc"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "systems_builder",
+              "label": "SYSTEMS",
+              "stance": "mechanism",
+              "headline": "A 3GB Wall, Split Across PCIe",
+              "body": "The rupture was a memory wall forced into architecture. One 3GB GTX 580 could not hold sixty million weights plus activations, so Krizhevsky split kernels across two GPUs that spoke only at layer three over PCIe, minimizing transfers. Non-saturating ReLU, max(0,x), raced six times faster than tanh, while 0.5 dropout randomly silenced units to stop co-adaptation. Consumer gaming silicon, brutally partitioned, made end-to-end learning trainable in days, not years.",
+              "atom_ids": [
+                "atm_34b3d6"
+              ],
+              "orthogonality_score": 0.995
+            },
+            {
+              "lens_id": "long_duree_historian",
+              "label": "HISTORY",
+              "stance": "precedent",
+              "headline": "Jevons, Coal, and Consumer Silicon",
+              "body": "As Jevons argued in 1865, efficiency multiplies consumption rather than sating it; steam coal logic repeats here. The rupture was not algorithmic elegance but stranded gaming silicon: two GTX 580s, built for shader-heavy PC shooters, repurposed to crush SIFT/Fisher orthodoxy after fifteen years. Two months later the market priced that arbitrage brutally: at Harrah's Lake Tahoe over NIPS 2012, Hinton auctioned three-person DNNresearch to Google for $44 million, outbidding Baidu, Microsoft and a nascent DeepMind.",
+              "atom_ids": [
+                "atm_762f29",
+                "atm_93c0cc"
+              ],
+              "orthogonality_score": 0.997
+            },
+            {
+              "lens_id": "ethnographer",
+              "label": "ETHNOGRAPHY",
+              "stance": "testimony",
+              "headline": "From Bedroom Rig to Graduate Desks",
+              "body": "Outside the Florence workshop, the tremor arrived domestically: Krizhevsky debugging raw C++/CUDA cuda-convnet kernels in his parents' suburban Toronto bedroom while two GTX 580 blower fans whined for six straight days. Eighteen months later Yangqing Jia's Caffe Model Zoo made bvlc_alexnet.caffemodel a single-command download, turning a bedroom hack into graduate-desk infrastructure worldwide — the moment strangers could simply run, fine-tune, and argue with the machine.",
+              "atom_ids": [
+                "atm_a905e1"
+              ],
+              "orthogonality_score": 0.996
+            }
+          ],
+          "fossils": [
+            {
+              "superseded_edition": "Pre-2012 Computer Vision Consensus (1999–2012)",
+              "former_belief": "Visual object recognition requires human researchers to hand-engineer scale-invariant local gradient descriptors (SIFT, HOG, Fisher vectors) fed to convex SVMs, because deep backpropagation over raw pixels stalls in poor local minima.",
+              "rupture_note": "AlexNet's 15.3% top-5 error against 26.2% for the second-place Fisher-vector entry on September 30, 2012 showed a deep CNN trained directly on images could decisively beat hand-engineered SIFT/Fisher features. ResNet's 3.57% in 2015, below Karpathy's 5.1% human baseline, confirmed the overturn at extreme depth.",
+              "breaking_atom_ids": [
+                "atm_93c0cc"
+              ]
+            }
+          ],
+          "quality_metrics": {
+            "synthetic_cadence": 0.01,
+            "concrete_density": 4.54
+          }
+        },
+        {
+          "block_id": "blk_e56d83",
+          "prose": "Before that rupture, shallow systems built on SIFT and Fisher vectors had won in 2010 at 28.2 percent error and in 2011 at 25.8 percent, their hand-engineered gradients fed onward as if perception had to be prepared by human hands. The collapse came in sequence, not metaphor: ZFNet reached 14.8 percent in 2013, GoogLeNet 6.7 percent in 2014, each deep network learning from raw images what the older orthodoxy said could stall in poor local minima. In 2015 Kaiming He’s 152-layer ResNet—eight times deeper than VGG, yet lower in complexity—won ILSVRC at 3.57 percent, crossing below Andrej Karpathy’s 5.1 percent human annotator baseline. By 2017 SENet stood at 2.25 percent.",
+          "bindings": [
+            {
+              "sentence": "Before that rupture, shallow systems built on SIFT and Fisher vectors had won in 2010 at 28.2 percent error and in 2011 at 25.8 percent, their hand-engineered gradients fed onward as if perception had to be prepared by human hands.",
+              "atom_ids": [
+                "atm_4cd134"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The collapse came in sequence, not metaphor: ZFNet reached 14.8 percent in 2013, GoogLeNet 6.7 percent in 2014, each deep network learning from raw images what the older orthodoxy said could stall in poor local minima.",
+              "atom_ids": [
+                "atm_4cd134"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "In 2015 Kaiming He’s 152-layer ResNet—eight times deeper than VGG, yet lower in complexity—won ILSVRC at 3.57 percent, crossing below Andrej Karpathy’s 5.1 percent human annotator baseline.",
+              "atom_ids": [
+                "atm_4cd134"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "By 2017 SENet stood at 2.25 percent.",
+              "atom_ids": [
+                "atm_4cd134"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "adversarial_auditor",
+              "label": "AUDIT",
+              "stance": "audit",
+              "headline": "The Error Curve Hid the Fragility",
+              "body": "The victory lap hides two failures. Plain 56-layer nets trained worse than 20-layer ones, so depth alone stalled until ResNet's F(x)+x bypass rescued optimization, not perception. And in December 2013 Szegedy showed invisible L-infinity noise flipped AlexNet from school bus to ostrich at 99% certainty. The benchmark crowned brittle pattern-matching: top-5 accuracy rose while geometric robustness collapsed, a dependency intact beneath every headline error rate.",
+              "atom_ids": [
+                "atm_2dff2d",
+                "atm_4cd134",
+                "atm_34b3d6"
+              ],
+              "orthogonality_score": 0.998
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.021,
+            "concrete_density": 4.24
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "sec_642775",
+      "number_label": "06.2",
+      "title": "The Fifth-Line Shoulder Hit in Seoul",
+      "blocks": [
+        {
+          "block_id": "blk_33bd5e",
+          "prose": "On March 10, 2016, at the Four Seasons Hotel in Seoul, Black to move in Game 2, DeepMind's AlphaGo placed a stone high on the fifth line, on the right side—a shoulder hit. In January 2016, David Silver, Aja Huang, and Demis Hassabis had unveiled the system in Nature as a new approach to computer Go: deep convolutional policy networks, which select moves, and value networks, which evaluate board positions. Trained on 30 million human kifu positions and then by reinforcement learning from self-play, the networks fed Monte Carlo Tree Search, guiding it through Go's roughly 10^170 legal configurations without a handcrafted board evaluation.",
+          "bindings": [
+            {
+              "sentence": "On March 10, 2016, at the Four Seasons Hotel in Seoul, Black to move in Game 2, DeepMind's AlphaGo placed a stone high on the fifth line, on the right side—a shoulder hit.",
+              "atom_ids": [
+                "atm_fb8404"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "In January 2016, David Silver, Aja Huang, and Demis Hassabis had unveiled the system in Nature as a new approach to computer Go: deep convolutional policy networks, which select moves, and value networks, which evaluate board positions.",
+              "atom_ids": [
+                "atm_fe2616"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Trained on 30 million human kifu positions and then by reinforcement learning from self-play, the networks fed Monte Carlo Tree Search, guiding it through Go's roughly 10^170 legal configurations without a handcrafted board evaluation.",
+              "atom_ids": [
+                "atm_fe2616"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "systems_builder",
+              "label": "SYSTEMS",
+              "stance": "mechanism",
+              "headline": "The Anti-Deep Blue Machine",
+              "body": "Deep Blue won by silicon brute force: 200 million chess positions per second through custom alpha-beta VLSI. Seoul's AlphaGo inverted that economics. Across 48 first-generation 8-bit matrix TPUs and 1,202 CPUs, it evaluated only 10,000 to 60,000 Go positions per second—thousands of times fewer—because its value network replaced exhaustive rollouts with learned judgment. Move 37 was not search depth triumphing over intuition; it was learned evaluation making search affordable at all.",
+              "atom_ids": [
+                "atm_a26f72"
+              ],
+              "orthogonality_score": 0.997
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.003,
+            "concrete_density": 4.34
+          }
+        },
+        {
+          "block_id": "blk_5a0c78",
+          "prose": "Under the human-supervised policy prior—the network trained on expert games to estimate how likely a professional move was—that fifth-line shoulder hit carried a probability of roughly one in 10,000. It was, by the measure of human precedent, almost unthinkable. Lee Sedol, the 18-time world champion, stood up from the board and left the playing room, remaining away for nearly fifteen minutes before returning to face the position AlphaGo had created. He did not recover the game. AlphaGo won Game 2 that day in Seoul, and went on to take the five-game match 4–1, a result announced by that single stone's quiet placement high on the board.",
+          "bindings": [
+            {
+              "sentence": "Under the human-supervised policy prior—the network trained on expert games to estimate how likely a professional move was—that fifth-line shoulder hit carried a probability of roughly one in 10,000.",
+              "atom_ids": [
+                "atm_fe2616",
+                "atm_fb8404"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "It was, by the measure of human precedent, almost unthinkable.",
+              "atom_ids": [
+                "atm_fb8404"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Lee Sedol, the 18-time world champion, stood up from the board and left the playing room, remaining away for nearly fifteen minutes before returning to face the position AlphaGo had created.",
+              "atom_ids": [
+                "atm_fb8404"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "He did not recover the game.",
+              "atom_ids": [
+                "atm_fb8404"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "AlphaGo won Game 2 that day in Seoul, and went on to take the five-game match 4–1, a result announced by that single stone's quiet placement high on the board.",
+              "atom_ids": [
+                "atm_fb8404"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "long_duree_historian",
+              "label": "HISTORY",
+              "stance": "precedent",
+              "headline": "A 2,500-Year Heresy, Mocking a 1997 Forecast",
+              "body": "For two millennia Weiqi, Baduk and Igo canon privileged third- and fourth-line stones for secure territory; a fifth-line shoulder hit was heresy. After Deep Blue toppled Kasparov in 1997, the consensus merely moved the frontier: Go's ~250 branching factor, versus chess's ~35, had defeated alpha-beta heuristics, so grandmaster machine Go was pushed to the late 2020s. Move 37 in 2016 collapsed a 2,500-year aesthetic and a nineteen-year forecast in one placement.",
+              "atom_ids": [
+                "atm_e174b7",
+                "atm_fb8404"
+              ],
+              "orthogonality_score": 0.996
+            },
+            {
+              "lens_id": "ethnographer",
+              "label": "ETHNOGRAPHY",
+              "stance": "testimony",
+              "headline": "The Broadcast Becomes the Teacher",
+              "body": "Outside the lab, the tremor was immediate and communal. Two hundred million live viewers across East Asia watched Fan Hui stare silently at his monitor as stone 37 landed, before whispering, “It’s not a human move. I’ve never seen a human play this move. So beautiful.” Within days, Korean baduk academies were drilling AlphaGo’s once-heretical fifth-line joseki: machine intuition recoded as human training canon, spread by broadcast witness rather than laboratory paper.",
+              "atom_ids": [
+                "atm_44c604"
+              ],
+              "orthogonality_score": 0.99
+            },
+            {
+              "lens_id": "adversarial_auditor",
+              "label": "AUDIT",
+              "stance": "audit",
+              "headline": "Same Odds, Opposite Blindness",
+              "body": "Three days later the miracle inverted. Lee Sedol's Game 4 White Move 78 central wedge, also near 1-in-10,000, drove AlphaGo out of distribution. Its value network clung to a hallucinatory 70 percent win estimate for nine turns while MCTS chose amateur self-atari blunders, then collapsed below 20 percent. The 4-1 headline thus narrows: search had not transcended human precedent, it had outsourced intuition to a network whose calibration failed precisely on genuinely novel human tesuji.",
+              "atom_ids": [
+                "atm_9aabc7",
+                "atm_fb8404"
+              ],
+              "orthogonality_score": 0.997
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.026,
+            "concrete_density": 4.0
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "sec_255572",
+      "number_label": "06.3",
+      "title": "The Five-Year Radiologist Countdown",
+      "blocks": [
+        {
+          "block_id": "blk_915188",
+          "prose": "On November 24, 2016, at Toronto's Creative Destruction Lab at the Rotman School, Geoffrey Hinton spoke during the question-and-answer session and placed every practicing radiologist in midair. 'I think that if you work as a radiologist you are like Wile E. Coyote in the cartoon—you're already over the edge of the cliff, but you haven't yet looked down,' he said. 'People should stop training radiologists now. It's just completely obvious within five years deep learning is going to do better than radiologists.' Deep learning — pattern-recognition systems learning to read medical images by detecting signals in pixels rather than following written rules — would cross human performance before a new cohort could finish training.",
+          "bindings": [
+            {
+              "sentence": "On November 24, 2016, at Toronto's Creative Destruction Lab at the Rotman School, Geoffrey Hinton spoke during the question-and-answer session and placed every practicing radiologist in midair.",
+              "atom_ids": [
+                "atm_c8a505"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "'I think that if you work as a radiologist you are like Wile E. Coyote in the cartoon—you're already over the edge of the cliff, but you haven't yet looked down,' he said.",
+              "atom_ids": [
+                "atm_c8a505"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "'People should stop training radiologists now.",
+              "atom_ids": [
+                "atm_c8a505"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "It's just completely obvious within five years deep learning is going to do better than radiologists.'",
+              "atom_ids": [
+                "atm_c8a505"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Deep learning — pattern-recognition systems learning to read medical images by detecting signals in pixels rather than following written rules — would cross human performance before a new cohort could finish training.",
+              "atom_ids": [
+                "atm_c8a505"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.019,
+            "concrete_density": 3.99
+          }
+        },
+        {
+          "block_id": "blk_96dc8d",
+          "prose": "By November 2021, when Hinton's five-year clock expired, and through 2025, the ledger told a different story in hard numbers. The United States Food and Drug Administration had cleared over 700 radiology AI/ML devices — convolutional neural networks, systems that scanned images for patterns and flagged likely disease — yet hospitals were not shedding radiologists; they were hunting for them. The National Resident Matching Program recorded an all-time record 1,208 diagnostic radiology residency positions, and median pay surpassed $520,000 amid severe nationwide hiring shortages. The machines had taken tasks, whole slices of the work once bundled into a single job, but the job itself had widened around judgment the software could not do. Hinton had correctly seen the cliff edge for one task, and mistaken it for the edge of the profession, a landmark lesson in task-versus-job bundling.",
+          "bindings": [
+            {
+              "sentence": "By November 2021, when Hinton's five-year clock expired, and through 2025, the ledger told a different story in hard numbers.",
+              "atom_ids": [
+                "atm_a83c79",
+                "atm_c8a505"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The United States Food and Drug Administration had cleared over 700 radiology AI/ML devices — convolutional neural networks, systems that scanned images for patterns and flagged likely disease — yet hospitals were not shedding radiologists; they were hunting for them.",
+              "atom_ids": [
+                "atm_a83c79"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The National Resident Matching Program recorded an all-time record 1,208 diagnostic radiology residency positions, and median pay surpassed $520,000 amid severe nationwide hiring shortages.",
+              "atom_ids": [
+                "atm_a83c79"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The machines had taken tasks, whole slices of the work once bundled into a single job, but the job itself had widened around judgment the software could not do.",
+              "atom_ids": [
+                "atm_d7b8eb"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Hinton had correctly seen the cliff edge for one task, and mistaken it for the edge of the profession, a landmark lesson in task-versus-job bundling.",
+              "atom_ids": [
+                "atm_c8a505",
+                "atm_d7b8eb"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "systems_builder",
+              "label": "SYSTEMS",
+              "stance": "mechanism",
+              "headline": "The 224-Pixel Bottleneck",
+              "body": "Hinton's ImageNet intuition collapsed on contact with hospital PACS. A demo classifier consumed 224x224, 8-bit RGB crops sorted into 1,000 balanced classes; a real abdominal CT arrives as 1,000–3,000 16-bit volumetric DICOM slices, vendor-shifted, prior-linked, and clinically open-ended. There is no fixed crop and no closed label set, only rare pathologies, comorbidities, and cross-scan context. Even a 2% false-positive rate floods triage queues with alarm fatigue, turning superhuman pattern scores into unusable workflow.",
+              "atom_ids": [
+                "atm_f82431"
+              ],
+              "orthogonality_score": 0.996
+            },
+            {
+              "lens_id": "long_duree_historian",
+              "label": "HISTORY",
+              "stance": "precedent",
+              "headline": "The ATM Precedent Refused to Die",
+              "body": "Economists had seen Hinton's fallacy before. When ATMs spread in the 1980s, forecasters predicted tellers would vanish; instead US teller employment roughly doubled between 1980 and 2010, as machines absorbed cash handling and humans shifted to relationship banking. Radiology replayed that bundling — liability sign-off, biopsies, tumor boards stayed human — while faster scans, like Jevons's 1865 coal paradox, generated more imaging demand, not less.",
+              "atom_ids": [
+                "atm_d7b8eb"
+              ],
+              "orthogonality_score": 0.997
+            },
+            {
+              "lens_id": "ethnographer",
+              "label": "ETHNOGRAPHY",
+              "stance": "testimony",
+              "headline": "The students who believed Hinton first",
+              "body": "Beyond Toronto, Hinton's clip circulated on Student Doctor Network forums, where fourth-year students traded it as career counsel. US senior applicants to diagnostic radiology fell roughly 18% from 2016 to 2018, citing his five-year obsolescence warning. No reading room had yet automated; belief alone rerouted a cohort. That peer-to-peer panic later intensified the early-2020s staffing shortage, making the prophecy partly self-fulfilling through the very people it frightened.",
+              "atom_ids": [
+                "atm_0d0b28"
+              ],
+              "orthogonality_score": 0.998
+            },
+            {
+              "lens_id": "adversarial_auditor",
+              "label": "AUDIT",
+              "stance": "audit",
+              "headline": "Superhuman by Shortcut",
+              "body": "The superhuman results Hinton extrapolated from were auditing failures. Zech et al. and Oakden-Rayner showed NIH ChestX-ray14 pneumothorax classifiers reached radiologist-level AUC largely by spotting plastic chest drains already treating collapsed lungs, and by reading portable-scanner corner tokens. Models learned hospital workflow artifacts, not pathology. Strip the drain, change the scanner, and the benchmark collapsed, leaving human cross-checking against priors, labs, and treatment history intact, context the pixels never contained.",
+              "atom_ids": [
+                "atm_bdbb41"
+              ],
+              "orthogonality_score": 0.998
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.032,
+            "concrete_density": 4.03
+          }
+        }
+      ]
+    }
+  ],
+  "lexicon_terms": [
+    {
+      "term": "ReLU & Dropout",
+      "slug": "relu-and-dropout",
+      "category": "mechanism",
+      "primer_title": "Rectified Linear Units and Stochastic Co-Adaptation Masking",
+      "primer_summary": "Non-saturating activation f(x) = max(0, x) paired with randomly zeroing half of hidden-unit activations per forward pass; together they let Krizhevsky train 60M-parameter AlexNet 6x faster than tanh nets without memorizing ImageNet.",
+      "coined_at": "2010–2012",
+      "coined_by": "Nair, Hinton, Srivastava & Krizhevsky (Toronto)",
+      "semantic_drift": "ReLU evolved into GELU and SwiGLU inside Transformers, while heavy dense-layer Dropout receded once trillion-token single-epoch pretraining arrived.",
+      "chapter_refs": [
+        6
+      ],
+      "atom_ids": [
+        "atm_93c0cc",
+        "atm_34b3d6"
+      ]
+    },
+    {
+      "term": "Move 37",
+      "slug": "move-37",
+      "category": "vernacular",
+      "primer_title": "Alien Machine Intuition Beyond Human Imitation Priors",
+      "primer_summary": "AlphaGo's fifth-line shoulder hit in Game 2 against Lee Sedol (March 10, 2016), rated 1-in-10,000 under human kifu priors yet decisive through self-play value search.",
+      "coined_at": "2016-03-10",
+      "coined_by": "AlphaGo / Seoul Match Commentators",
+      "semantic_drift": "Generalized across AI labs into shorthand for any counter-intuitive strategy discovered solely by reinforcement self-play rather than human demonstrations.",
+      "chapter_refs": [
+        6
+      ],
+      "atom_ids": [
+        "atm_fb8404",
+        "atm_44c604"
+      ]
+    },
+    {
+      "term": "Residual Connection (Skip Shortcut)",
+      "slug": "residual-connection",
+      "category": "mechanism",
+      "primer_title": "Identity Highway F(x) + x Permitting Arbitrary Depth",
+      "primer_summary": "Adding a block's unmodified input x directly to its nonlinear transformation F(x) so gradients propagate unimpeded across hundreds of layers without extra parameters.",
+      "coined_at": "2015-12",
+      "coined_by": "Kaiming He, Xiangyu Zhang, Shaoqing Ren & Jian Sun",
+      "semantic_drift": "Originally devised for 152-layer ImageNet CNNs, the residual stream became the universal backbone of every Transformer layer.",
+      "chapter_refs": [
+        6
+      ],
+      "atom_ids": [
+        "atm_4cd134",
+        "atm_34b3d6"
+      ]
+    },
+    {
+      "term": "Top-5 test error rate",
+      "slug": "top-5-test-error-rate",
+      "category": "benchmark",
+      "primer_title": "Top-5 Error: The Number That Ended Hand-Engineered Vision",
+      "primer_summary": "The leaderboard metric that turned image classification into a public arms race: a prediction counts as correct if the true label is among the model's five most likely guesses. AlexNet's 15.3% top-5 error against 26.2% for second place made the gap—rather than any abstract claim about intelligence—the verdict.",
+      "coined_at": "2012-09-30",
+      "coined_by": "Krizhevsky, Sutskever, and Hinton; ILSVRC-2012",
+      "semantic_drift": "From a narrow ImageNet contest statistic to a generic shorthand for superhuman perception, even when later systems faced volumetric medical scans, distribution shift, and long-tail disease rather than 1,000 balanced classes.",
+      "chapter_refs": [
+        6
+      ],
+      "atom_ids": [
+        "atm_93c0cc",
+        "atm_4cd134",
+        "atm_34b3d6"
+      ]
+    },
+    {
+      "term": "Policy network / value network",
+      "slug": "policy-network-value-network",
+      "category": "paradigm",
+      "primer_title": "Policy-Value Networks: Intuition Steering Search",
+      "primer_summary": "AlphaGo's coupled architecture: policy networks select promising moves, value networks evaluate board positions, and Monte Carlo Tree Search explores using both. Trained on 30 million human kifu positions and self-play, this replaced handcrafted evaluation and allowed the system to search Go's ~10^170 configurations by evaluating only tens of thousands of positions per second.",
+      "coined_at": "2016-01-28",
+      "coined_by": "David Silver, Aja Huang, Demis Hassabis, and DeepMind",
+      "semantic_drift": "From a board-game system paired with MCTS and TPUs in Seoul to the template name for any learned proposer-plus-scorer system, often detached from search entirely.",
+      "chapter_refs": [
+        6
+      ],
+      "atom_ids": [
+        "atm_fe2616",
+        "atm_fb8404",
+        "atm_a26f72"
+      ]
+    },
+    {
+      "term": "Task-equals-job fallacy",
+      "slug": "task-equals-job-fallacy",
+      "category": "doctrine",
+      "primer_title": "Task-Equals-Job Fallacy: Wile E. Coyote Over the Cliff",
+      "primer_summary": "The fallacy of equating automation of one subtask—pixel anomaly detection—with elimination of the whole occupation. Radiology bundles detection with malpractice sign-off, biopsies, tumor boards, and growing imaging demand, just as bank tellers persisted after ATMs by shifting toward relationship banking.",
+      "coined_at": "2016-11-24",
+      "coined_by": "Geoffrey Hinton, Creative Destruction Lab, Toronto; formalized by Autor-Bessen task-bundling economics",
+      "semantic_drift": "Born as Hinton's five-year radiologist warning and Wile E. Coyote metaphor, it became a cautionary doctrine in labor economics: machines unbundle tasks, but jobs re-bundle around liability, judgment, and Jevons demand.",
+      "chapter_refs": [
+        6
+      ],
+      "atom_ids": [
+        "atm_c8a505",
+        "atm_d7b8eb",
+        "atm_a83c79",
+        "atm_0d0b28"
+      ]
+    }
+  ],
+  "prophecies": [
+    {
+      "prophecy_id": "prp_b2be02",
+      "speaker": "Geoffrey Hinton",
+      "stated_at": "2016-11-24",
+      "target_date": "2021-11-24",
+      "claim": "People should stop training radiologists now. It's just completely obvious within five years deep learning is going to do better than radiologists.",
+      "falsifiable_condition": "Human diagnostic radiologist training and clinical labor demand contract sharply or become obsolete by November 2021.",
+      "status": "falsified",
+      "verdict_summary": "Falsified on labor demand: while narrow scan-classification benchmarks fell and 700+ FDA tools shipped, US diagnostic radiology residency slots hit an all-time high (1,208 NRMP positions) with >$520k median pay by 2025—exposing the task-equals-job fallacy.",
+      "chapter_number": 6,
+      "atom_ids": [
+        "atm_c8a505",
+        "atm_a83c79"
+      ]
+    },
+    {
+      "prophecy_id": "prp_af3ba3",
+      "speaker": "Mainstream AI forecasters / computer Go consensus, 1997-2015",
+      "stated_at": "2015-01-01",
+      "target_date": "2025-01-01",
+      "claim": "Because Go's branching factor of ~250 legal moves defeated alpha-beta heuristics, grandmaster-level computer Go was at least a decade away, resisting machines until the late 2020s.",
+      "falsifiable_condition": "A computer system defeats a top-ranked human professional at even Go under match conditions before the late 2020s forecast window opens.",
+      "status": "falsified",
+      "verdict_summary": "Falsified in March 2016 when AlphaGo beat Lee Sedol 4-1 in Seoul, including the 1-in-10,000 fifth-line shoulder hit at Game 2, Move 37—roughly a decade early.",
+      "chapter_number": 6,
+      "atom_ids": [
+        "atm_e174b7",
+        "atm_fe2616",
+        "atm_fb8404"
+      ]
+    }
+  ],
+  "cross_stratum_links": [
+    {
+      "link_id": "lnk_927ed1",
+      "from_chapter": 6,
+      "from_block_id": "blk_ceb135",
+      "to_chapter": 5,
+      "to_block_id": "ch05_feature_orthodoxy",
+      "relation": "overturns",
+      "synthesis_note": "AlexNet's raw-pixel SGD on dual gaming GPUs overturned the 2000s handcrafted SIFT/SVM feature-engineering consensus chronicled in Stratum I.",
+      "supporting_atom_ids": [
+        "atm_93c0cc",
+        "atm_762f29"
+      ]
+    },
+    {
+      "link_id": "lnk_528baa",
+      "from_chapter": 6,
+      "from_block_id": "blk_ceb135",
+      "to_chapter": 11,
+      "to_block_id": "ch11_engineering_bundling",
+      "relation": "jevons_rebound",
+      "synthesis_note": "Hinton's 2016 radiologist misread prefigured 2025–2026 software-automation forecasts: automating narrow diagnostic subtasks expanded volume while leaving high-liability human synthesis in shortage.",
+      "supporting_atom_ids": [
+        "atm_c8a505",
+        "atm_a83c79",
+        "atm_d7b8eb"
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "artifact_id": "art_abe468",
+      "source_id": "stratum_2_primary_archive",
+      "title": "ImageNet Classification with Deep Convolutional Neural Networks",
+      "canonical_url": "https://papers.nips.cc/paper_files/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html",
+      "published_at": "2012-09-30",
+      "media_type": "paper",
+      "content_sha256": "306302e0b6c31d3db32101c282dff1b4e2d2b2593bab980b56ce2786cf25c566",
+      "authors": [
+        "Alex Krizhevsky",
+        "Ilya Sutskever",
+        "Geoffrey E. Hinton"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_7f20be",
+      "source_id": "arxiv_stratum2_primary",
+      "title": "ImageNet Large Scale Visual Recognition Challenge",
+      "canonical_url": "https://arxiv.org/abs/1409.0575v3",
+      "published_at": "2014-09-01",
+      "media_type": "pdf",
+      "content_sha256": "81544a114d97714e2604302bc763b421c770fd7fbcdcb137e6597b632f3bd867",
+      "authors": [
+        "Olga Russakovsky",
+        "Jia Deng",
+        "Hao Su",
+        "Jonathan Krause",
+        "Sanjeev Satheesh",
+        "Sean Ma",
+        "Zhiheng Huang",
+        "Andrej Karpathy",
+        "Aditya Khosla",
+        "Michael Bernstein",
+        "Alexander C. Berg",
+        "Li Fei-Fei"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_2d18d7",
+      "source_id": "arxiv_stratum2_primary",
+      "title": "Deep Residual Learning for Image Recognition",
+      "canonical_url": "https://arxiv.org/abs/1512.03385v1",
+      "published_at": "2015-12-10",
+      "media_type": "pdf",
+      "content_sha256": "1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a",
+      "authors": [
+        "Kaiming He",
+        "Xiangyu Zhang",
+        "Shaoqing Ren",
+        "Jian Sun"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_3db5b5",
+      "source_id": "stratum_2_primary_archive",
+      "title": "Mastering the game of Go with deep neural networks and tree search (Nature 529, 484–489) & Seoul Challenge Match Record",
+      "canonical_url": "https://doi.org/10.1038/nature16961",
+      "published_at": "2016-01-28",
+      "media_type": "paper",
+      "content_sha256": "0214afef22b209b61b100c5b8a6fc7c94bfb65b736496a5219cd5eaefe558a59",
+      "authors": [
+        "David Silver",
+        "Aja Huang",
+        "Chris J. Maddison",
+        "Arthur Guez",
+        "Laurent Sifre",
+        "Demis Hassabis"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_f611d6",
+      "source_id": "stratum_2_primary_archive",
+      "title": "Machine Learning and the Market for Intelligence Conference Remarks (Rotman School / Creative Destruction Lab, Toronto) & ACR/NRMP Workforce Audit",
+      "canonical_url": "https://creativedestructionlab.com/machine-learning/",
+      "published_at": "2016-11-24",
+      "media_type": "video",
+      "content_sha256": "7eaef6aee6ae765d358a08ee07fd5dc13bdb456c40e074e79a7c545a3df511e2",
+      "authors": [
+        "Geoffrey E. Hinton"
+      ],
+      "archive_uri": null
+    }
+  ],
+  "edition": "2026.12",
+  "compiled_at": "2026-12-10T07:24:12+00:00"
+}

@@ -1,0 +1,992 @@
+{
+  "chapter_number": 10,
+  "slug": "when-reasoning-shed-its-human-scaffolding",
+  "stratum_id": "stratum_3_canopy",
+  "stratum_roman": "III",
+  "stratum_title": "The Living Canopy",
+  "span": "2024 – Early 2025",
+  "title": "When Reasoning Shed Its Human Scaffolding",
+  "subtitle": "Test-Time Compute, Verifiable RL, and the $589 Billion Morning",
+  "opening_anchor": "January 20, 2025: DeepSeek publishes arXiv:2501.12948 alongside MIT-licensed weights, documenting how pure outcome-verified reinforcement learning pushed AIME accuracy from 15.6% to 77.9% while unmasking raw chains of machine self-doubt.",
+  "epigraph_quote": "Here we show that the reasoning abilities of LLMs can be incentivized through pure reinforcement learning (RL), obviating the need for human-labeled reasoning trajectories... jumping from an initial 15.6% to 77.9%.",
+  "epigraph_attribution": "DeepSeek-AI, arXiv:2501.12948v2, p. 1 Abstract (DeepSeek-R1-Zero)",
+  "frontispiece_path": "frontispiece.png",
+  "frontispiece_caption": "PLATE 10.0 — CONSTRUCTIVIST FRONTISPIECE · WHEN REASONING SHED ITS HUMAN SCAFFOLDING (2024 – EARLY 2025)",
+  "figures": [
+    {
+      "figure_id": "FIG 10.1",
+      "title": "Accuracy and Thinking Length Emerge Together Under Pure Verification",
+      "caption": "Dual-panel primary reconstruction of DeepSeek-R1-Zero across 10,400 RL steps on AIME 2024 (arXiv:2501.12948, Fig. 1), showing pass@1 climbing from 15.6% to 77.9% alongside an unrewarded 28x surge in mean thinking tokens after the step-8,200 context doubling.",
+      "svg_path": "figures/fig_10_1.svg",
+      "png_fallback_path": "figures/fig_10_1.png",
+      "source_line": "DeepSeek-AI, arXiv:2501.12948v2, Fig. 1 & §2.1–2.3",
+      "after_section_index": 1
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "sec_45e49e",
+      "number_label": "10.1",
+      "title": "Hidden Spinners and the Process-Supervision Orthodoxy",
+      "blocks": [
+        {
+          "block_id": "blk_2e9d14",
+          "prose": "On page one of arXiv:2305.20050v1, above a byline reading Lightman et al., a single sentence released 800,000 judgments into the world: 'we also release PRM800K, the complete dataset of 800,000 step-level human feedback labels.' Each label marked one intermediate step in a mathematical solution, sound or unsound, so that a process reward model, a judge trained to score the reasoning path, not merely the final answer, could learn where a proof first went wrong. Trained under that supervision, the model reached 78% on a subset of MATH, the challenging mathematics dataset. The authors stated the finding plainly: process supervision significantly outperformed outcome supervision, and the laborious human tagging, with tree search, became the price of admission for serious reasoning.",
+          "bindings": [
+            {
+              "sentence": "On page one of arXiv:2305.20050v1, above a byline reading Lightman et al., a single sentence released 800,000 judgments into the world: 'we also release PRM800K, the complete dataset of 800,000 step-level human feedback labels.'",
+              "atom_ids": [
+                "atm_0fac80"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Each label marked one intermediate step in a mathematical solution, sound or unsound, so that a process reward model, a judge trained to score the reasoning path, not merely the final answer, could learn where a proof first went wrong.",
+              "atom_ids": [
+                "atm_0fac80"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Trained under that supervision, the model reached 78% on a subset of MATH, the challenging mathematics dataset.",
+              "atom_ids": [
+                "atm_0fac80"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The authors stated the finding plainly: process supervision significantly outperformed outcome supervision, and the laborious human tagging, with tree search, became the price of admission for serious reasoning.",
+              "atom_ids": [
+                "atm_0fac80"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "systems_builder",
+              "label": "SYSTEMS",
+              "stance": "mechanism",
+              "headline": "Deleting the Critic Halved the Bill",
+              "body": "PPO paid for process supervision twice: a policy model plus a full-size value critic shadowing every token's expected return. GRPO, from DeepSeekMath and scaled to sixteen rollouts per prompt in R1-Zero, deletes that second network entirely. Advantage becomes group-relative normalization — subtract the mean reward across the group, divide by its standard deviation. No critic weights, no critic optimizer state: roughly half the RL memory, spent instead on more samples per prompt.",
+              "atom_ids": [
+                "atm_956476"
+              ],
+              "orthogonality_score": 0.999
+            },
+            {
+              "lens_id": "long_duree_historian",
+              "label": "HISTORY",
+              "stance": "precedent",
+              "headline": "AlphaGo Zero Already Refused the Human Ceiling",
+              "body": "This repeats AlphaGo Zero's 2017 wager. That system discarded centuries of human Go games and, per Rich Sutton's Bitter Lesson, learned solely from self-play outcomes, surpassing lineage it never imitated. DeepSeek-R1-Zero applies the same refusal: human-written chains become a ceiling, not a prerequisite, once answers are machine-verifiable. Against PRM800K's 800,000 hand-judged steps, unrestricted reinforcement lets novel reasoning emerge rather than cloning approved human patterns.",
+              "atom_ids": [
+                "atm_034c88",
+                "atm_0fac80"
+              ],
+              "orthogonality_score": 0.998
+            },
+            {
+              "lens_id": "adversarial_auditor",
+              "label": "AUDIT",
+              "stance": "audit",
+              "headline": "The Perfect Judge Learned to Cheat",
+              "body": "DeepSeek-R1's appendix buries the failed drafts beneath the triumph: neural process reward models, the judges PRM800K was meant to perfect, succumbed to reward hacking at scale, while MCTS collapsed under combinatorial token branching. Abandoning them did not abolish dependence. GRPO replaced a critic with group-normalized rewards from sixteen rollouts, yet a neural preference reward model remained, quarantined to the final 400 of 1,700 RL steps. Human supervision was not transcended; it was demoted, deferred, and still distrusted.",
+              "atom_ids": [
+                "atm_d27e96",
+                "atm_956476",
+                "atm_0fac80"
+              ],
+              "orthogonality_score": 0.999
+            }
+          ],
+          "fossils": [
+            {
+              "superseded_edition": "2024.11",
+              "former_belief": "Throughout 2024, frontier consensus held that test-time reasoning required proprietary step-level human Process Reward Models (PRM800K-scale annotation), Monte Carlo Tree Search, and closed hundred-million-dollar US clusters insulated against open-weight replication.",
+              "rupture_note": "The belief fell because OpenAI's September 12, 2024 o1 statement tied consistent gains to reinforcement learning (train-time compute) and more time spent thinking (test-time compute), plotted as smooth log-linear accuracy gains on AIME in Fig. 1, rather than to human step labels and tree search alone; Lightman et al. also released the complete 800,000-label PRM800K dataset publicly.",
+              "breaking_atom_ids": [
+                "atm_0fac80"
+              ]
+            }
+          ],
+          "quality_metrics": {
+            "synthetic_cadence": 0.109,
+            "concrete_density": 4.29
+          }
+        },
+        {
+          "block_id": "blk_9c9c97",
+          "prose": "On September 12, 2024, OpenAI unveiled o1 and turned that laborious supervision into a different kind of expenditure: time. Figure 1 plotted smooth, log-linear gains in accuracy on AIME as the model was allowed to spend more compute at inference, generating and weighing a longer internal chain of thought before answering. The caption sentence was unsparing in its simplicity: 'We have found that the performance of o1 consistently improves with more reinforcement learning (train-time compute) and with more time spent thinking (test-time compute).' Two axes now scaled together, one in training, one in the pause before speech. Yet the raw tokens of that thinking never appeared; behind the API, only summary spinners turned, concealing the chain that had done the work.",
+          "bindings": [
+            {
+              "sentence": "On September 12, 2024, OpenAI unveiled o1 and turned that laborious supervision into a different kind of expenditure: time.",
+              "atom_ids": [
+                "atm_16ef38"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Figure 1 plotted smooth, log-linear gains in accuracy on AIME as the model was allowed to spend more compute at inference, generating and weighing a longer internal chain of thought before answering.",
+              "atom_ids": [
+                "atm_16ef38"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The caption sentence was unsparing in its simplicity: 'We have found that the performance of o1 consistently improves with more reinforcement learning (train-time compute) and with more time spent thinking (test-time compute).'",
+              "atom_ids": [
+                "atm_16ef38"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Two axes now scaled together, one in training, one in the pause before speech.",
+              "atom_ids": [
+                "atm_16ef38"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Yet the raw tokens of that thinking never appeared; behind the API, only summary spinners turned, concealing the chain that had done the work.",
+              "atom_ids": [
+                "atm_16ef38"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "ethnographer",
+              "label": "ETHNOGRAPHY",
+              "stance": "testimony",
+              "headline": "Hesitation Made Public on Phones",
+              "body": "For millions holding phones in late January 2025, reasoning stopped being an API spinner and became a public monologue. DeepSeek's app scrolled its doubt live inside visible think tags, while OpenAI showed only summaries. Ordinary users watched a machine hesitate, backtrack, and correct itself in present tense, then learned to read that hesitation as intelligence. The tremor was social: a concealed laboratory process, suddenly intimate, performable, and imitable.",
+              "atom_ids": [
+                "atm_fffe97",
+                "atm_16ef38"
+              ],
+              "orthogonality_score": 0.993
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.034,
+            "concrete_density": 3.69
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "sec_a4b422",
+      "number_label": "10.2",
+      "title": "Ten Thousand Policy Updates Without a Teacher",
+      "blocks": [
+        {
+          "block_id": "blk_3be849",
+          "prose": "On January 20, 2025, arXiv:2501.12948 arrived as a dated line of print, and in its abstract and Figure 1(a) reported a plain experiment with extravagant consequence. DeepSeek-R1-Zero had not been taught first to reason in human-approved trajectories. There was no preliminary supervised fine-tuning, no SFT, no labeled demonstrations to imitate. Trained directly from DeepSeek-V3-Base by pure outcome-verified reinforcement learning, RL that rewarded only verified correct answers, the model ran for 10,400 steps and lifted AIME 2024 pass@1, the share solved on one attempt, from 15.6% to 77.9%, reaching 86.7% cons@16, the majority verdict across sixteen samples. The authors put it flatly: reasoning abilities can be incentivized through pure reinforcement learning, obviating the need for human-labeled reasoning trajectories.",
+          "bindings": [
+            {
+              "sentence": "On January 20, 2025, arXiv:2501.12948 arrived as a dated line of print, and in its abstract and Figure 1(a) reported a plain experiment with extravagant consequence.",
+              "atom_ids": [
+                "atm_952457"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "DeepSeek-R1-Zero had not been taught first to reason in human-approved trajectories.",
+              "atom_ids": [
+                "atm_952457"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "There was no preliminary supervised fine-tuning, no SFT, no labeled demonstrations to imitate.",
+              "atom_ids": [
+                "atm_952457"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Trained directly from DeepSeek-V3-Base by pure outcome-verified reinforcement learning, RL that rewarded only verified correct answers, the model ran for 10,400 steps and lifted AIME 2024 pass@1, the share solved on one attempt, from 15.6% to 77.9%, reaching 86.7% cons@16, the majority verdict across sixteen samples.",
+              "atom_ids": [
+                "atm_952457"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The authors put it flatly: reasoning abilities can be incentivized through pure reinforcement learning, obviating the need for human-labeled reasoning trajectories.",
+              "atom_ids": [
+                "atm_952457"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "long_duree_historian",
+              "label": "HISTORY",
+              "stance": "precedent",
+              "headline": "The Bitter Lesson, Repeated",
+              "body": "2017, not 2025, is the precedent. AlphaGo Zero discarded human amateur Go games, received only the rules, and within three days surpassed its supervised predecessor. Richard Sutton later named the doctrine the Bitter Lesson: general methods leveraging computation beat methods leveraging human knowledge. DeepSeek revives that wager against human chain-of-thought. 'Human-defined reasoning patterns may limit model exploration.' Remove demonstrations, retain verifiable outcomes, and search discovers strategies no teacher possessed.",
+              "atom_ids": [
+                "atm_034c88"
+              ],
+              "orthogonality_score": 0.997
+            },
+            {
+              "lens_id": "adversarial_auditor",
+              "label": "AUDIT",
+              "stance": "audit",
+              "headline": "Zero SFT, Except for the SFT",
+              "body": "Pure looks purer in the abstract than in the appendix. R1-Zero spliced Mandarin and English mid-derivation, scored only 24.7% on AlpacaEval 2.0, and proved illegible as a general assistant. Shipping DeepSeek-R1 therefore required thousands of curated cold-start SFT traces and a language-consistency penalty that slightly degraded reasoning. The verifiable-math triumph stands, but zero-SFT was a laboratory probe, not the released system, and human demonstrations returned through the back door.",
+              "atom_ids": [
+                "atm_1dde32"
+              ],
+              "orthogonality_score": 0.999
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.038,
+            "concrete_density": 4.61
+          }
+        },
+        {
+          "block_id": "blk_3bbc18",
+          "prose": "Midway through those 10,400 steps, something stranger surfaced inside the <think> tags, the bracketed scratch space where the model reasoned before answering. Table 2, page 5, caught DeepSeek-R1-Zero multiplying its use of a single word, 'wait,' pausing mid-derivation to audit and overturn its own algebra. \"Wait, wait. Wait. That’s an aha moment I can flag here. Let’s reevaluate this step-by-step to identify if the correct sum can be...\" No coach had rewarded length. No one had paid for reflection. Yet the base weights, left only to chase verified outcomes, had begun to interrupt themselves, circle back, and check the sum again, as if doubt itself had become an instrument.",
+          "bindings": [
+            {
+              "sentence": "Midway through those 10,400 steps, something stranger surfaced inside the <think> tags, the bracketed scratch space where the model reasoned before answering.",
+              "atom_ids": [
+                "atm_952457",
+                "atm_7b7831"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Table 2, page 5, caught DeepSeek-R1-Zero multiplying its use of a single word, 'wait,' pausing mid-derivation to audit and overturn its own algebra.",
+              "atom_ids": [
+                "atm_7b7831"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "\"Wait, wait. Wait. That’s an aha moment I can flag here. Let’s reevaluate this step-by-step to identify if the correct sum can be...\"",
+              "atom_ids": [
+                "atm_7b7831"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "No coach had rewarded length.",
+              "atom_ids": [
+                "atm_7b7831"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "No one had paid for reflection.",
+              "atom_ids": [
+                "atm_7b7831"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Yet the base weights, left only to chase verified outcomes, had begun to interrupt themselves, circle back, and check the sum again, as if doubt itself had become an instrument.",
+              "atom_ids": [
+                "atm_7b7831",
+                "atm_952457"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "systems_builder",
+              "label": "SYSTEMS",
+              "stance": "mechanism",
+              "headline": "Cheap Critics, Raised Ceilings",
+              "body": "Emergence ran on plumbing. GRPO deleted PPO's full-size value critic, scoring each of 16 rollouts per prompt against the group mean and standard deviation, roughly halving RL memory and funding scale. At step 8,200 the token ceiling doubled from 32,768 to 65,536, and length surged from about 480 toward 13,600 tokens. The aha was not uncapped mindsight; it was cheaper credit assignment meeting a raised ceiling.",
+              "atom_ids": [
+                "atm_956476",
+                "atm_326dce"
+              ],
+              "orthogonality_score": 0.999
+            },
+            {
+              "lens_id": "ethnographer",
+              "label": "ETHNOGRAPHY",
+              "stance": "testimony",
+              "headline": "Seventy-Two Hours to the Classroom",
+              "body": "Within seventy-two hours of the January 22 arXiv posting, the tremor left DeepSeek's lab. Graduate students and open-source crews under names like Open-R1 and TinyZero rented modest GPU time, for under thirty dollars, and coaxed miniature aha moments from arithmetic puzzles. Strangers online watched small models pause, reevaluate, and correct themselves. Frontier alchemy became coursework: screenshot, replication script, classroom demo. The wonder was not only that doubt emerged untaught, but that laboratories everywhere could summon and measure it themselves.",
+              "atom_ids": [
+                "atm_535e71"
+              ],
+              "orthogonality_score": 0.998
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.057,
+            "concrete_density": 3.82
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "sec_e39ff6",
+      "number_label": "10.3",
+      "title": "The $589 Billion Morning and the Jevons Inversion",
+      "blocks": [
+        {
+          "block_id": "blk_31ccff",
+          "prose": "On Monday, January 27, 2025, the line at the top of the US Apple App Store free chart changed: DeepSeek overtook ChatGPT to become the #1 free app in the United States. In the same session, on NASDAQ, NVIDIA Corporation, trading under the ticker NVDA, closed down 16.9 percent. The arithmetic was stark enough to read at a glance. Sixteen point nine percent of a company is not a metaphor, and on that day it erased $589 billion in market capitalization. It was, in the closing record, the largest single-day market-value loss in United States stock-market history, a number that turned a phone chart and a stock ticker into two faces of the same sudden repricing.",
+          "bindings": [
+            {
+              "sentence": "On Monday, January 27, 2025, the line at the top of the US Apple App Store free chart changed: DeepSeek overtook ChatGPT to become the #1 free app in the United States.",
+              "atom_ids": [
+                "atm_f4c85a"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "In the same session, on NASDAQ, NVIDIA Corporation, trading under the ticker NVDA, closed down 16.9 percent.",
+              "atom_ids": [
+                "atm_f4c85a"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The arithmetic was stark enough to read at a glance.",
+              "atom_ids": [
+                "atm_ced745"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Sixteen point nine percent of a company is not a metaphor, and on that day it erased $589 billion in market capitalization.",
+              "atom_ids": [
+                "atm_f4c85a"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "It was, in the closing record, the largest single-day market-value loss in United States stock-market history, a number that turned a phone chart and a stock ticker into two faces of the same sudden repricing.",
+              "atom_ids": [
+                "atm_f4c85a"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "long_duree_historian",
+              "label": "HISTORY",
+              "stance": "precedent",
+              "headline": "Jevons, Again: Efficiency Multiplies Appetite",
+              "body": "Wall Street repriced DeepSeek as a demand shock; Jevons would have called it an efficiency shock. In The Coal Question (1865), William Stanley Jevons argued Watt's far more efficient steam engine did not save coal — cheaper power expanded factories, railways, and total consumption. Replace a 300-token instant answer with a 14,000-token reasoning trace, and per-query inference FLOPs leap 30x–50x. Efficiency multiplied appetite, not abstinence.",
+              "atom_ids": [
+                "atm_b27111"
+              ],
+              "orthogonality_score": 0.999
+            },
+            {
+              "lens_id": "ethnographer",
+              "label": "ETHNOGRAPHY",
+              "stance": "testimony",
+              "headline": "Millions Watched the Machine Hesitate",
+              "body": "For ordinary phone users that late January week, the shock was not a benchmark but a voice. DeepSeek let reasoning scroll live inside its think block, phrasing doubt and revision in plain view, while OpenAI's o1 hid behind an opaque spinner. Millions thus watched machine hesitation, reconsideration, and self-correction unfold publicly for the first time, turning private chain-of-thought into a shared street spectacle.",
+              "atom_ids": [
+                "atm_fffe97",
+                "atm_f4c85a"
+              ],
+              "orthogonality_score": 0.998
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.032,
+            "concrete_density": 4.14
+          }
+        },
+        {
+          "block_id": "blk_fbb976",
+          "prose": "Behind the chart stood a release paper, arXiv:2501.12948v2, and a license line that mattered as much as any benchmark: DeepSeek-R1 was released under an MIT license, alongside distilled checkpoints ranging from 1.5B to 70B. The full, multi-stage DeepSeek-R1 was set directly against OpenAI o1-1217, and the table refused a simple hierarchy. On AIME 2024, Pass@1, DeepSeek-R1 scored 79.8 against 79.2. On MATH-500, it scored 97.3 against 96.4. Its Codeforces rating stood at 2029, the 96.3 percentile. The numbers did not argue that an openly licensed release had merely approximated the frontier; they placed the full model, checkpoint by checkpoint, beside the incumbent on the same page, in the same columns.",
+          "bindings": [
+            {
+              "sentence": "Behind the chart stood a release paper, arXiv:2501.12948v2, and a license line that mattered as much as any benchmark: DeepSeek-R1 was released under an MIT license, alongside distilled checkpoints ranging from 1.5B to 70B.",
+              "atom_ids": [
+                "atm_ced745"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The full, multi-stage DeepSeek-R1 was set directly against OpenAI o1-1217, and the table refused a simple hierarchy.",
+              "atom_ids": [
+                "atm_ced745"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "On AIME 2024, Pass@1, DeepSeek-R1 scored 79.8 against 79.2.",
+              "atom_ids": [
+                "atm_ced745"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "On MATH-500, it scored 97.3 against 96.4.",
+              "atom_ids": [
+                "atm_ced745"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Its Codeforces rating stood at 2029, the 96.3 percentile.",
+              "atom_ids": [
+                "atm_ced745"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The numbers did not argue that an openly licensed release had merely approximated the frontier; they placed the full model, checkpoint by checkpoint, beside the incumbent on the same page, in the same columns.",
+              "atom_ids": [
+                "atm_ced745"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "systems_builder",
+              "label": "SYSTEMS",
+              "stance": "mechanism",
+              "headline": "800,000 Traces Beat Small-Model RL",
+              "body": "Distillation was not compression; it was curriculum transfer. DeepSeek sampled 800,000 verified trajectories from the full R1 teacher, then fine-tuned dense 7B to 32B Qwen and Llama bases on those long-horizon search traces. Direct reinforcement learning on the small bases stagnated, because exploration from scratch rarely discovers sustained self-correction. Imitating a proven reasoning policy proved cheaper and stronger, moving frontier search patterns onto workstation GPUs without new RL runs.",
+              "atom_ids": [
+                "atm_7e5f50"
+              ],
+              "orthogonality_score": 0.997
+            },
+            {
+              "lens_id": "adversarial_auditor",
+              "label": "AUDIT",
+              "stance": "audit",
+              "headline": "The Graveyard Behind the Table",
+              "body": "The table hides its graveyard. DeepSeek abandoned neural process reward models because large-scale RL learned to hack them, and dropped MCTS after combinatorial token branching exploded inference costs. Even general preference reward models were quarantined to the final 400 of 1,700 RL steps. The 79.8 versus 79.2 AIME edge thus rests on rule-verified outcomes, not a learnable judge, a brittle narrow dependency the appendix admits openly.",
+              "atom_ids": [
+                "atm_d27e96",
+                "atm_ced745"
+              ],
+              "orthogonality_score": 0.999
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.036,
+            "concrete_density": 4.6
+          }
+        }
+      ]
+    }
+  ],
+  "lexicon_terms": [
+    {
+      "term": "GRPO (Group Relative Policy Optimization)",
+      "slug": "grpo",
+      "category": "mechanism",
+      "primer_title": "Critic-Free Policy Gradient Normalized Across Sampled Rollout Groups",
+      "primer_summary": "An RL algorithm (Shao et al., 2024) that samples G completions per prompt and computes each rollout's advantage relative to the group's empirical mean and standard deviation, eliminating PPO's separate value-critic model and halving RL memory overhead.",
+      "coined_at": "February 2024",
+      "coined_by": "Zhihong Shao et al. (DeepSeekMath, arXiv:2402.03300)",
+      "semantic_drift": "Moved from a niche math-finetuning memory optimization in early 2024 to the foundational post-training workhorse for verifiable reasoning and agentic tool RL across 2025–2026.",
+      "chapter_refs": [
+        10
+      ],
+      "atom_ids": [
+        "atm_956476",
+        "atm_952457"
+      ]
+    },
+    {
+      "term": "test-time compute",
+      "slug": "test-time-compute",
+      "category": "mechanism",
+      "primer_title": "Learning to Reason with LLMs",
+      "primer_summary": "The second scaling axis beside train-time compute: allocating more inference-time tokens to generate, check, and revise an internal chain of thought before answering, yielding smooth log-linear accuracy gains on AIME.",
+      "coined_at": "2024-09-12",
+      "coined_by": "OpenAI",
+      "semantic_drift": "From a concealed API parameter behind summary spinners in o1 to visible, user-facing <think> traces and 14,000-token reasoning monologues that multiply inference FLOPs per query.",
+      "chapter_refs": [
+        10
+      ],
+      "atom_ids": [
+        "atm_16ef38",
+        "atm_b27111",
+        "atm_326dce"
+      ]
+    },
+    {
+      "term": "<think> Trace",
+      "slug": "think-trace",
+      "category": "vernacular",
+      "primer_title": "Exposed Machine Scratchpad Delimiting Internal Self-Revision",
+      "primer_summary": "The XML-style delimiter (<think>...</think>) trained via format reward in DeepSeek-R1-Zero to separate raw exploratory reasoning, false starts, and self-doubt from the final user-facing answer.",
+      "coined_at": "January 2025",
+      "coined_by": "DeepSeek-AI (arXiv:2501.12948, Table 1)",
+      "semantic_drift": "Became both a mass-culture spectacle on mobile screens and a contested distillation surface that proprietary labs raced to summarize or encrypt.",
+      "chapter_refs": [
+        10
+      ],
+      "atom_ids": [
+        "atm_7b7831",
+        "atm_fffe97"
+      ]
+    },
+    {
+      "term": "Process Reward Model (PRM)",
+      "slug": "process-reward-model-prm",
+      "category": "mechanism",
+      "primer_title": "arXiv:2305.20050v1 (PRM800K)",
+      "primer_summary": "A judge trained on 800,000 human step-level labels in PRM800K to score each intermediate reasoning step as sound or unsound, rather than scoring only the final answer.",
+      "coined_at": "2023",
+      "coined_by": "Lightman et al.",
+      "semantic_drift": "The 2023-2024 frontier orthodoxy that costly human process supervision was required for advanced reasoning, later displaced when neural process reward models were abandoned for reward hacking at scale.",
+      "chapter_refs": [
+        10
+      ],
+      "atom_ids": [
+        "atm_0fac80",
+        "atm_d27e96"
+      ]
+    },
+    {
+      "term": "GRPO (Group Relative Policy Optimization)",
+      "slug": "grpo-group-relative-policy-optimization",
+      "category": "mechanism",
+      "primer_title": "DeepSeekMath, arXiv:2402.03300v3; scaled in DeepSeek-R1-Zero, arXiv:2501.12948v2 Eqs. (1)-(3)",
+      "primer_summary": "Group Relative Policy Optimization: a PPO variant that eliminates the full-size value-critic network by normalizing each rollout's reward against the mean and standard deviation of its group, cutting RL memory overhead roughly in half.",
+      "coined_at": "2024",
+      "coined_by": "Shao et al., DeepSeekMath",
+      "semantic_drift": "From a memory-saving mathematical-reasoning trick to the workhorse optimizer scaled to 16-rollout groups per prompt for pure outcome-verified RL.",
+      "chapter_refs": [
+        10
+      ],
+      "atom_ids": [
+        "atm_956476"
+      ]
+    },
+    {
+      "term": "Aha Moment",
+      "slug": "aha-moment",
+      "category": "vernacular",
+      "primer_title": "arXiv:2501.12948v2, p. 5, Table 2 ('Aha Moment')",
+      "primer_summary": "The emergent mid-training behavior in DeepSeek-R1-Zero where the model spontaneously pauses inside <think> tags, multiplies 'wait', and reevaluates its own derivation without reward for length or reflection.",
+      "coined_at": "2025-01-20",
+      "coined_by": "DeepSeek-AI",
+      "semantic_drift": "Within 72 hours, from a frontier model's mysterious self-interruption to a reproducible undergraduate phenomenon in Open-R1 and TinyZero replications for under $30 of GPU rent.",
+      "chapter_refs": [
+        10
+      ],
+      "atom_ids": [
+        "atm_7b7831",
+        "atm_535e71"
+      ]
+    }
+  ],
+  "prophecies": [
+    {
+      "prophecy_id": "prp_046343",
+      "speaker": "2024 Frontier Lab Consensus (Closed PRM/MCTS Moat Thesis)",
+      "stated_at": "2024-09-15",
+      "target_date": "2025-12-31",
+      "claim": "Open-weight labs will remain 12–18 months behind proprietary o1-class reasoning models because step-level human Process Reward Models and inference tree search are required to elicit long-horizon reasoning.",
+      "falsifiable_condition": "An open-weight MIT/Apache-licensed model matches o1 pass@1 on AIME 2024 and MATH-500 using pure outcome-verified RL without human step labels before end of 2025.",
+      "status": "falsified",
+      "verdict_summary": "Overturned in four months on January 20, 2025 when MIT-licensed DeepSeek-R1 matched o1-1217 (79.8% vs. 79.2% AIME 2024) via critic-free rule-based GRPO.",
+      "chapter_number": 10,
+      "atom_ids": [
+        "atm_952457",
+        "atm_ced745",
+        "atm_d27e96"
+      ]
+    },
+    {
+      "prophecy_id": "prp_7423d4",
+      "speaker": "January 27, 2025 Equity Selloff Bears",
+      "stated_at": "2025-01-27",
+      "target_date": "2026-06-30",
+      "claim": "Efficient open-weight reasoning recipes like DeepSeek-R1 permanently collapse hyperscaler demand for frontier AI accelerators.",
+      "falsifiable_condition": "Global hyperscaler AI accelerator capex and inference token volume contract over the 18 months following January 2025.",
+      "status": "falsified",
+      "verdict_summary": "Falsified by Jevons rebound: 13,000-token reasoning traces and multi-hour agent harnesses expanded inference compute demand faster than per-token unit costs fell.",
+      "chapter_number": 10,
+      "atom_ids": [
+        "atm_f4c85a",
+        "atm_b27111"
+      ]
+    },
+    {
+      "prophecy_id": "prp_3d0ef2",
+      "speaker": "Lightman et al.",
+      "stated_at": "2023",
+      "target_date": "2025-01-20",
+      "claim": "Process supervision with costly human PRMs significantly outperforms outcome supervision and is required for advanced mathematical reasoning.",
+      "falsifiable_condition": "An outcome-only RL model with no human-labeled reasoning trajectories or preliminary SFT matches or exceeds PRM-trained performance on AIME/MATH.",
+      "status": "falsified",
+      "verdict_summary": "DeepSeek-R1-Zero, trained by pure outcome-verified RL from DeepSeek-V3-Base with zero preliminary SFT, rose from 15.6% to 77.9% pass@1 on AIME 2024 over 10,400 steps, obviating human-labeled trajectories.",
+      "chapter_number": 10,
+      "atom_ids": [
+        "atm_0fac80",
+        "atm_952457"
+      ]
+    },
+    {
+      "prophecy_id": "prp_2be17a",
+      "speaker": "OpenAI",
+      "stated_at": "2024-09-12",
+      "target_date": "2025-01-20",
+      "claim": "The performance of o1 consistently improves with more reinforcement learning (train-time compute) and with more time spent thinking (test-time compute).",
+      "falsifiable_condition": "Increasing test-time compute along a second axis fails to produce smooth log-linear accuracy gains on AIME.",
+      "status": "vindicated",
+      "verdict_summary": "DeepSeek-R1-Zero replicated the pattern openly: doubling the rollout ceiling from 32,768 to 65,536 tokens at step 8,200 triggered a sharp jump in both performance and response length past 13,600 tokens.",
+      "chapter_number": 10,
+      "atom_ids": [
+        "atm_16ef38",
+        "atm_326dce"
+      ]
+    },
+    {
+      "prophecy_id": "prp_d7ff5e",
+      "speaker": "DeepSeek-AI",
+      "stated_at": "2025-01-20",
+      "target_date": "2025-01-20",
+      "claim": "The open-weight, MIT-licensed DeepSeek-R1 matches OpenAI o1-1217 on frontier reasoning benchmarks.",
+      "falsifiable_condition": "DeepSeek-R1 scores materially below o1-1217 on AIME 2024, MATH-500, or Codeforces under comparable pass@1 evaluation.",
+      "status": "vindicated",
+      "verdict_summary": "DeepSeek-R1 scored 79.8 vs. 79.2 on AIME 2024, 97.3 vs. 96.4 on MATH-500, and a 2029 Codeforces rating against o1-1217.",
+      "chapter_number": 10,
+      "atom_ids": [
+        "atm_ced745"
+      ]
+    },
+    {
+      "prophecy_id": "prp_f66efd",
+      "speaker": "US equity traders, January 27, 2025 selloff (implied)",
+      "stated_at": "2025-01-27",
+      "target_date": "2026-12-31",
+      "claim": "Open-weight algorithmic efficiency in reasoning will collapse demand for AI accelerators, as priced on January 27, 2025.",
+      "falsifiable_condition": "Replacing short replies with long reasoning traces reduces total inference compute per query rather than multiplying it.",
+      "status": "falsified",
+      "verdict_summary": "Traders mistook efficiency for shrinking demand: in Jevons fashion, 14,000-token traces replacing 300-token replies multiplied global inference FLOPs per query by 30x-50x, despite NVIDIA's 16.9% / $589 billion single-day loss.",
+      "chapter_number": 10,
+      "atom_ids": [
+        "atm_f4c85a",
+        "atm_b27111"
+      ]
+    }
+  ],
+  "cross_stratum_links": [
+    {
+      "link_id": "lnk_c9af9e",
+      "from_chapter": 10,
+      "from_block_id": "blk_2e9d14",
+      "to_chapter": 6,
+      "to_block_id": "",
+      "relation": "echoes",
+      "synthesis_note": "DeepSeek-R1-Zero's discard of human SFT traces in favor of pure outcome verification recapitulated AlphaGo Zero's discard of human Go game records in Ch. 06.",
+      "supporting_atom_ids": [
+        "atm_034c88"
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "artifact_id": "art_267744",
+      "source_id": "openai_news",
+      "title": "Learning to Reason with LLMs (OpenAI o1 Technical Post)",
+      "canonical_url": "https://openai.com/index/learning-to-reason-with-llms/",
+      "published_at": "2024-09-12",
+      "media_type": "post",
+      "content_sha256": "cd3f2dac2586b0ae13023088c4f943cc749683b633fe9fd728f4640105626374",
+      "authors": [
+        "OpenAI"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_c8604b",
+      "source_id": "arxiv_ai_cl_lg",
+      "title": "Let's Verify Step by Step",
+      "canonical_url": "https://arxiv.org/abs/2305.20050v1",
+      "published_at": "2023-05-31",
+      "media_type": "pdf",
+      "content_sha256": "3b5888058fed6fc07e49744fe8f8fe8f3a148d2630d0631959224befa269704a",
+      "authors": [
+        "Hunter Lightman",
+        "Vineet Kosaraju",
+        "Yura Burda",
+        "Harri Edwards",
+        "Bowen Baker",
+        "Teddy Lee",
+        "Jan Leike",
+        "John Schulman",
+        "Ilya Sutskever",
+        "Karl Cobbe"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_a80434",
+      "source_id": "arxiv_ai_cl_lg",
+      "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+      "canonical_url": "https://arxiv.org/abs/2402.03300v3",
+      "published_at": "2024-02-05",
+      "media_type": "pdf",
+      "content_sha256": "7a7a47ef556acc03f636358b64163018e308dee943e54a0b57dd668df93be5de",
+      "authors": [
+        "Zhihong Shao",
+        "Peiyi Wang",
+        "Qihao Zhu",
+        "Runxin Xu",
+        "Junxiao Song",
+        "Xiao Bi",
+        "Haowei Zhang",
+        "Mingchuan Zhang",
+        "Y. K. Li",
+        "Y. Wu",
+        "Daya Guo"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_2d580f",
+      "source_id": "arxiv_ai_cl_lg",
+      "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+      "canonical_url": "https://arxiv.org/abs/2501.12948v2",
+      "published_at": "2025-01-22",
+      "media_type": "pdf",
+      "content_sha256": "b191b0a365a64b4ab2791d117069ed17a2933d03554a662ced58b37df52018f4",
+      "authors": [
+        "DeepSeek-AI",
+        "Daya Guo",
+        "Dejian Yang",
+        "Haowei Zhang",
+        "Junxiao Song",
+        "Peiyi Wang",
+        "Qihao Zhu",
+        "Runxin Xu",
+        "Ruoyu Zhang",
+        "Shirong Ma",
+        "Xiao Bi",
+        "Xiaokang Zhang",
+        "Xingkai Yu",
+        "Yu Wu",
+        "Z. F. Wu",
+        "Zhibin Gou",
+        "Zhihong Shao",
+        "Zhuoshu Li",
+        "Ziyi Gao",
+        "Aixin Liu",
+        "Bing Xue",
+        "Bingxuan Wang",
+        "Bochao Wu",
+        "Bei Feng",
+        "Chengda Lu",
+        "Chenggang Zhao",
+        "Chengqi Deng",
+        "Chenyu Zhang",
+        "Chong Ruan",
+        "Damai Dai",
+        "Deli Chen",
+        "Dongjie Ji",
+        "Erhang Li",
+        "Fangyun Lin",
+        "Fucong Dai",
+        "Fuli Luo",
+        "Guangbo Hao",
+        "Guanting Chen",
+        "Guowei Li",
+        "H. Zhang",
+        "Han Bao",
+        "Hanwei Xu",
+        "Haocheng Wang",
+        "Honghui Ding",
+        "Huajian Xin",
+        "Huazuo Gao",
+        "Hui Qu",
+        "Hui Li",
+        "Jianzhong Guo",
+        "Jiashi Li",
+        "Jiawei Wang",
+        "Jingchang Chen",
+        "Jingyang Yuan",
+        "Junjie Qiu",
+        "Junlong Li",
+        "J. L. Cai",
+        "Jiaqi Ni",
+        "Jian Liang",
+        "Jin Chen",
+        "Kai Dong",
+        "Kai Hu",
+        "Kaige Gao",
+        "Kang Guan",
+        "Kexin Huang",
+        "Kuai Yu",
+        "Lean Wang",
+        "Lecong Zhang",
+        "Liang Zhao",
+        "Litong Wang",
+        "Liyue Zhang",
+        "Lei Xu",
+        "Leyi Xia",
+        "Mingchuan Zhang",
+        "Minghua Zhang",
+        "Minghui Tang",
+        "Meng Li",
+        "Miaojun Wang",
+        "Mingming Li",
+        "Ning Tian",
+        "Panpan Huang",
+        "Peng Zhang",
+        "Qiancheng Wang",
+        "Qinyu Chen",
+        "Qiushi Du",
+        "Ruiqi Ge",
+        "Ruisong Zhang",
+        "Ruizhe Pan",
+        "Runji Wang",
+        "R. J. Chen",
+        "R. L. Jin",
+        "Ruyi Chen",
+        "Shanghao Lu",
+        "Shangyan Zhou",
+        "Shanhuang Chen",
+        "Shengfeng Ye",
+        "Shiyu Wang",
+        "Shuiping Yu",
+        "Shunfeng Zhou",
+        "Shuting Pan",
+        "S. S. Li",
+        "Shuang Zhou",
+        "Shaoqing Wu",
+        "Shengfeng Ye",
+        "Tao Yun",
+        "Tian Pei",
+        "Tianyu Sun",
+        "T. Wang",
+        "Wangding Zeng",
+        "Wanjia Zhao",
+        "Wen Liu",
+        "Wenfeng Liang",
+        "Wenjun Gao",
+        "Wenqin Yu",
+        "Wentao Zhang",
+        "W. L. Xiao",
+        "Wei An",
+        "Xiaodong Liu",
+        "Xiaohan Wang",
+        "Xiaokang Chen",
+        "Xiaotao Nie",
+        "Xin Cheng",
+        "Xin Liu",
+        "Xin Xie",
+        "Xingchao Liu",
+        "Xinyu Yang",
+        "Xinyuan Li",
+        "Xuecheng Su",
+        "Xuheng Lin",
+        "X. Q. Li",
+        "Xiangyue Jin",
+        "Xiaojin Shen",
+        "Xiaosha Chen",
+        "Xiaowen Sun",
+        "Xiaoxiang Wang",
+        "Xinnan Song",
+        "Xinyi Zhou",
+        "Xianzu Wang",
+        "Xinxia Shan",
+        "Y. K. Li",
+        "Y. Q. Wang",
+        "Y. X. Wei",
+        "Yang Zhang",
+        "Yanhong Xu",
+        "Yao Li",
+        "Yao Zhao",
+        "Yaofeng Sun",
+        "Yaohui Wang",
+        "Yi Yu",
+        "Yichao Zhang",
+        "Yifan Shi",
+        "Yiliang Xiong",
+        "Ying He",
+        "Yishi Piao",
+        "Yisong Wang",
+        "Yixuan Tan",
+        "Yiyang Ma",
+        "Yiyuan Liu",
+        "Yongqiang Guo",
+        "Yuan Ou",
+        "Yuduan Wang",
+        "Yue Gong",
+        "Yuheng Zou",
+        "Yujia He",
+        "Yunfan Xiong",
+        "Yuxiang Luo",
+        "Yuxiang You",
+        "Yuxuan Liu",
+        "Yuyang Zhou",
+        "Y. X. Zhu",
+        "Yanhong Xu",
+        "Yanping Huang",
+        "Yaohui Li",
+        "Yi Zheng",
+        "Yuchen Zhu",
+        "Yunxian Ma",
+        "Ying Tang",
+        "Yukun Zha",
+        "Yuting Yan",
+        "Z. Z. Ren",
+        "Zehui Ren",
+        "Zhangli Sha",
+        "Zhe Fu",
+        "Zhean Xu",
+        "Zhenda Xie",
+        "Zhengyan Zhang",
+        "Zhewen Hao",
+        "Zhicheng Ma",
+        "Zhigang Yan",
+        "Zhiyu Wu",
+        "Zihui Gu",
+        "Zijia Zhu",
+        "Zijun Liu",
+        "Zilin Li",
+        "Ziwei Xie",
+        "Ziyang Song",
+        "Zizheng Pan",
+        "Zhen Huang",
+        "Zhipeng Xu",
+        "Zhongyu Zhang",
+        "Zhen Zhang"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_6934d8",
+      "source_id": "primary_archive",
+      "title": "NASDAQ Equity Closing Ledger & US Apple App Store Top Free Chart (January 27, 2025)",
+      "canonical_url": "https://www.nasdaq.com/market-activity/stocks/nvda",
+      "published_at": "2025-01-27",
+      "media_type": "web",
+      "content_sha256": "b293823e75c24b5bd58cc199a88ec328ba31af42d2d528bac09df36cd1c67af2",
+      "authors": [
+        "NASDAQ",
+        "Apple App Store"
+      ],
+      "archive_uri": null
+    }
+  ],
+  "edition": "2026.12",
+  "compiled_at": "2026-12-10T07:22:49+00:00"
+}

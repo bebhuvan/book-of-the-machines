@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 440" width="980" height="440">
+  <rect width="980" height="440" fill="#FAFAFA"/>
+  <line x1="0" y1="0.5" x2="980" y2="0.5" stroke="#0A0A0B" stroke-width="1.5"/>
+  <line x1="0" y1="439.5" x2="980" y2="439.5" stroke="#D4D4D8" stroke-width="1"/>
+  <text x="64" y="26" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="600" letter-spacing="1.4" fill="#FF3B00">FIGURE 12.1 · LEXICAL &amp; CULTURAL SALIENCE RECONSTRUCTION</text>
+  <text x="64" y="48" font-family="Inter, -apple-system, Helvetica Neue, sans-serif" font-size="17" font-weight="600" letter-spacing="-0.2" fill="#0A0A0B">Vernacular Half-Lives: Cultural &amp; Practitioner Salience Trajectories (2021–2026)</text>
+  <text x="64" y="66" font-family="Inter, -apple-system, Helvetica Neue, sans-serif" font-size="12" fill="#52525B">Indexed relative discourse intensity (Peak = 100), contrasting the 2023 "Prompt Engineer" bubble against enduring vernacular resistance.</text>
+  <text x="64" y="91" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" font-weight="600" letter-spacing="0.6" fill="#71717A">INDEXED SALIENCE (0–100)</text>
+  <line x1="64" y1="356.0" x2="746" y2="356.0" stroke="#0A0A0B" stroke-width="1.2"/>
+  <text x="54" y="359.5" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#71717A">0</text>
+  <line x1="64" y1="294.0" x2="746" y2="294.0" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="54" y="297.5" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#71717A">25</text>
+  <line x1="64" y1="232.0" x2="746" y2="232.0" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="54" y="235.5" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#71717A">50</text>
+  <line x1="64" y1="170.0" x2="746" y2="170.0" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="54" y="173.5" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#71717A">75</text>
+  <line x1="64" y1="108.0" x2="746" y2="108.0" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="54" y="111.5" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#71717A">100</text>
+  <line x1="64.0" y1="108" x2="64.0" y2="356" stroke="#E4E4E7" stroke-width="1" stroke-dasharray="2 3"/>
+  <line x1="64.0" y1="356" x2="64.0" y2="361" stroke="#0A0A0B" stroke-width="1"/>
+  <text x="64.0" y="375" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#52525B">2021</text>
+  <line x1="188.0" y1="108" x2="188.0" y2="356" stroke="#E4E4E7" stroke-width="1" stroke-dasharray="2 3"/>
+  <line x1="188.0" y1="356" x2="188.0" y2="361" stroke="#0A0A0B" stroke-width="1"/>
+  <text x="188.0" y="375" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#52525B">2022</text>
+  <line x1="312.0" y1="108" x2="312.0" y2="356" stroke="#E4E4E7" stroke-width="1" stroke-dasharray="2 3"/>
+  <line x1="312.0" y1="356" x2="312.0" y2="361" stroke="#0A0A0B" stroke-width="1"/>
+  <text x="312.0" y="375" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#52525B">2023</text>
+  <line x1="436.0" y1="108" x2="436.0" y2="356" stroke="#E4E4E7" stroke-width="1" stroke-dasharray="2 3"/>
+  <line x1="436.0" y1="356" x2="436.0" y2="361" stroke="#0A0A0B" stroke-width="1"/>
+  <text x="436.0" y="375" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#52525B">2024</text>
+  <line x1="560.0" y1="108" x2="560.0" y2="356" stroke="#E4E4E7" stroke-width="1" stroke-dasharray="2 3"/>
+  <line x1="560.0" y1="356" x2="560.0" y2="361" stroke="#0A0A0B" stroke-width="1"/>
+  <text x="560.0" y="375" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#52525B">2025</text>
+  <line x1="684.0" y1="108" x2="684.0" y2="356" stroke="#E4E4E7" stroke-width="1" stroke-dasharray="2 3"/>
+  <line x1="684.0" y1="356" x2="684.0" y2="361" stroke="#0A0A0B" stroke-width="1"/>
+  <text x="684.0" y="375" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#52525B">2026</text>
+  <polyline fill="none" stroke="#71717A" stroke-width="1.6" stroke-dasharray="4 3" points="64.0,351.0 188.0,338.6 299.6,286.6 355.4,108.0 411.2,187.4 485.6,271.7 560.0,316.3 659.2,331.2 746.0,338.6"/>
+  <polyline fill="none" stroke="#0A0A0B" stroke-width="1.8" points="64.0,353.5 188.0,351.0 312.0,346.1 436.0,321.3 547.6,251.8 622.0,179.9 684.0,147.7 746.0,137.8"/>
+  <polyline fill="none" stroke="#52525B" stroke-width="1.6" points="64.0,356.0 188.0,356.0 312.0,356.0 535.2,353.5 572.4,160.1 615.8,147.7 671.6,175.0 746.0,189.8"/>
+  <polyline fill="none" stroke="#FF3B00" stroke-width="2.4" points="64.0,353.5 188.0,351.0 312.0,341.1 411.2,318.8 491.8,192.3 560.0,130.3 646.8,117.9 746.0,115.4"/>
+  <circle cx="355.4" cy="108.0" r="3.3" fill="#71717A"/>
+  <text x="363.4" y="112.0" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.2" font-weight="600" fill="#52525B">SPRING 2023: "PROMPT ENGINEER" ($300K LISTINGS)</text>
+  <circle cx="491.8" cy="192.3" r="3.2" fill="#FF3B00"/>
+  <line x1="489.8" y1="188.3" x2="475.7" y2="167.5" stroke="#FF3B00" stroke-width="1"/>
+  <text x="473.2" y="142.7" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.8" font-weight="600" fill="#FF3B00">MID-2024</text>
+  <text x="473.2" y="153.7" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.8" font-weight="600" fill="#FF3B00">"SLOP" BREAKOUT</text>
+  <circle cx="572.4" cy="160.1" r="3.0" fill="#52525B"/>
+  <line x1="557.5" y1="246.9" x2="582.3" y2="246.9" stroke="#52525B" stroke-width="1"/>
+  <text x="587.3" y="249.9" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.8" font-weight="600" fill="#52525B">FEB 2025: KARPATHY COINAGE</text>
+  <circle cx="746.0" cy="115.4" r="3.3" fill="#FF3B00"/>
+  <text x="756" y="109.4" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#FF3B00">&quot;Slop&quot; (97)</text>
+  <text x="756" y="122.4" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.8" fill="#71717A">Default cultural boundary noun</text>
+  <circle cx="746.0" cy="137.8" r="3.3" fill="#0A0A0B"/>
+  <text x="756" y="143.8" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#0A0A0B">&quot;Harness / Context Eng.&quot; (88)</text>
+  <text x="756" y="156.8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.8" fill="#71717A">Practitioner discipline</text>
+  <circle cx="746.0" cy="189.8" r="3.3" fill="#52525B"/>
+  <text x="756" y="193.8" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#52525B">&quot;Vibe Coding&quot; (67)</text>
+  <text x="756" y="206.8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.8" fill="#71717A">Normalized rapid prototyping</text>
+  <circle cx="746.0" cy="338.6" r="3.3" fill="#71717A"/>
+  <text x="756" y="338.6" font-family="Inter, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#71717A">&quot;Prompt Engineer&quot; (7)</text>
+  <text x="756" y="351.6" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.8" fill="#71717A">2023 fad → 2025 punchline</text>
+  <text x="64" y="424" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.2" fill="#71717A">SOURCE: OXFORD / MACQUARIE CORPUS RECORDS (2024–2025), HN ALGOLIA &amp; GOOGLE TRENDS INDEXED SERIES (2021–2026).</text>
+</svg>

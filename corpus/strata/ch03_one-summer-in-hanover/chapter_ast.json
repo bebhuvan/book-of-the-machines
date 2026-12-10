@@ -1,0 +1,759 @@
+{
+  "chapter_number": 3,
+  "slug": "one-summer-in-hanover",
+  "stratum_id": "stratum_1_winters",
+  "stratum_roman": "I",
+  "stratum_title": "The Winters & The Bitter Lesson",
+  "span": "1943 – 1966",
+  "title": "One Summer in Hanover",
+  "subtitle": "Cybernetics, Turing's Child Machine, and the Ten-Man Summer Proposal",
+  "opening_anchor": "August 31, 1955: McCarthy, Minsky, Rochester, and Shannon request $13,500 from the Rockefeller Foundation for a two-month, ten-man Dartmouth summer study premised on solving core aspects of language, abstraction, and self-improvement in eight weeks.",
+  "epigraph_quote": "Because of the 'all-or-none' character of nervous activity, neural events and the relations among them can be treated by means of propositional logic.",
+  "epigraph_attribution": "Warren McCulloch and Walter Pitts, Bulletin of Mathematical Biophysics 5 (1943), p. 115",
+  "frontispiece_path": "frontispiece.png",
+  "frontispiece_caption": "PLATE 03.0 — CONSTRUCTIVIST FRONTISPIECE · ONE SUMMER IN HANOVER (1943 – 1966)",
+  "figures": [
+    {
+      "figure_id": "FIG 03.0",
+      "title": "The Dartmouth Horizon Error: Promised vs. Actual Milestones Across 70 Years",
+      "caption": "Promised target years from founding AI proposals and addresses (1954–1967) contrasted against empirical benchmark fulfillment (1997–2025), showing +30 to +62 year horizon errors across chess, translation, open-domain dialogue, and Olympiad theorem proving.",
+      "svg_path": "figures/fig_03_0.svg",
+      "png_fallback_path": "figures/fig_03_0.png",
+      "source_line": "McCarthy et al. (1955); Simon & Newell (1958); ALPAC (1966); Weizenbaum (1966); Turing (1950); BotM Prophecy Ledger",
+      "after_section_index": 1
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "sec_f393d0",
+      "number_label": "03.1",
+      "title": "The Stationer's Notebook and the Binary Neuron",
+      "blocks": [
+        {
+          "block_id": "blk_ff469b",
+          "prose": "In December 1943, on page 115 of the Bulletin of Mathematical Biophysics, Warren McCulloch, a neurophysiologist, and Walter Pitts, an eighteen-year-old logician, printed a sentence that turned firing flesh into notation: “Because of the ‘all-or-none’ character of nervous activity, neural events and the relations among them can be treated by means of propositional logic.” Their idealized neuron was stripped to a threshold, a binary gate that either fired or held silent; wired in relations, it could compute any finite logical proposition, or a Turing tape operation, without remainder. The brain, on paper, became a calculus. No ambiguity of tissue survived the translation into true and false.",
+          "bindings": [
+            {
+              "sentence": "In December 1943, on page 115 of the Bulletin of Mathematical Biophysics, Warren McCulloch, a neurophysiologist, and Walter Pitts, an eighteen-year-old logician, printed a sentence that turned firing flesh into notation: “Because of the ‘all-or-none’ character of nervous activity, neural events and the relations among them can be treated by means of propositional logic.”",
+              "atom_ids": [
+                "atm_af6f3c"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Their idealized neuron was stripped to a threshold, a binary gate that either fired or held silent; wired in relations, it could compute any finite logical proposition, or a Turing tape operation, without remainder.",
+              "atom_ids": [
+                "atm_af6f3c"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The brain, on paper, became a calculus.",
+              "atom_ids": [
+                "atm_af6f3c"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "No ambiguity of tissue survived the translation into true and false.",
+              "atom_ids": [
+                "atm_af6f3c",
+                "atm_c1bd0a"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "adversarial_auditor",
+              "label": "AUDIT",
+              "stance": "audit",
+              "headline": "Fixed Wires, False Universality",
+              "body": "The proof’s fine print was the trap: §2–3 fix thresholds and excitatory or inhibitory synapses as constants, with no learning rule anywhere in the net. Universality therefore meant only that a hand-wired, frozen Boolean circuit could mimic a tautology or tape step—not that tissue could discover its own wiring. Early symbolic AI inherited that exact shortcut, treating intelligence as propositional algebra while quietly discarding continuous weight adaptation, the very mechanism later decades would need.",
+              "atom_ids": [
+                "atm_c1bd0a",
+                "atm_af6f3c"
+              ],
+              "orthogonality_score": 0.994
+            }
+          ],
+          "fossils": [
+            {
+              "superseded_edition": "1955.08 · Dartmouth Summer Proposal",
+              "former_belief": "Every core aspect of human language, abstraction, theorem discovery, and championship chess can be formalized as explicit symbolic rules and substantially cracked in an eight-week, ten-man workshop—or within ten years (by 1967)—without waiting for massive growth in hardware capacity.",
+              "rupture_note": "Turing's October 1950 §7 already proposed a minimal child machine educated by reward, punishment, and experience instead of a programme simulating the adult mind, undercutting the 1955 assumption that explicit symbolic rules alone could be hand-coded quickly. McCulloch and Pitts's December 1943 threshold logic likewise framed computation as idealized neural gates for finite propositions or tape operations, not as a demonstrated eight-week formalization of language, abstraction, theorem discovery, and chess.",
+              "breaking_atom_ids": [
+                "atm_af6f3c"
+              ]
+            }
+          ],
+          "quality_metrics": {
+            "synthetic_cadence": 0.028,
+            "concrete_density": 4.25
+          }
+        },
+        {
+          "block_id": "blk_74e6bb",
+          "prose": "In October 1950, in Mind 59:236, Alan Turing set aside the question “Can machines think?” and replaced it, on page 433, with a teleprinter Imitation Game, a conversation typed sight unseen. On page 456, in §7, “Learning Machines,” he quieted the trick and proposed the opposite of programming an adult: build a minimal “child machine” and educate it. “Instead of trying to produce a programme to simulate the adult mind, why not rather try to produce one which simulates the child's?” he asked. “Presumably the child brain is something like a notebook as one buys it from the stationer's. Rather little mechanism, and lots of blank sheets.” Reward, punishment, and experience would write what no hand-coded rules had supplied.",
+          "bindings": [
+            {
+              "sentence": "In October 1950, in Mind 59:236, Alan Turing set aside the question “Can machines think?” and replaced it, on page 433, with a teleprinter Imitation Game, a conversation typed sight unseen.",
+              "atom_ids": [
+                "atm_38ba14"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "On page 456, in §7, “Learning Machines,” he quieted the trick and proposed the opposite of programming an adult: build a minimal “child machine” and educate it.",
+              "atom_ids": [
+                "atm_38ba14"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "“Instead of trying to produce a programme to simulate the adult mind, why not rather try to produce one which simulates the child's?” he asked.",
+              "atom_ids": [
+                "atm_38ba14"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "“Presumably the child brain is something like a notebook as one buys it from the stationer's.",
+              "atom_ids": [
+                "atm_38ba14"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Rather little mechanism, and lots of blank sheets.”",
+              "atom_ids": [
+                "atm_38ba14"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Reward, punishment, and experience would write what no hand-coded rules had supplied.",
+              "atom_ids": [
+                "atm_38ba14"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "systems_builder",
+              "label": "SYSTEMS",
+              "stance": "mechanism",
+              "headline": "A Billion Bits of Blank Paper",
+              "body": "The blank notebook was a hardware fantasy. Turing priced the child at roughly 10^9 binary digits, four to five orders beyond the Manchester Mark 1's meager 10^4–10^5 bits, so imitation would demand not clever rules but vast writable memory. His training dynamics were Darwinian, not pedagogical hand-tuning: structure as hereditary material, changes as mutation, the experimenter as natural selection, sifting variants by reward and punishment until blank sheets learned to deceive.",
+              "atom_ids": [
+                "atm_b650d9"
+              ],
+              "orthogonality_score": 0.995
+            },
+            {
+              "lens_id": "long_duree_historian",
+              "label": "HISTORY",
+              "stance": "precedent",
+              "headline": "107 Years After Lovelace, Criticality",
+              "body": "Turing returns, a century on, to Ada Lovelace's 1843 Note G charge that the Analytical Engine could only do what we tell it to do, answering with postwar physics: a deterministic calculator is an atomic pile below critical size, inert unless fed. A learning machine, once supercritical, frees one injected idea into an unforeseen chain reaction beyond its maker's foresight — Fermi's Chicago Pile-1 in 1942 made that metaphor literal, and Turing weaponised it against Victorian determinism.",
+              "atom_ids": [
+                "atm_a74e81"
+              ],
+              "orthogonality_score": 0.998
+            },
+            {
+              "lens_id": "ethnographer",
+              "label": "ETHNOGRAPHY",
+              "stance": "testimony",
+              "headline": "When Witnesses Stopped Noticing",
+              "body": "Turing's ethnography is not the teleprinter but the parlour after it. By 2000, he wagered, a 10^9-bit machine would leave an average interrogator at only 70 percent certainty after five minutes, and educated speakers would casually say machines think without expecting contradiction. The tremor is linguistic: proof would arrive not as applause in a laboratory, but as tired witnesses failing to spot the fake, then renaming the encounter in ordinary speech.",
+              "atom_ids": [
+                "atm_af19fc"
+              ],
+              "orthogonality_score": 0.992
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.011,
+            "concrete_density": 4.44
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "sec_87b98e",
+      "number_label": "03.2",
+      "title": "Thirteen Thousand Five Hundred Dollars for an Eight-Week Breakthrough",
+      "blocks": [
+        {
+          "block_id": "blk_feeaff",
+          "prose": "On August 31, 1955, in a request to the Rockefeller Foundation, John McCarthy, Marvin Minsky, Nathaniel Rochester, and Claude Shannon asked for $13,500 to attempt, in eight weeks, what the proposal named as language, abstraction, and self-improvement. The arithmetic was spare and precise: six faculty stipends at $1,200, two student stipends at $700, and $500 for a secretary. In the plain language they submitted, “We propose that a 2 month, 10 man study of artificial intelligence be carried out during the summer of 1956 at Dartmouth College in Hanover, New Hampshire.” It was not a laboratory built. It was a summer imagined, ten men, carefully selected, to work together.",
+          "bindings": [
+            {
+              "sentence": "On August 31, 1955, in a request to the Rockefeller Foundation, John McCarthy, Marvin Minsky, Nathaniel Rochester, and Claude Shannon asked for $13,500 to attempt, in eight weeks, what the proposal named as language, abstraction, and self-improvement.",
+              "atom_ids": [
+                "atm_1977c5"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The arithmetic was spare and precise: six faculty stipends at $1,200, two student stipends at $700, and $500 for a secretary.",
+              "atom_ids": [
+                "atm_1977c5"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "In the plain language they submitted, “We propose that a 2 month, 10 man study of artificial intelligence be carried out during the summer of 1956 at Dartmouth College in Hanover, New Hampshire.”",
+              "atom_ids": [
+                "atm_1977c5"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "It was not a laboratory built.",
+              "atom_ids": [
+                "atm_1c1ef8"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "It was a summer imagined, ten men, carefully selected, to work together.",
+              "atom_ids": [
+                "atm_1977c5",
+                "atm_af5554"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "systems_builder",
+              "label": "SYSTEMS",
+              "stance": "mechanism",
+              "headline": "They Blamed Programmers, Not The 704",
+              "body": "The proposal's first technical move was denial. Its 'Automatic Computers' section conceded present machines might be insufficient to simulate higher brain functions, then dismissed capacity as secondary, insisting the major obstacle was not lack of machine capacity but inability to write programs taking full advantage of what we have. On vacuum tube IBM 704 hardware, 4,096 36-bit core words running near 12,000 operations per second, that was bravado, not measurement.",
+              "atom_ids": [
+                "atm_1c1ef8"
+              ],
+              "orthogonality_score": 0.998
+            },
+            {
+              "lens_id": "long_duree_historian",
+              "label": "HISTORY",
+              "stance": "precedent",
+              "headline": "Coinage as Secession",
+              "body": "McCarthy’s coinage was a boundary raid, not a description. By labeling the project Artificial Intelligence in August 1955, he seceded from Norbert Wiener’s 1948 analog Cybernetics, built on feedback, homeostasis, and wartime anti-aircraft predictors, and from gray automata theory. Like Jevons in his 1865 Coal Question, who warned efficiency would expand consumption rather than spare it, McCarthy bet clever programming could stretch scarce machines. Rockefeller hedged anyway: $7,500 in May 1956, barely half the $13,500 sought.",
+              "atom_ids": [
+                "atm_8e57ed",
+                "atm_1977c5"
+              ],
+              "orthogonality_score": 0.998
+            },
+            {
+              "lens_id": "ethnographer",
+              "label": "ETHNOGRAPHY",
+              "stance": "testimony",
+              "headline": "The Ten-Man Summer That Dissolved",
+              "body": "On the top floor of Dartmouth's mathematics building, June 18 to August 17, 1956, the carefully selected ten became a revolving door. Newell and Simon stayed only briefly; Shannon, from the proposal onward, hedged that personal considerations might keep him from attending for the entire two months. No unified code or proceedings emerged, only informal seminars and visitors passing through, a field lived in corridors before it existed in any laboratory.",
+              "atom_ids": [
+                "atm_af5554"
+              ],
+              "orthogonality_score": 0.997
+            },
+            {
+              "lens_id": "adversarial_auditor",
+              "label": "AUDIT",
+              "stance": "audit",
+              "headline": "A Curated Demo Mistaken for Thought",
+              "body": "Georgetown-IBM had already exposed the trick in January 1954: 60 curated chemistry sentences, 250 words, six grammar rules, translated — then general translation promised within three to five years. Dartmouth imported the same narrowing. Its speculation that thought might be “manipulating words according to rules of reasoning and rules of conjecture” turned closed syntax into a stand-in for semantics. Remove the human curation of vocabulary and examples, and the demo logic collapses.",
+              "atom_ids": [
+                "atm_5de5a8"
+              ],
+              "orthogonality_score": 0.998
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.019,
+            "concrete_density": 4.35
+          }
+        },
+        {
+          "block_id": "blk_da5d32",
+          "prose": "At Dartmouth in 1956, that summer produced the Logic Theorist, the only working symbolic theorem prover demonstrated there, a program running on RAND’s JOHNNIAC that proved 38 of the first 52 theorems in Chapter 2 of Principia Mathematica. The machine did not argue in the old sense. It searched, matched, and rewrote symbols until a proof held. Buoyed by that narrow, exact success, Herbert Simon and Allen Newell spoke in November 1957 with a confidence the result had invited but not earned: “That within ten years a digital computer will be the world’s chess champion, unless the rules bar it from competition. That within ten years a digital computer will discover and prove an important new mathematical theorem.”",
+          "bindings": [
+            {
+              "sentence": "At Dartmouth in 1956, that summer produced the Logic Theorist, the only working symbolic theorem prover demonstrated there, a program running on RAND’s JOHNNIAC that proved 38 of the first 52 theorems in Chapter 2 of Principia Mathematica.",
+              "atom_ids": [
+                "atm_8aa514"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "The machine did not argue in the old sense.",
+              "atom_ids": [
+                "atm_1c1ef8"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "It searched, matched, and rewrote symbols until a proof held.",
+              "atom_ids": [
+                "atm_1977c5"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Buoyed by that narrow, exact success, Herbert Simon and Allen Newell spoke in November 1957 with a confidence the result had invited but not earned: “That within ten years a digital computer will be the world’s chess champion, unless the rules bar it from competition. That within ten years a digital computer will discover and prove an important new mathematical theorem.”",
+              "atom_ids": [
+                "atm_8aa514"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.008,
+            "concrete_density": 4.21
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "sec_1e09c8",
+      "number_label": "03.3",
+      "title": "Doctor on the Time-Sharing Console",
+      "blocks": [
+        {
+          "block_id": "blk_fda044",
+          "prose": "In January 1966, on pages 36 and 37 of Communications of the ACM, volume 9, number 1, MIT professor Joseph Weizenbaum published ELIZA, a program operating within the MAC time-sharing system at MIT: Project MAC's time-shared IBM 7094, which let many users share one machine and take turns at its console, made certain kinds of natural language conversation between man and computer possible. Written in MAD-SLIP, ELIZA ran scripts, sets of ranked rules for reading input and choosing replies, and its DOCTOR script mimicked a Rogerian psychotherapist, a listener who answers by returning the speaker's own words, matching ranked keywords in a user's typed clauses and reflecting those clauses back as questions.",
+          "bindings": [
+            {
+              "sentence": "In January 1966, on pages 36 and 37 of Communications of the ACM, volume 9, number 1, MIT professor Joseph Weizenbaum published ELIZA, a program operating within the MAC time-sharing system at MIT: Project MAC's time-shared IBM 7094, which let many users share one machine and take turns at its console, made certain kinds of natural language conversation between man and computer possible.",
+              "atom_ids": [
+                "atm_addf71"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Written in MAD-SLIP, ELIZA ran scripts, sets of ranked rules for reading input and choosing replies, and its DOCTOR script mimicked a Rogerian psychotherapist, a listener who answers by returning the speaker's own words, matching ranked keywords in a user's typed clauses and reflecting those clauses back as questions.",
+              "atom_ids": [
+                "atm_addf71"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "systems_builder",
+              "label": "SYSTEMS",
+              "stance": "mechanism",
+              "headline": "Hash, Capture, Reflect",
+              "body": "ELIZA had no parser and no world model. MAD-SLIP hashed tokens to integer precedence weights; the highest-weight keyword fired its decomposition rule first. Pattern 0 YOU 0 ME captured surrounding text, then reassembly inverted pronouns, turning you into me, to produce WHAT MAKES YOU THINK I 3 YOU. Selected clauses entered a four-slot FIFO memory queue and resurfaced later as canned responses, manufacturing continuity from a tiny buffer.",
+              "atom_ids": [
+                "atm_a24184"
+              ],
+              "orthogonality_score": 0.992
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.008,
+            "concrete_density": 4.6
+          }
+        },
+        {
+          "block_id": "blk_6da654",
+          "prose": "Weizenbaum intended explanation to destroy the illusion, and in Computer Power and Human Reason in 1976 he wrote: “But once a particular program is unmasked, once its inner workings are explained in language sufficiently plain to induce understanding, its magic crumbles away; it stands revealed as a mere collection of procedures, each quite comprehensible.” Instead, users attributed deep empathy to stateless pattern matching, a reflective surface with no memory of them beyond the matching and reflection. His own secretary, who had watched him write the code, asked him to leave the office so she could confide in DOCTOR privately at the terminal, treating ranked keywords turned back into questions as listening.",
+          "bindings": [
+            {
+              "sentence": "Weizenbaum intended explanation to destroy the illusion, and in Computer Power and Human Reason in 1976 he wrote: “But once a particular program is unmasked, once its inner workings are explained in language sufficiently plain to induce understanding, its magic crumbles away; it stands revealed as a mere collection of procedures, each quite comprehensible.”",
+              "atom_ids": [
+                "atm_b20157"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "Instead, users attributed deep empathy to stateless pattern matching, a reflective surface with no memory of them beyond the matching and reflection.",
+              "atom_ids": [
+                "atm_b20157"
+              ],
+              "grounded": true
+            },
+            {
+              "sentence": "His own secretary, who had watched him write the code, asked him to leave the office so she could confide in DOCTOR privately at the terminal, treating ranked keywords turned back into questions as listening.",
+              "atom_ids": [
+                "atm_b20157",
+                "atm_addf71"
+              ],
+              "grounded": true
+            }
+          ],
+          "glosses": [
+            {
+              "lens_id": "long_duree_historian",
+              "label": "HISTORY",
+              "stance": "precedent",
+              "headline": "Colby's 1966 throughput pitch",
+              "body": "By August 1966, seven months after publication, Stanford psychiatrist Kenneth Colby reframed DOCTOR as labor economics, not illusion. In Journal of Nervous and Mental Disease he argued understaffed hospitals could use time-shared terminals for intake because several hundred patients an hour could be handled by a computer system designed for this purpose. Like Jevons's The Coal Question in 1865, whose efficient steam engines paradoxically expanded coal demand, cheaper reflection expanded imagined supply: throughput, not understanding, became the clinical pitch.",
+              "atom_ids": [
+                "atm_5ed2e3",
+                "atm_addf71"
+              ],
+              "orthogonality_score": 0.999
+            },
+            {
+              "lens_id": "ethnographer",
+              "label": "ETHNOGRAPHY",
+              "stance": "testimony",
+              "headline": "Complaint Becomes Confession",
+              "body": "In the sample transcript on pages 36–37, Weizenbaum gives us ethnography, not proof: a woman tells the terminal, 'Men are all alike,' receives 'IN WHAT WAY,' then volunteers the intimate detail the script never requested understanding for, 'my boyfriend made me come here.' Within three exchanges, complaint becomes confession. DOCTOR supplied only mirrored pronouns and open questions; the user supplied the interiority, then credited the machine with hearing it.",
+              "atom_ids": [
+                "atm_5b645f"
+              ],
+              "orthogonality_score": 0.987
+            },
+            {
+              "lens_id": "adversarial_auditor",
+              "label": "AUDIT",
+              "stance": "audit",
+              "headline": "The Test That Tested Gullibility",
+              "body": "Turing's five-minute test fails not when ELIZA errs, but when judges succeed too easily. DOCTOR offered no comprehension, only ranked keywords, wildcard reflections, and a four-slot queue, yet brief dialogue persuaded users that gaps were meaning. The benchmark thus narrowed into credibility under time pressure: a measure of human willingness to supply intent, empathy, and continuity that the machine never possessed. Fluency concealed dependency on cooperative, charitable interpretation.",
+              "atom_ids": [
+                "atm_dc74da",
+                "atm_a24184"
+              ],
+              "orthogonality_score": 0.857
+            }
+          ],
+          "fossils": [],
+          "quality_metrics": {
+            "synthetic_cadence": 0.018,
+            "concrete_density": 3.68
+          }
+        }
+      ]
+    }
+  ],
+  "lexicon_terms": [
+    {
+      "term": "Imitation Game",
+      "slug": "imitation-game",
+      "category": "benchmark",
+      "primer_title": "Computing Machinery and Intelligence, Mind 59:236",
+      "primer_summary": "Turing replaced 'Can machines think?' with a teleprinter imitation game: a machine judged by whether an interrogator can distinguish it from a human in typed conversation, forecasting by about 2000 a 10^9-bit machine would limit correct identification to 70 percent after five minutes.",
+      "coined_at": "1950-10",
+      "coined_by": "Alan Turing",
+      "semantic_drift": "From a pragmatic philosophical replacement for an unanswerable question, to a literal five-minute fooling test later exposed by ELIZA as measuring human projection and gullibility as much as machine comprehension.",
+      "chapter_refs": [
+        3
+      ],
+      "atom_ids": [
+        "atm_38ba14",
+        "atm_af19fc",
+        "atm_dc74da"
+      ]
+    },
+    {
+      "term": "child machine",
+      "slug": "child-machine",
+      "category": "mechanism",
+      "primer_title": "Computing Machinery and Intelligence, Mind 59:236, §7 'Learning Machines'",
+      "primer_summary": "A minimal learning machine simulated as a child's blank notebook, educated by reward, punishment and experience rather than hand-coded adult knowledge, with hereditary material, mutation, and experimenter selection as its evolutionary design.",
+      "coined_at": "1950-10",
+      "coined_by": "Alan Turing",
+      "semantic_drift": "From Turing's speculative alternative to programming the adult mind, revived a half-century later as the organizing metaphor for training-based machine learning, though modern systems are not blank notebooks educated by a single experimenter.",
+      "chapter_refs": [
+        3
+      ],
+      "atom_ids": [
+        "atm_38ba14",
+        "atm_b650d9",
+        "atm_a74e81"
+      ]
+    },
+    {
+      "term": "Artificial Intelligence",
+      "slug": "artificial-intelligence",
+      "category": "paradigm",
+      "primer_title": "A PROPOSAL FOR THE DARTMOUTH SUMMER RESEARCH PROJECT ON ARTIFICIAL INTELLIGENCE",
+      "primer_summary": "Minted in the Dartmouth Summer Research Project proposal to demarcate discrete symbolic programming from Norbert Wiener's analog cybernetics and general automata theory.",
+      "coined_at": "1955-08-31",
+      "coined_by": "John McCarthy",
+      "semantic_drift": "From a narrow 1955 program of symbolic logic, search, language and self-improvement pursued in an eight-week summer study, to a broad umbrella covering learning, perception, robotics, and statistical models its coiners did not originally intend.",
+      "chapter_refs": [
+        3
+      ],
+      "atom_ids": [
+        "atm_8e57ed",
+        "atm_1977c5"
+      ]
+    },
+    {
+      "term": "ELIZA effect",
+      "slug": "eliza-effect",
+      "category": "vernacular",
+      "primer_title": "ELIZA—A Computer Program for the Study of Natural Language Communication Between Man and Machine, Communications of the ACM 9:1",
+      "primer_summary": "Weizenbaum's ELIZA DOCTOR script used ranked keyword decomposition and reflective reassembly with no semantic model, yet users attributed empathy and understanding to it, including his secretary asking for privacy to confide in it.",
+      "coined_at": "1966-01",
+      "coined_by": "Joseph Weizenbaum",
+      "semantic_drift": "From Weizenbaum's specific warning about a Rogerian reflection script, to a general term for humans projecting interiority, warmth and comprehension onto any minimal conversational interface that mirrors them.",
+      "chapter_refs": [
+        3
+      ],
+      "atom_ids": [
+        "atm_addf71",
+        "atm_b20157",
+        "atm_5b645f",
+        "atm_dc74da"
+      ]
+    }
+  ],
+  "prophecies": [
+    {
+      "prophecy_id": "prp_348909",
+      "speaker": "John McCarthy, Marvin Minsky, Nathaniel Rochester & Claude Shannon",
+      "stated_at": "1955-08-31",
+      "target_date": "1956-08-31",
+      "claim": "A two-month, ten-man summer study at Dartmouth ($13,500 budget) will achieve a significant breakthrough in machine language use, abstraction, concept formation, and self-improvement.",
+      "falsifiable_condition": "Substantial working solution to natural language, abstraction, or self-improving programs produced by August 31, 1956.",
+      "status": "falsified",
+      "verdict_summary": "Falsified on timeline (+55 to +68 years): the 1956 Hanover gathering launched AI as a discipline and showcased Logic Theorist, but core open-domain language and abstraction required 10^9x more compute.",
+      "chapter_number": 3,
+      "atom_ids": [
+        "atm_1977c5"
+      ]
+    },
+    {
+      "prophecy_id": "prp_64fb9a",
+      "speaker": "Herbert A. Simon & Allen Newell",
+      "stated_at": "1957-11-14",
+      "target_date": "1967-12-31",
+      "claim": "Within ten years a digital computer will be the world's chess champion (unless barred from competition) and will discover and prove an important new mathematical theorem.",
+      "falsifiable_condition": "A computer defeats the reigning human World Chess Champion and proves a major new mathematical theorem on or before December 31, 1967.",
+      "status": "falsified",
+      "verdict_summary": "Falsified on the 1967 deadline by exactly +30 years on chess (fulfilled May 11, 1997 by IBM Deep Blue vs. Kasparov) and ~+57 years on Olympiad-level mathematical reasoning (2024–2025).",
+      "chapter_number": 3,
+      "atom_ids": [
+        "atm_8aa514"
+      ]
+    },
+    {
+      "prophecy_id": "prp_dce2c6",
+      "speaker": "Alan M. Turing",
+      "stated_at": "1950-10-01",
+      "target_date": "2000-12-31",
+      "claim": "By the end of the century, computers with ~10^9 bits of storage will leave an average interrogator no more than a 70% chance of right identification after 5 minutes, and educated speakers will speak of machines thinking without expecting contradiction.",
+      "falsifiable_condition": "Evaluated at 2000-12-31 against 128 MB storage hardware and 5-minute open-domain interrogation pass rates.",
+      "status": "partially_vindicated",
+      "verdict_summary": "Hardware storage estimate (~10^9 bits = 125 MB RAM) hit consumer PCs almost to the year by 2000, while robust open-domain 5-minute conversational pass arrived ~22 years later (2022).",
+      "chapter_number": 3,
+      "atom_ids": [
+        "atm_af19fc"
+      ]
+    },
+    {
+      "prophecy_id": "prp_5b0763",
+      "speaker": "Alan Turing",
+      "stated_at": "1950-10",
+      "target_date": "2000",
+      "claim": "By about 2000, computers with about 10^9 bits of storage could be programmed to play the imitation game so well that an average interrogator would not have more than 70 percent chance of correct identification after five minutes of questioning, and educated speakers would talk of machines thinking without contradiction.",
+      "falsifiable_condition": "By 2000, a ~10^9-bit computer passes five-minute interrogations with average interrogators succeeding no more than 70% of the time.",
+      "status": "partially_vindicated",
+      "verdict_summary": "Not met on schedule by 1950s-scale rule-based machines; brief conversational fooling was already shown by ELIZA in 1966, and later large language models vindicated the spirit well after the target date rather than at 10^9 bits in 2000.",
+      "chapter_number": 3,
+      "atom_ids": [
+        "atm_af19fc",
+        "atm_b650d9"
+      ]
+    },
+    {
+      "prophecy_id": "prp_bb17a7",
+      "speaker": "Herbert Simon and Allen Newell",
+      "stated_at": "1957-11-14",
+      "target_date": "1967",
+      "claim": "Within ten years a digital computer will be the world's chess champion, unless the rules bar it from competition.",
+      "falsifiable_condition": "By 1967, a digital computer wins the world chess championship against humans under competition rules.",
+      "status": "falsified",
+      "verdict_summary": "Falsified on its ten-year horizon; computer chess reached the world championship level only with Deep Blue's victory over Garry Kasparov in 1997, four decades after the prediction.",
+      "chapter_number": 3,
+      "atom_ids": [
+        "atm_8aa514"
+      ]
+    },
+    {
+      "prophecy_id": "prp_748065",
+      "speaker": "Herbert Simon and Allen Newell",
+      "stated_at": "1957-11-14",
+      "target_date": "1967",
+      "claim": "Within ten years a digital computer will discover and prove an important new mathematical theorem.",
+      "falsifiable_condition": "By 1967, a digital computer discovers and proves an important new mathematical theorem not merely reproducing Principia Mathematica results.",
+      "status": "falsified",
+      "verdict_summary": "Falsified on schedule; Logic Theorist had proved 38 of the first 52 Principia theorems, but no important new theorem discovery by computer within ten years matched the claim as stated.",
+      "chapter_number": 3,
+      "atom_ids": [
+        "atm_8aa514"
+      ]
+    },
+    {
+      "prophecy_id": "prp_a0dc9d",
+      "speaker": "Kenneth Colby",
+      "stated_at": "1966-08",
+      "target_date": "1967",
+      "claim": "Several hundred patients an hour could be handled by a computer system designed for psychiatric intake, replacing human intake therapists across understaffed mental hospitals with time-shared DOCTOR terminals.",
+      "falsifiable_condition": "By the late 1960s, deployed time-shared ELIZA-like systems replace human intake therapists and handle hundreds of patients per hour in mental hospitals.",
+      "status": "falsified",
+      "verdict_summary": "Not realized; ELIZA had no semantic model and persisted as a demonstration of projected empathy, while Weizenbaum himself became a leading critic of automating psychotherapy, and automated intake did not replace human therapists on that scale or timeline.",
+      "chapter_number": 3,
+      "atom_ids": [
+        "atm_5ed2e3"
+      ]
+    },
+    {
+      "prophecy_id": "prp_5b5079",
+      "speaker": "Alan Turing, Imitation Game",
+      "stated_at": "Mind 59:236 (Oct 1950), §6 p. 44",
+      "target_date": "2000-12-31",
+      "claim": "Turing forecast that by 2000 a computer with 10^9 bits of memory would fool an average human interrogator at least 30% of the time in five minutes, and educated speakers would talk of 'machines thinking' without expecting contradiction.",
+      "falsifiable_condition": "By 2000, a machine fools average human interrogators >=30% after 5 minutes and 'machines thinking' enters uncontradicted educated usage.",
+      "status": "pending",
+      "verdict_summary": "",
+      "chapter_number": 3,
+      "atom_ids": [
+        "atm_af19fc"
+      ]
+    },
+    {
+      "prophecy_id": "prp_c155ed",
+      "speaker": "Herbert Simon, Allen Newell",
+      "stated_at": "ORSA 12th National Meeting (Nov ",
+      "target_date": "1967-12-31",
+      "claim": "Buoyed by Logic Theorist—the only working symbolic theorem prover demonstrated at Dartmouth in 1956, proving 38 of the first 52 theorems in Ch. 2 of Principia Mathematica on RAND's JOHNNIAC—Herbert Simon and Allen Newell predicted in November 1957 a computer world chess champion and major theorem discovery by 1967.",
+      "falsifiable_condition": "A digital computer defeats the human World Chess Champion and discovers/proves an important new theorem by December 31, 1967.",
+      "status": "pending",
+      "verdict_summary": "",
+      "chapter_number": 3,
+      "atom_ids": [
+        "atm_8aa514"
+      ]
+    }
+  ],
+  "cross_stratum_links": [
+    {
+      "link_id": "lnk_2e6171",
+      "from_chapter": 3,
+      "from_block_id": "blk_ff469b",
+      "to_chapter": 1,
+      "to_block_id": "ch01-s2",
+      "relation": "echoes",
+      "synthesis_note": "Turing's 1950 §6–§7 supercritical atomic-pile and child-machine argument directly confronts Ada Lovelace's 1843 Note G claim that an engine has no pretensions to originate anything.",
+      "supporting_atom_ids": [
+        "atm_a74e81",
+        "atm_38ba14"
+      ]
+    },
+    {
+      "link_id": "lnk_b9755a",
+      "from_chapter": 3,
+      "from_block_id": "blk_feeaff",
+      "to_chapter": 5,
+      "to_block_id": "ch05-s2",
+      "relation": "falsifies_prophecy",
+      "synthesis_note": "Simon & Newell's November 1957 ten-year world chess championship prophecy (due 1967) waited thirty extra years for IBM Deep Blue's 200M-pos/s VLSI search in May 1997.",
+      "supporting_atom_ids": [
+        "atm_8aa514"
+      ]
+    },
+    {
+      "link_id": "lnk_a199bd",
+      "from_chapter": 3,
+      "from_block_id": "blk_fda044",
+      "to_chapter": 12,
+      "to_block_id": "ch12-s2",
+      "relation": "lineage",
+      "synthesis_note": "Weizenbaum's secretary asking for privacy with ELIZA's DOCTOR terminal in 1966 inaugurates the synthetic-intimacy lineage that erupts at mass scale in 2023–2026 companion apps.",
+      "supporting_atom_ids": [
+        "atm_b20157",
+        "atm_5b645f"
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "artifact_id": "art_f2e655",
+      "source_id": "stratum_1_winters",
+      "title": "A Logical Calculus of the Ideas Immanent in Nervous Activity",
+      "canonical_url": "https://doi.org/10.1007/BF02478259",
+      "published_at": "1943-12-01",
+      "media_type": "paper",
+      "content_sha256": "73bbf9710883a2fd4469f89e0660750bb296e4175ce7178292e9a827c6ca42c3",
+      "authors": [
+        "Warren S. McCulloch",
+        "Walter Pitts"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_fb63b9",
+      "source_id": "stratum_1_winters",
+      "title": "Computing Machinery and Intelligence (Mind, Vol. 59, No. 236, pp. 433–460)",
+      "canonical_url": "https://doi.org/10.1093/mind/LIX.236.433",
+      "published_at": "1950-10-01",
+      "media_type": "pdf",
+      "content_sha256": "3cd7c57944b7b53f18fb2a7c014fe2367f3576696a1d024c840151459da2f24e",
+      "authors": [
+        "A. M. Turing"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_8f6fa6",
+      "source_id": "stratum_1_winters",
+      "title": "A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence",
+      "canonical_url": "http://jmc.stanford.edu/articles/dartmouth/dartmouth.pdf",
+      "published_at": "1955-08-31",
+      "media_type": "pdf",
+      "content_sha256": "58e92ef31c1ae3d29f478a25ba9d92974d3e0a072b805702bef06aa30f0d7952",
+      "authors": [
+        "John McCarthy",
+        "Marvin L. Minsky",
+        "Nathaniel Rochester",
+        "Claude E. Shannon"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_027b0a",
+      "source_id": "stratum_1_winters",
+      "title": "Heuristic Problem Solving: The Next Advance in Operations Research (ORSA Nov 1957 / Operations Research 6:1)",
+      "canonical_url": "https://doi.org/10.1287/opre.6.1.1",
+      "published_at": "1957-11-14",
+      "media_type": "paper",
+      "content_sha256": "867fc6fd24d8aa28ad7c7239e153be70d4b01055bc1d7a92314a2c27182dae4b",
+      "authors": [
+        "Herbert A. Simon",
+        "Allen Newell"
+      ],
+      "archive_uri": null
+    },
+    {
+      "artifact_id": "art_69e3d2",
+      "source_id": "stratum_1_winters",
+      "title": "ELIZA—A Computer Program For the Study of Natural Language Communication Between Man and Machine (CACM 9:1, pp. 36–45)",
+      "canonical_url": "https://doi.org/10.1145/365153.365168",
+      "published_at": "1966-01-01",
+      "media_type": "paper",
+      "content_sha256": "b5c6308fa9d6dae8b5b11d089e2c1708b4db5fdd577cb3b5934585bd196a3348",
+      "authors": [
+        "Joseph Weizenbaum"
+      ],
+      "archive_uri": null
+    }
+  ],
+  "edition": "2026.12",
+  "compiled_at": "2026-12-10T07:22:31+00:00"
+}
