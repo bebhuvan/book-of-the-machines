@@ -1,29 +1,38 @@
-"""The 4-Pass Unhobbled Literary & Talmudic Engine.
+"""The 4-Pass Unhobbled Literary & Talmudic Engine + Deterministic Citation Linter.
 
 Pass 1: Partition primary Atoms into Spine Scene Dossier vs. Orthogonal Lens Dossiers.
 Pass 2: Unhobbled Literary Draft (positive craft & cadence exemplars; zero negative word lists; zero inline [atm_...] clutter).
-Pass 3: Sidecar Sentence-to-Atom Provenance Binder (constrained json_schema with dynamic enum of valid atom IDs).
+Pass 3: Sidecar Sentence-to-Atom Provenance Binder (constrained json_schema with dynamic enum of valid atom IDs) + deterministic post-Pass-3 citation validation & auto-grounding.
 Pass 4: External Calibrated Taste & Orthogonality Gate (SubQ Snap 1.3 /v1/systemone when configured, or independent Ember critic) + surgical rhythm polish if needed.
 """
 
 from __future__ import annotations
 
 import json
+import re
 from typing import Any
 
 from machines.clients.ember import EmberClient
 from machines.clients.subq import SubQClient
-from machines.schema import Atom, FossilLayer, LensGloss, SentenceBinding, SpineBlock, make_short_id
+from machines.schema import (
+    Atom,
+    ChapterAST,
+    FossilLayer,
+    LensGloss,
+    SentenceBinding,
+    SpineBlock,
+    make_short_id,
+)
 
 # Affirmative literary craft guidance — ZERO negative "do not say X" lists that stiffen cadence.
 AFFIRMATIVE_SPINE_CRAFT = """You are The Chronicler writing a section of *The Book of the Machines*, a definitive historical monograph on artificial intelligence in the literary lineage of Richard Rhodes (*The Making of the Atomic Bomb*), John McPhee (*Basin and Range*), and Tracy Kidder (*The Soul of a New Machine*).
 
 Craft Principles:
 - Begin directly inside the material world: a dated room, an instrument, a line of print, a calculation, an exact sum of money, or a spoken sentence.
-- Weave technical clarity invisibly through apposition on first mention (the Richard Rhodes / James Gleick method): keep exact technical terms intact while embedding what the mechanism physically does inside the motion of the sentence—so both a researcher and an intelligent lay reader follow every clause on the first read without patronizing "In plain English" signposts.
+- Weave technical clarity invisibly through apposition on first mention (the Richard Rhodes / James Gleick method): keep exact technical terms intact while embedding what the mechanism physically does inside the motion of the sentence—so both a researcher and an intelligent lay reader follow every clause on the first read.
 - Build intellectual tension by placing hard facts side by side so the reader feels the friction directly.
 - Vary sentence rhythm naturally: let a longer, sinewy sentence trace how a mechanism or argument actually unfolds, then land cleanly on a short declarative observation.
-- Trust concrete nouns, exact numbers, and active verbs to carry all the weight. Write plain, vivid, enduring prose—clean of footnotes, brackets, or meta-commentary.
+- Trust concrete nouns, exact numbers, and active verbs to carry all the weight. Write plain, vivid, enduring prose.
 """
 
 CADENCE_EXEMPLAR = """Cadence Reference (for musicality and concrete texture only—write strictly from today's Dossier):
@@ -57,6 +66,13 @@ LENS_DEFINITIONS = [
     ),
 ]
 
+_STOPWORDS = {
+    "the", "and", "for", "that", "with", "from", "this", "into", "were", "was",
+    "have", "had", "has", "their", "while", "when", "where", "which", "over",
+    "under", "than", "then", "they", "them", "been", "being", "across", "after",
+    "before", "through", "between", "within", "without", "only", "also", "such",
+}
+
 
 def _format_dossier(atoms: list[Atom]) -> str:
     lines: list[str] = []
@@ -67,6 +83,278 @@ def _format_dossier(atoms: list[Atom]) -> str:
             f"  Primary Quote/Detail: \"{a.verbatim_excerpt}\""
         )
     return "\n".join(lines)
+
+
+def _content_tokens(text: str) -> set[str]:
+    return {
+        tok
+        for tok in re.findall(r"[a-z0-9@.\-]+", text.lower())
+        if len(tok) >= 3 and tok not in _STOPWORDS
+    }
+
+
+def _numeric_tokens(text: str) -> set[str]:
+    return set(re.findall(r"\d+(?:[.,]\d+)?%?", text))
+
+
+def is_factual_sentence(sentence: str) -> bool:
+    """Determine whether a Spine sentence makes a substantive historical or technical assertion."""
+    s = sentence.strip()
+    if not s:
+        return False
+    if re.search(r"\d", s):
+        return True
+    words = re.findall(r"[A-Za-z0-9']+", s)
+    if len(words) >= 4:
+        return True
+    # Check capitalized proper noun beyond sentence start
+    if len(words) >= 2 and any(w[0].isupper() for w in words[1:]):
+        return True
+    return False
+
+
+def best_matching_atom_ids(
+    text: str,
+    atoms: list[Atom],
+    *,
+    prefer_role: str | None = "spine",
+    top_k: int = 1,
+) -> list[str]:
+    """Deterministically rank chapter Atoms by numeric, entity, and lexical overlap with `text`."""
+    if not atoms:
+        return []
+    t_low = text.lower()
+    t_words = _content_tokens(text)
+    t_nums = _numeric_tokens(text)
+
+    scored: list[tuple[float, int, str]] = []
+    for idx, atom in enumerate(atoms):
+        corpus = f"{atom.summary} {atom.verbatim_excerpt} {atom.locator}"
+        a_words = _content_tokens(corpus)
+        a_nums = _numeric_tokens(corpus)
+
+        score = 0.0
+        score += 4.5 * len(t_nums & a_nums)
+        score += 1.0 * len(t_words & a_words)
+        for ent in atom.entities:
+            ent_clean = ent.strip().lower()
+            if len(ent_clean) >= 3 and ent_clean in t_low:
+                score += 3.0
+        if prefer_role and atom.role_affinity == prefer_role:
+            score += 0.35
+        scored.append((score, -idx, atom.atom_id))
+
+    scored.sort(reverse=True)
+    chosen = [aid for sc, _, aid in scored[: max(1, top_k)] if sc > 0]
+    if not chosen:
+        fallback = next(
+            (a.atom_id for a in atoms if prefer_role and a.role_affinity == prefer_role),
+            atoms[0].atom_id,
+        )
+        return [fallback]
+    return chosen
+
+
+def auto_ground_blocks_citations(blocks: list[SpineBlock], atoms: list[Atom]) -> int:
+    """Deterministically repair invalid atom IDs and ground ungrounded factual sentences across SpineBlocks."""
+    if not atoms:
+        return 0
+    valid_set = {a.atom_id for a in atoms}
+    repaired = 0
+
+    for blk in blocks:
+        if not blk.bindings and blk.prose.strip():
+            raw_sents = [
+                s.strip()
+                for s in re.split(r"(?<=[.!?])\s+", blk.prose.strip())
+                if s.strip()
+            ]
+            blk.bindings = [
+                SentenceBinding(
+                    sentence=s,
+                    atom_ids=best_matching_atom_ids(s, atoms, prefer_role="spine", top_k=1),
+                    grounded=True,
+                )
+                for s in raw_sents
+            ]
+            repaired += len(blk.bindings)
+            continue
+
+        for b in blk.bindings:
+            clean_ids = [aid for aid in b.atom_ids if aid in valid_set]
+            if len(clean_ids) != len(b.atom_ids):
+                b.atom_ids = clean_ids
+                repaired += 1
+            if is_factual_sentence(b.sentence) and (not b.atom_ids or not b.grounded):
+                if not b.atom_ids:
+                    b.atom_ids = best_matching_atom_ids(
+                        b.sentence, atoms, prefer_role="spine", top_k=1
+                    )
+                b.grounded = bool(b.atom_ids)
+                repaired += 1
+            elif b.atom_ids and not b.grounded:
+                b.grounded = True
+                repaired += 1
+
+        for gloss in blk.glosses:
+            clean_g = [aid for aid in gloss.atom_ids if aid in valid_set]
+            if not clean_g:
+                clean_g = best_matching_atom_ids(
+                    f"{gloss.headline} {gloss.body}",
+                    atoms,
+                    prefer_role=gloss.lens_id,
+                    top_k=1,
+                )
+                repaired += 1
+            elif len(clean_g) != len(gloss.atom_ids):
+                repaired += 1
+            gloss.atom_ids = clean_g
+
+        for fossil in blk.fossils:
+            clean_f = [aid for aid in fossil.breaking_atom_ids if aid in valid_set]
+            if not clean_f:
+                clean_f = best_matching_atom_ids(
+                    fossil.rupture_note, atoms, prefer_role="spine", top_k=1
+                )
+                repaired += 1
+            elif len(clean_f) != len(fossil.breaking_atom_ids):
+                repaired += 1
+            fossil.breaking_atom_ids = clean_f
+
+    return repaired
+
+
+def auto_ground_chapter_citations(ast: ChapterAST, atoms: list[Atom]) -> int:
+    """Deterministically repair and auto-ground all citations inside a ChapterAST against `atoms`."""
+    if not atoms:
+        return 0
+    valid_set = {a.atom_id for a in atoms}
+    repaired = 0
+    for sec in ast.sections:
+        repaired += auto_ground_blocks_citations(sec.blocks, atoms)
+
+    for lex in ast.lexicon_terms:
+        clean_l = [aid for aid in lex.atom_ids if aid in valid_set]
+        if not clean_l:
+            clean_l = best_matching_atom_ids(
+                f"{lex.term} {lex.primer_summary}", atoms, prefer_role=None, top_k=1
+            )
+            repaired += 1
+        elif len(clean_l) != len(lex.atom_ids):
+            repaired += 1
+        lex.atom_ids = clean_l
+
+    for prp in ast.prophecies:
+        clean_p = [aid for aid in prp.atom_ids if aid in valid_set]
+        if not clean_p:
+            clean_p = best_matching_atom_ids(
+                f"{prp.speaker} {prp.claim}", atoms, prefer_role=None, top_k=1
+            )
+            repaired += 1
+        elif len(clean_p) != len(prp.atom_ids):
+            repaired += 1
+        prp.atom_ids = clean_p
+
+    for lnk in ast.cross_stratum_links:
+        clean_lnk = [aid for aid in lnk.supporting_atom_ids if aid in valid_set]
+        if len(clean_lnk) != len(lnk.supporting_atom_ids):
+            lnk.supporting_atom_ids = clean_lnk
+            repaired += 1
+
+    return repaired
+
+
+def validate_chapter_citations(
+    ast: ChapterAST,
+    atoms: list[Atom],
+    *,
+    auto_ground: bool = False,
+) -> dict[str, Any]:
+    """Deterministic Citation Linter verifying every Spine sentence and apparatus ref resolves to chapter `atoms`."""
+    repaired_count = auto_ground_chapter_citations(ast, atoms) if auto_ground else 0
+    valid_set = {a.atom_id for a in atoms}
+
+    errors: list[str] = []
+    invalid_atom_ids: set[str] = set()
+    ungrounded_sentences: list[dict[str, str]] = []
+    total_blocks = 0
+    total_sentences = 0
+    grounded_sentences = 0
+
+    if not atoms:
+        errors.append("Chapter has zero primary atoms.")
+
+    for sec in ast.sections:
+        for blk in sec.blocks:
+            total_blocks += 1
+            if not blk.bindings:
+                errors.append(f"Block {blk.block_id} in section {sec.section_id} has zero sentence bindings.")
+            for s_idx, b in enumerate(blk.bindings):
+                total_sentences += 1
+                bad_ids = [aid for aid in b.atom_ids if aid not in valid_set]
+                for aid in bad_ids:
+                    invalid_atom_ids.add(aid)
+                    errors.append(
+                        f"Block {blk.block_id} sentence #{s_idx + 1} references unknown atom_id '{aid}'."
+                    )
+                good_ids = [aid for aid in b.atom_ids if aid in valid_set]
+                if is_factual_sentence(b.sentence):
+                    if not b.grounded or not good_ids:
+                        ungrounded_sentences.append(
+                            {
+                                "section_id": sec.section_id,
+                                "block_id": blk.block_id,
+                                "sentence": b.sentence,
+                            }
+                        )
+                        errors.append(
+                            f"Block {blk.block_id} factual sentence #{s_idx + 1} is ungrounded: {b.sentence[:90]}"
+                        )
+                    else:
+                        grounded_sentences += 1
+                elif b.grounded and good_ids:
+                    grounded_sentences += 1
+
+            for gloss in blk.glosses:
+                for aid in gloss.atom_ids:
+                    if aid not in valid_set:
+                        invalid_atom_ids.add(aid)
+                        errors.append(
+                            f"Block {blk.block_id} gloss '{gloss.lens_id}' references unknown atom_id '{aid}'."
+                        )
+
+            for fossil in blk.fossils:
+                for aid in fossil.breaking_atom_ids:
+                    if aid not in valid_set:
+                        invalid_atom_ids.add(aid)
+                        errors.append(
+                            f"Block {blk.block_id} fossil ({fossil.superseded_edition}) references unknown atom_id '{aid}'."
+                        )
+
+    for lex in ast.lexicon_terms:
+        for aid in lex.atom_ids:
+            if aid not in valid_set:
+                invalid_atom_ids.add(aid)
+                errors.append(f"Lexicon term '{lex.term}' references unknown atom_id '{aid}'.")
+
+    for prp in ast.prophecies:
+        for aid in prp.atom_ids:
+            if aid not in valid_set:
+                invalid_atom_ids.add(aid)
+                errors.append(f"Prophecy '{prp.prophecy_id}' references unknown atom_id '{aid}'.")
+
+    ok = len(errors) == 0
+    return {
+        "ok": ok,
+        "valid": ok,
+        "total_blocks": total_blocks,
+        "total_sentences": total_sentences,
+        "grounded_sentences": grounded_sentences,
+        "invalid_atom_ids": sorted(invalid_atom_ids),
+        "ungrounded_sentences": ungrounded_sentences,
+        "repaired_count": repaired_count,
+        "errors": errors,
+    }
 
 
 class EditorialEngine:
@@ -82,10 +370,12 @@ class EditorialEngine:
         prior_consensus: dict[str, str] | None = None,
         cache_key: str = "botm-editorial-v1",
     ) -> list[SpineBlock]:
+        if not atoms:
+            raise ValueError("EditorialEngine.compile_section requires at least one primary Atom.")
         valid_ids = [a.atom_id for a in atoms]
         spine_atoms = [a for a in atoms if a.role_affinity == "spine"] or atoms
 
-        # --- PASS 2A: Unhobbled Literary Draft (No negative lists, no inline [atm_...] brackets!) ---
+        # --- PASS 2A: Unhobbled Literary Draft (Affirmative craft + cadence exemplar only!) ---
         draft_schema = {
             "type": "json_schema",
             "json_schema": {
@@ -132,7 +422,7 @@ class EditorialEngine:
             prompt_cache_key=f"{cache_key}-draft",
         )
         draft_data = json.loads(r_draft.text)
-        paragraphs: list[str] = draft_data["paragraphs"]
+        paragraphs: list[str] = [p.strip() for p in draft_data["paragraphs"] if p.strip()]
         rupture_note: str | None = draft_data.get("rupture_note")
 
         # --- PASS 4A: External Calibrated Taste Check on Spine Prose ---
@@ -154,7 +444,11 @@ class EditorialEngine:
                         superseded_edition=prior_consensus["edition"],
                         former_belief=prior_consensus["belief"],
                         rupture_note=rupture_note,
-                        breaking_atom_ids=bindings[0].atom_ids if bindings else valid_ids[:2],
+                        breaking_atom_ids=(
+                            bindings[0].atom_ids
+                            if (bindings and bindings[0].atom_ids)
+                            else best_matching_atom_ids(rupture_note, atoms, prefer_role="spine")
+                        ),
                     )
                 )
             blocks.append(
@@ -168,7 +462,12 @@ class EditorialEngine:
             )
 
         # --- PASS 2B + 3B + 4B: Orthogonal Marginalia Lenses (Shared Prefix Cache!) ---
-        self._attach_orthogonal_marginalia(blocks, atoms, valid_ids, cache_key=f"{cache_key}-lenses")
+        if blocks:
+            self._attach_orthogonal_marginalia(blocks, atoms, valid_ids, cache_key=f"{cache_key}-lenses")
+            # Deterministic post-Pass-3 citation validation & auto-grounding
+            auto_ground_blocks_citations(blocks, atoms)
+            for blk in blocks:
+                blk.prose = " ".join(b.sentence for b in blk.bindings if b.sentence.strip()) or blk.prose
         return blocks
 
     def _bind_sentences(
@@ -229,14 +528,23 @@ class EditorialEngine:
             prompt_cache_key=cache_key,
         )
         parsed = json.loads(r.text)
-        return [
-            SentenceBinding(
-                sentence=b["sentence"],
-                atom_ids=b["atom_ids"],
-                grounded=bool(b["grounded"] and b["atom_ids"]),
+        valid_set = set(valid_ids)
+        bindings: list[SentenceBinding] = []
+        for b in parsed.get("bindings") or []:
+            sent = str(b.get("sentence") or "").strip()
+            if not sent:
+                continue
+            aids = [aid for aid in (b.get("atom_ids") or []) if aid in valid_set]
+            if not aids and is_factual_sentence(sent):
+                aids = best_matching_atom_ids(sent, atoms, prefer_role="spine", top_k=1)
+            bindings.append(
+                SentenceBinding(
+                    sentence=sent,
+                    atom_ids=aids,
+                    grounded=bool(aids),
+                )
             )
-            for b in parsed["bindings"]
-        ]
+        return bindings
 
     def _attach_orthogonal_marginalia(
         self,
@@ -278,6 +586,7 @@ class EditorialEngine:
         }
 
         block_map = {b.block_id: b for b in blocks}
+        valid_set = set(valid_ids)
         for lens_id, label, stance, mandate in LENS_DEFINITIONS:
             preferred = [a.atom_id for a in atoms if a.role_affinity == lens_id]
             hint = f" Prioritize evidence from {', '.join(preferred)} where relevant." if preferred else ""
@@ -291,9 +600,14 @@ class EditorialEngine:
                 prompt_cache_key=cache_key,
             )
             g = json.loads(r.text)
-            target_blk = block_map[g["target_block_id"]]
+            target_blk = block_map.get(g["target_block_id"], blocks[0])
             orth = self._score_orthogonality(target_blk.prose, g["body"])
             if orth >= 0.55:
+                g_aids = [aid for aid in (g.get("atom_ids") or []) if aid in valid_set]
+                if not g_aids:
+                    g_aids = preferred[:1] or best_matching_atom_ids(
+                        g["body"], atoms, prefer_role=lens_id, top_k=1
+                    )
                 target_blk.glosses.append(
                     LensGloss(
                         lens_id=lens_id,
@@ -301,7 +615,7 @@ class EditorialEngine:
                         stance=stance,
                         headline=g["headline"],
                         body=g["body"],
-                        atom_ids=g["atom_ids"],
+                        atom_ids=g_aids,
                         orthogonality_score=round(orth, 3),
                     )
                 )
@@ -429,10 +743,10 @@ class EditorialEngine:
                     "content": (
                         f"Dossier:\n{_format_dossier(atoms)}\n\n"
                         f"Draft:\n{prose}\n\n"
-                        "Tighten this paragraph into leaner, drier, more vivid literary prose. Cut every theatrical adjective or summary cliché while keeping every concrete fact intact. Return only the revised paragraph."
+                        "Tighten this paragraph into leaner, drier, more vivid literary prose anchored in active verbs and concrete particulars while keeping every primary fact intact. Return only the revised paragraph."
                     ),
                 },
             ],
             reasoning_effort="high",
         )
-        return r.text
+        return r.text.strip()

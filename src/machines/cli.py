@@ -6,6 +6,7 @@ import argparse
 import hashlib
 import json
 import re
+import sys
 from pathlib import Path
 
 import yaml
@@ -13,8 +14,12 @@ import yaml
 from machines.clients.ember import EmberClient
 from machines.clients.subq import SubQClient
 from machines.config import Settings, assert_disk_headroom, free_disk_gb
+from machines.exporters import build_documentary_radio, build_epub, validate_epub
+from machines.pipeline.chapter_compiler import ChapterCompiler
 from machines.pipeline.editorial import EditorialEngine
-from machines.schema import Artifact, Atom, SpineBlock, make_short_id
+from machines.pipeline.indexer import index_corpus_to_sqlite
+from machines.pipeline.lifecycle import run_forage, run_molt, run_synthesize
+from machines.schema import Artifact, Atom, SpineBlock, discover_chapter_dirs, make_short_id
 from machines.store import LedgerStore, utc_now_iso
 from machines.svg import render_r1_dual_monograph_svg
 
@@ -68,7 +73,12 @@ def cmd_status(settings: Settings) -> None:
     print(f"Meta API key   : {'configured' if settings.meta_api_key else 'MISSING'} ({settings.meta_model})")
     print(f"SubQ API key   : {'configured' if settings.subq_api_key else 'not set (using Ember critic fallback)'}")
     print(f"Strata defined : {len(strata_cfg)} (Stratum 0 Antiquity-1942 -> Stratum III Living Canopy)")
-    print(f"Watched sources: {synced} synced | Ledger: {counts['artifacts']} artifacts, {counts['atoms']} atoms, {counts['prophecies']} prophecies")
+    print(
+        f"Watched sources: {synced} synced | Ledger: {counts.get('chapters', 0)} chapters, "
+        f"{counts['artifacts']} artifacts, {counts['atoms']} atoms, "
+        f"{counts.get('lexicon', 0)} lexicon terms, {counts['prophecies']} prophecies"
+    )
+    print(f"Corpus bundles : {len(discover_chapter_dirs(settings.corpus_dir))} compiled in {settings.corpus_dir / 'strata'}")
 
 
 def cmd_syllabus(settings: Settings) -> None:
@@ -408,6 +418,55 @@ def cmd_demo_chapter(settings: Settings, with_plate: bool = True) -> None:
             subq.close()
 
 
+def _load_web_builder(settings: Settings):
+    root_str = str(settings.root_dir)
+    if root_str not in sys.path:
+        sys.path.insert(0, root_str)
+    from web.compiler import build_web_monograph
+
+    return build_web_monograph
+
+
+def cmd_build_outputs(
+    settings: Settings,
+    *,
+    web_out_dir: Path | None = None,
+    epub_out: Path | None = None,
+    radio_out_dir: Path | None = None,
+    render_audio: bool = True,
+) -> dict[str, object]:
+    dist_dir = settings.root_dir / "dist"
+    dist_dir.mkdir(parents=True, exist_ok=True)
+    target_epub = epub_out or (dist_dir / "book-of-the-machines.epub")
+    readers_epub = dist_dir / "book-of-the-machines-readers.epub"
+    target_radio = radio_out_dir or (dist_dir / "radio")
+    target_web = web_out_dir or (settings.root_dir / "web" / "dist")
+
+    epub_res = build_epub(settings.corpus_dir, target_epub, cut="talmudic")
+    epub_val = validate_epub(target_epub)
+    if not epub_val.get("valid", epub_val.get("ok", False)):
+        raise RuntimeError(f"EPUB validation failed: {epub_val}")
+    build_epub(settings.corpus_dir, readers_epub, cut="readers")
+
+    radio_res = build_documentary_radio(
+        settings.corpus_dir,
+        target_radio,
+        render_audio=render_audio,
+    )
+    build_web_monograph = _load_web_builder(settings)
+    web_res = build_web_monograph(
+        corpus_dir=settings.corpus_dir,
+        out_dir=target_web,
+        root_dir=settings.root_dir,
+    )
+    return {
+        "epub": epub_res,
+        "epub_validation": epub_val,
+        "radio": radio_res,
+        "web": web_res,
+    }
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(prog="machines", description="The Book of the Machines CLI")
     sub = parser.add_subparsers(dest="cmd", required=True)
@@ -419,6 +478,43 @@ def main() -> None:
     p_drop.add_argument("--note", default="", help="Why it matters")
     p_demo = sub.add_parser("demo-chapter", help="Compile a full 4-pass Swiss Talmudic specimen section")
     p_demo.add_argument("--no-plate", action="store_true", help="Skip Muse Image frontispiece call")
+
+    p_forage = sub.add_parser("forage", help="Poll cursor-tracked primary sources + founder inbox and mine Atoms")
+    p_forage.add_argument("--source", action="append", dest="sources", help="Filter specific source_id(s)")
+    p_forage.add_argument("--max-items", type=int, default=5, help="Max items per source")
+    p_forage.add_argument("--download-media", action="store_true", help="Download PDFs / 10-min podcast WAVs")
+
+    p_synth = sub.add_parser("synthesize", help="Cluster unassigned Atoms into Spores/Chapters and build outputs")
+    p_synth.add_argument("--chapter", type=int, default=None, help="Target syllabus chapter number")
+    p_synth.add_argument("--max-atoms", type=int, default=24, help="Max unassigned atoms per tick")
+    p_synth.add_argument("--with-frontispiece", action="store_true", help="Generate Muse Image chapter frontispiece")
+    p_synth.add_argument("--no-build", action="store_true", help="Skip Web/ePub/Radio export step")
+
+    p_molt = sub.add_parser("molt", help="Run Whole-Codex SubQ Savant 1.4 synthesis, prophecy evaluation, and fossil linking")
+    p_molt.add_argument("--dry-run", action="store_true", help="Write codex_synthesis.json without modifying chapter ASTs")
+    p_molt.add_argument("--no-reindex", action="store_true", help="Skip SQLite reindex after molt")
+
+    sub.add_parser("index", help="Deterministically rebuild state/ledger.db from Git-tracked corpus/")
+
+    p_comp = sub.add_parser("compile-chapter", help="Compile a syllabus chapter (1..14) into corpus/strata/")
+    p_comp.add_argument("chapter_number", type=int, help="Syllabus chapter number (1..14)")
+    p_comp.add_argument("--sections", type=int, default=2, help="Number of narrative sections (2 or 3)")
+    p_comp.add_argument("--no-frontispiece", action="store_true", help="Skip Muse Image frontispiece generation")
+
+    p_web = sub.add_parser("build-web", help="Compile static 3-column Swiss Talmudic Web Monograph")
+    p_web.add_argument("--out-dir", type=Path, default=None, help="Output directory (default: web/dist)")
+
+    p_epub = sub.add_parser("export-epub", help="Export nightly EPUB 3.0 monograph")
+    p_epub.add_argument("--out", type=Path, default=None, help="Output .epub path (default: dist/book-of-the-machines.epub)")
+    p_epub.add_argument("--cut", choices=["talmudic", "readers"], default="talmudic", help="Edition cut")
+
+    p_radio = sub.add_parser("export-radio", help="Export Documentary Radio Podcast RSS feed, cue sheets, and MP3s")
+    p_radio.add_argument("--out-dir", type=Path, default=None, help="Output directory (default: dist/radio)")
+    p_radio.add_argument("--base-url", default="https://machines.press/radio", help="Public base URL for RSS enclosures")
+    p_radio.add_argument("--no-audio", action="store_true", help="Skip MP3 audio synthesis")
+
+    p_all = sub.add_parser("build-all", help="Index corpus/ into SQLite and compile ePub, Radio RSS, and Swiss Web Monograph")
+    p_all.add_argument("--no-audio", action="store_true", help="Skip MP3 audio synthesis")
 
     args = parser.parse_args()
     settings = Settings.load()
@@ -432,6 +528,74 @@ def main() -> None:
         cmd_drop(settings, args.item, args.note)
     elif args.cmd == "demo-chapter":
         cmd_demo_chapter(settings, with_plate=not args.no_plate)
+    elif args.cmd == "forage":
+        res = run_forage(
+            settings,
+            source_ids=args.sources,
+            max_items_per_source=args.max_items,
+            download_media=args.download_media,
+        )
+        print(json.dumps(res, indent=2))
+    elif args.cmd == "synthesize":
+        res = run_synthesize(
+            settings,
+            chapter_number=args.chapter,
+            max_atoms=args.max_atoms,
+            with_frontispiece=args.with_frontispiece,
+        )
+        if not args.no_build and discover_chapter_dirs(settings.corpus_dir):
+            res["outputs"] = cmd_build_outputs(settings)
+        print(json.dumps(res, indent=2, default=str))
+    elif args.cmd == "molt":
+        res = run_molt(
+            settings,
+            apply_to_chapters=not args.dry_run,
+            reindex=not args.no_reindex,
+        )
+        print(json.dumps(res, indent=2, default=str))
+    elif args.cmd == "index":
+        res = index_corpus_to_sqlite(settings)
+        print(json.dumps(res, indent=2))
+    elif args.cmd == "compile-chapter":
+        subq = SubQClient(settings.subq_api_key, settings.subq_base_url) if settings.subq_api_key else None
+        try:
+            with EmberClient(settings.meta_api_key, settings.meta_base_url, settings.meta_model) as ember:
+                compiler = ChapterCompiler(ember=ember, subq=subq)
+                ch_dir, ast = compiler.compile_syllabus_chapter(
+                    args.chapter_number,
+                    corpus_dir=settings.corpus_dir,
+                    section_count=args.sections,
+                    with_frontispiece=not args.no_frontispiece,
+                )
+                print(f"Compiled Ch.{ast.chapter_number:02d} ({ast.title}) -> {ch_dir}")
+        finally:
+            if subq is not None:
+                subq.close()
+    elif args.cmd == "build-web":
+        build_web_monograph = _load_web_builder(settings)
+        out_dir = args.out_dir or (settings.root_dir / "web" / "dist")
+        res = build_web_monograph(corpus_dir=settings.corpus_dir, out_dir=out_dir, root_dir=settings.root_dir)
+        print(json.dumps(res, indent=2, default=str))
+    elif args.cmd == "export-epub":
+        out_path = args.out or (settings.root_dir / "dist" / f"book-of-the-machines-{args.cut}.epub" if args.cut != "talmudic" else settings.root_dir / "dist" / "book-of-the-machines.epub")
+        res = build_epub(settings.corpus_dir, out_path, cut=args.cut)
+        val = validate_epub(out_path)
+        print(json.dumps({"export": res, "validation": val}, indent=2, default=str))
+        if not val.get("valid", val.get("ok", False)):
+            raise SystemExit(1)
+    elif args.cmd == "export-radio":
+        out_dir = args.out_dir or (settings.root_dir / "dist" / "radio")
+        res = build_documentary_radio(
+            settings.corpus_dir,
+            out_dir,
+            base_url=args.base_url,
+            render_audio=not args.no_audio,
+        )
+        print(json.dumps(res, indent=2, default=str))
+    elif args.cmd == "build-all":
+        idx_res = index_corpus_to_sqlite(settings)
+        out_res = cmd_build_outputs(settings, render_audio=not args.no_audio)
+        print(json.dumps({"index": idx_res, "outputs": out_res}, indent=2, default=str))
 
 
 if __name__ == "__main__":

@@ -168,3 +168,97 @@ class EmberClient:
         if r.status_code >= 400:
             raise RuntimeError(f"Muse Voice Transcribe HTTP {r.status_code}: {r.text[:500]}")
         return r.json()
+
+    def mine_pdf_images(
+        self,
+        png_paths: list[Path],
+        system_prompt: str,
+        user_prompt: str,
+        *,
+        reasoning_effort: str = "low",
+        response_format: dict[str, Any] | None = None,
+        prompt_cache_key: str | None = None,
+    ) -> LLMCallResult:
+        """Send rendered 180-DPI PDF page PNGs as base64 image_url content blocks to muse-ember-1.1."""
+        if not png_paths:
+            raise ValueError("png_paths must contain at least one PNG file path.")
+        user_content: list[dict[str, Any]] = [{"type": "text", "text": user_prompt}]
+        for p in png_paths:
+            b64_png = base64.b64encode(Path(p).read_bytes()).decode("ascii")
+            user_content.append(
+                {
+                    "type": "image_url",
+                    "image_url": {"url": f"data:image/png;base64,{b64_png}"},
+                }
+            )
+        return self.chat(
+            messages=[
+                {"role": "system", "content": system_prompt},
+                {"role": "user", "content": user_content},
+            ],
+            reasoning_effort=reasoning_effort,
+            response_format=response_format,
+            prompt_cache_key=prompt_cache_key,
+        )
+
+    def mine_audio_wav(
+        self,
+        wav_path: Path,
+        system_prompt: str,
+        user_prompt: str,
+        *,
+        reasoning_effort: str = "low",
+        response_format: dict[str, Any] | None = None,
+        prompt_cache_key: str | None = None,
+    ) -> LLMCallResult:
+        """Mine a <=10-min 16kHz mono PCM WAV natively via input_audio, with diarize_wav fallback on 4xx."""
+        wav_file = Path(wav_path)
+        b64_wav = base64.b64encode(wav_file.read_bytes()).decode("ascii")
+        user_content: list[dict[str, Any]] = [
+            {"type": "text", "text": user_prompt},
+            {
+                "type": "input_audio",
+                "input_audio": {"data": b64_wav, "format": "wav"},
+            },
+        ]
+        try:
+            return self.chat(
+                messages=[
+                    {"role": "system", "content": system_prompt},
+                    {"role": "user", "content": user_content},
+                ],
+                reasoning_effort=reasoning_effort,
+                response_format=response_format,
+                prompt_cache_key=prompt_cache_key,
+            )
+        except RuntimeError as exc:
+            err_msg = str(exc)
+            is_format_4xx = err_msg.startswith("HTTP 4") and not err_msg.startswith(
+                ("HTTP 401", "HTTP 403")
+            )
+            if not is_format_4xx:
+                raise
+            asr = self.diarize_wav(wav_file)
+            turns = asr.get("turns") or []
+            if turns:
+                lines = [
+                    f"[{t.get('startMs', 0)}ms-{t.get('endMs', 0)}ms] Speaker {t.get('speaker', '?')}: {t.get('transcript', '')}"
+                    for t in turns
+                ]
+                transcript_text = "\n".join(lines)
+            else:
+                transcript_text = str(
+                    asr.get("transcript") or "(no discernible speech in audio chunk)"
+                )
+            return self.chat(
+                messages=[
+                    {"role": "system", "content": system_prompt},
+                    {
+                        "role": "user",
+                        "content": f"{user_prompt}\n\n[DIARIZED AUDIO TRANSCRIPT]\n{transcript_text}",
+                    },
+                ],
+                reasoning_effort=reasoning_effort,
+                response_format=response_format,
+                prompt_cache_key=prompt_cache_key,
+            )

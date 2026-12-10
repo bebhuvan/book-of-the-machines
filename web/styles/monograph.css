@@ -1,0 +1,1727 @@
+/* ==========================================================================
+   THE BOOK OF THE MACHINES — SWISS MINIMALIST MONOGRAPH STYLESHEET
+   Pure monochrome + Signal Vermilion. Zero shadows, zero blurs, 1px rules.
+   ========================================================================== */
+
+:root,
+[data-theme="light"] {
+  --surface: #FAFAFA;
+  --surface-rail: #F4F4F5;
+  --ink: #0A0A0B;
+  --ink-muted: #52525B;
+  --ink-fossil: #71717A;
+  --rule: #E4E4E7;
+  --signal: #FF3B00;
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --surface: #09090B;
+  --surface-rail: #111113;
+  --ink: #F4F4F5;
+  --ink-muted: #A1A1AA;
+  --ink-fossil: #71717A;
+  --rule: #27272A;
+  --signal: #FF440A;
+  color-scheme: dark;
+}
+
+:root {
+  --font-spine: "Newsreader", "Source Serif 4", "Iowan Old Style", Georgia, serif;
+  --font-marginalia: "Geist", "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-apparatus: "JetBrains Mono", "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--surface);
+  color: var(--ink);
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+}
+
+body {
+  margin: 0;
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-spine);
+  font-size: 19px;
+  line-height: 1.68;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:focus-visible,
+button:focus-visible,
+select:focus-visible,
+input:focus-visible,
+summary:focus-visible,
+.lex-term:focus-visible {
+  outline: 1px solid var(--signal);
+  outline-offset: 2px;
+}
+
+/* ==========================================================================
+   APPARATUS TYPOGRAPHY HELPERS
+   ========================================================================== */
+
+.apparatus,
+.kicker,
+.mono-tag,
+.mono-id,
+.mono-coord {
+  font-family: var(--font-apparatus);
+  font-size: 11.5px;
+  letter-spacing: 0.06em;
+  font-variant-numeric: tabular-nums;
+}
+
+.kicker {
+  text-transform: uppercase;
+  color: var(--signal);
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   TOP NAVIGATION & STICKY SWISS APPARATUS BAR
+   ========================================================================== */
+
+.top-bar {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  background: var(--surface);
+  border-bottom: 1px solid var(--ink);
+}
+
+.top-bar-inner {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 10px 36px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+}
+
+.brand-cluster {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-apparatus);
+  font-size: 11.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-variant-numeric: tabular-nums;
+}
+
+.brand-mark {
+  font-weight: 700;
+  color: var(--ink);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand-dot {
+  width: 7px;
+  height: 7px;
+  background: var(--signal);
+  display: inline-block;
+}
+
+.breadcrumb-sep {
+  color: var(--ink-fossil);
+}
+
+.breadcrumb-stratum {
+  color: var(--ink-muted);
+}
+
+.breadcrumb-stratum:hover {
+  color: var(--signal);
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  font-family: var(--font-apparatus);
+  font-size: 11.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-variant-numeric: tabular-nums;
+}
+
+.nav-link {
+  color: var(--ink-muted);
+  padding: 3px 0;
+  border-bottom: 1px solid transparent;
+}
+
+.nav-link:hover,
+.nav-link.is-active {
+  color: var(--ink);
+  border-bottom-color: var(--signal);
+}
+
+.nav-link--signal {
+  color: var(--signal);
+}
+
+/* Second row inside sticky chapter apparatus bar */
+.chapter-controls-row {
+  border-top: 1px solid var(--rule);
+  background: var(--surface-rail);
+}
+
+.chapter-controls-inner {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 8px 36px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 18px;
+}
+
+.control-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.control-label {
+  font-family: var(--font-apparatus);
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-fossil);
+  margin-right: 4px;
+}
+
+.swiss-btn {
+  appearance: none;
+  background: transparent;
+  color: var(--ink-muted);
+  border: 1px solid var(--rule);
+  border-radius: 0;
+  box-shadow: none;
+  padding: 4px 9px;
+  font-family: var(--font-apparatus);
+  font-size: 10.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+  line-height: 1.3;
+}
+
+.swiss-btn:hover {
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
+.swiss-btn.is-active,
+.swiss-btn[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--surface);
+  border-color: var(--ink);
+}
+
+.swiss-btn--signal.is-active,
+.swiss-btn--signal[aria-pressed="true"] {
+  border-bottom: 2px solid var(--signal);
+}
+
+.chapter-switcher {
+  appearance: none;
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--rule);
+  border-radius: 0;
+  box-shadow: none;
+  padding: 4px 24px 4px 9px;
+  font-family: var(--font-apparatus);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  font-variant-numeric: tabular-nums;
+  max-width: 280px;
+  cursor: pointer;
+}
+
+.chapter-switcher:hover {
+  border-color: var(--ink);
+}
+
+/* ==========================================================================
+   PAGE CONTAINER & ARCHITECTURAL HEADERS
+   ========================================================================== */
+
+.page-shell {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 52px 36px 96px;
+}
+
+.cover-header {
+  border-bottom: 1px solid var(--ink);
+  padding-bottom: 36px;
+  margin-bottom: 0;
+  display: grid;
+  grid-template-columns: 62% 38%;
+  gap: 0;
+}
+
+.cover-main {
+  padding-right: 36px;
+}
+
+.cover-epigraph-col {
+  border-left: 1px solid var(--rule);
+  padding-left: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.cover-title {
+  font-family: var(--font-spine);
+  font-size: 52px;
+  font-weight: 500;
+  letter-spacing: -0.025em;
+  line-height: 1.06;
+  margin: 12px 0 16px;
+}
+
+.cover-subtitle {
+  font-family: var(--font-marginalia);
+  font-size: 16px;
+  line-height: 1.56;
+  color: var(--ink-muted);
+  margin: 0;
+  max-width: 58ch;
+}
+
+.epigraph {
+  margin: 0;
+  padding: 0;
+}
+
+.epigraph-quote {
+  font-family: var(--font-spine);
+  font-style: italic;
+  font-size: 16.5px;
+  line-height: 1.6;
+  color: var(--ink);
+  margin: 0 0 12px;
+}
+
+.epigraph-cite {
+  display: block;
+  font-family: var(--font-apparatus);
+  font-style: normal;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-fossil);
+}
+
+/* ==========================================================================
+   TELEMETRY STRIP
+   ========================================================================== */
+
+.telemetry-strip {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  border-bottom: 1px solid var(--ink);
+  background: var(--surface-rail);
+  margin-bottom: 48px;
+}
+
+.telemetry-cell {
+  padding: 16px 20px;
+  border-right: 1px solid var(--rule);
+}
+
+.telemetry-cell:last-child {
+  border-right: none;
+}
+
+.telemetry-label {
+  font-family: var(--font-apparatus);
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-fossil);
+  margin-bottom: 6px;
+}
+
+.telemetry-value {
+  font-family: var(--font-apparatus);
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+
+.telemetry-value--signal {
+  color: var(--signal);
+}
+
+.telemetry-note {
+  font-family: var(--font-apparatus);
+  font-size: 10px;
+  letter-spacing: 0.05em;
+  color: var(--ink-muted);
+  margin-top: 2px;
+}
+
+/* ==========================================================================
+   STRATA INDEX (COVER PAGE)
+   ========================================================================== */
+
+.stratum-block {
+  border-top: 1px solid var(--ink);
+  padding: 28px 0 44px;
+}
+
+.stratum-block:first-of-type {
+  border-top: none;
+  padding-top: 0;
+}
+
+.stratum-grid {
+  display: grid;
+  grid-template-columns: 26% 74%;
+  gap: 0;
+}
+
+.stratum-meta {
+  padding-right: 28px;
+}
+
+.stratum-roman-tag {
+  font-family: var(--font-apparatus);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--signal);
+  margin-bottom: 6px;
+}
+
+.stratum-title {
+  font-family: var(--font-spine);
+  font-size: 28px;
+  font-weight: 500;
+  line-height: 1.18;
+  margin: 0 0 8px;
+}
+
+.stratum-span {
+  font-family: var(--font-apparatus);
+  font-size: 11.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin-bottom: 10px;
+}
+
+.stratum-desc {
+  font-family: var(--font-marginalia);
+  font-size: 13.5px;
+  line-height: 1.52;
+  color: var(--ink-muted);
+  margin: 0;
+}
+
+.syllabus-list {
+  border-left: 1px solid var(--rule);
+  padding-left: 28px;
+}
+
+.chapter-row {
+  display: grid;
+  grid-template-columns: 84px minmax(0, 1fr) 230px;
+  gap: 20px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--rule);
+  align-items: baseline;
+}
+
+.chapter-row:first-child {
+  padding-top: 0;
+}
+
+.chapter-row--compiled:hover .chapter-row-title {
+  color: var(--signal);
+}
+
+.chapter-row--planned {
+  color: var(--ink-fossil);
+}
+
+.chapter-num-col {
+  font-family: var(--font-apparatus);
+  font-size: 11.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-variant-numeric: tabular-nums;
+}
+
+.chapter-num {
+  font-weight: 700;
+  color: var(--ink);
+  display: block;
+}
+
+.chapter-row--planned .chapter-num {
+  color: var(--ink-fossil);
+}
+
+.chapter-status-tag {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 9.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.chapter-status-tag--compiled {
+  color: var(--signal);
+}
+
+.chapter-status-tag--planned {
+  color: var(--ink-fossil);
+}
+
+.chapter-row-title {
+  font-family: var(--font-spine);
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.24;
+  margin: 0 0 4px;
+  color: var(--ink);
+}
+
+.chapter-row--planned .chapter-row-title {
+  color: var(--ink-muted);
+}
+
+.chapter-row-sub {
+  font-family: var(--font-marginalia);
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--ink-muted);
+  margin: 0 0 6px;
+}
+
+.chapter-row--planned .chapter-row-sub {
+  color: var(--ink-fossil);
+}
+
+.chapter-row-span {
+  font-family: var(--font-apparatus);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-fossil);
+}
+
+.chapter-metrics-col {
+  font-family: var(--font-apparatus);
+  font-size: 10.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.plate-badge {
+  display: inline-block;
+  align-self: flex-end;
+  border: 1px solid var(--rule);
+  padding: 2px 7px;
+  color: var(--ink-muted);
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.chapter-counts {
+  color: var(--ink-fossil);
+}
+
+/* ==========================================================================
+   CHAPTER OPENER & VISUAL PLATES (FRONTISPIECE + INLINE SVG)
+   ========================================================================== */
+
+.chapter-header {
+  border-bottom: 1px solid var(--ink);
+  padding-bottom: 28px;
+  margin-bottom: 36px;
+}
+
+.chapter-title {
+  font-family: var(--font-spine);
+  font-size: 44px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.12;
+  margin: 10px 0 10px;
+}
+
+.chapter-subtitle {
+  font-family: var(--font-marginalia);
+  font-size: 16px;
+  line-height: 1.52;
+  color: var(--ink-muted);
+  margin: 0;
+  max-width: 68ch;
+}
+
+.chapter-epigraph {
+  margin: 22px 0 0;
+  padding: 14px 0 0 18px;
+  border-left: 2px solid var(--signal);
+  max-width: 64ch;
+}
+
+.chapter-anchor-strip {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--rule);
+  font-family: var(--font-marginalia);
+  font-size: 13.5px;
+  line-height: 1.52;
+  color: var(--ink-muted);
+  max-width: 78ch;
+}
+
+.chapter-anchor-strip strong {
+  font-family: var(--font-apparatus);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin-right: 8px;
+}
+
+.visual-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.65fr;
+  gap: 32px;
+  align-items: start;
+  padding-bottom: 36px;
+  border-bottom: 1px solid var(--rule);
+  margin-bottom: 36px;
+}
+
+.visual-grid--single {
+  grid-template-columns: 1fr;
+}
+
+.frontispiece,
+.figure-plate {
+  margin: 0;
+}
+
+.frontispiece img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid var(--rule);
+  background: var(--surface-rail);
+}
+
+.section-figure-wrap {
+  padding: 28px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.svg-plate {
+  border: 1px solid var(--rule);
+  background: var(--surface);
+  overflow-x: auto;
+}
+
+.svg-plate svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Dark-mode architectural SVG adaptation: preserves #FF3B00 / #FF440A vermilion untouched */
+[data-theme="dark"] .svg-plate {
+  background: var(--surface-rail);
+}
+
+[data-theme="dark"] .svg-plate svg rect[fill="#FAFAFA"],
+[data-theme="dark"] .svg-plate svg rect[fill="#fafafa"],
+[data-theme="dark"] .svg-plate svg rect[fill="#FFFFFF"],
+[data-theme="dark"] .svg-plate svg rect[fill="#ffffff"] {
+  fill: var(--surface-rail);
+}
+
+[data-theme="dark"] .svg-plate svg [stroke="#0A0A0B"],
+[data-theme="dark"] .svg-plate svg [stroke="#0a0a0b"],
+[data-theme="dark"] .svg-plate svg [stroke="#18181B"],
+[data-theme="dark"] .svg-plate svg [stroke="#000000"] {
+  stroke: var(--ink);
+}
+
+[data-theme="dark"] .svg-plate svg [fill="#0A0A0B"],
+[data-theme="dark"] .svg-plate svg [fill="#0a0a0b"],
+[data-theme="dark"] .svg-plate svg [fill="#18181B"],
+[data-theme="dark"] .svg-plate svg [fill="#000000"] {
+  fill: var(--ink);
+}
+
+[data-theme="dark"] .svg-plate svg [stroke="#52525B"],
+[data-theme="dark"] .svg-plate svg [stroke="#52525b"] {
+  stroke: var(--ink-muted);
+}
+
+[data-theme="dark"] .svg-plate svg [fill="#52525B"],
+[data-theme="dark"] .svg-plate svg [fill="#52525b"] {
+  fill: var(--ink-muted);
+}
+
+[data-theme="dark"] .svg-plate svg [stroke="#E4E4E7"],
+[data-theme="dark"] .svg-plate svg [stroke="#e4e4e7"],
+[data-theme="dark"] .svg-plate svg [stroke="#D4D4D8"],
+[data-theme="dark"] .svg-plate svg [stroke="#d4d4d8"] {
+  stroke: var(--rule);
+}
+
+[data-theme="dark"] .svg-plate svg [fill="#E4E4E7"],
+[data-theme="dark"] .svg-plate svg [fill="#e4e4e7"] {
+  fill: var(--rule);
+}
+
+[data-theme="dark"] .svg-plate svg [stroke="#FF3B00"],
+[data-theme="dark"] .svg-plate svg [stroke="#ff3b00"] {
+  stroke: var(--signal);
+}
+
+[data-theme="dark"] .svg-plate svg [fill="#FF3B00"],
+[data-theme="dark"] .svg-plate svg [fill="#ff3b00"] {
+  fill: var(--signal);
+}
+
+.plate-caption {
+  margin-top: 9px;
+  font-family: var(--font-apparatus);
+  font-size: 10.5px;
+  line-height: 1.5;
+  letter-spacing: 0.05em;
+  color: var(--ink-fossil);
+}
+
+.plate-caption-id {
+  color: var(--signal);
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-right: 6px;
+}
+
+.plate-caption-title {
+  color: var(--ink);
+  font-weight: 600;
+  margin-right: 6px;
+}
+
+/* ==========================================================================
+   SECTION HEADINGS & 3-COLUMN SWISS TALMUDIC LAYOUT (14% · 54% · 32%)
+   ========================================================================== */
+
+.chapter-section {
+  margin-bottom: 16px;
+}
+
+.section-heading-row {
+  display: grid;
+  grid-template-columns: 14% 86%;
+  padding: 26px 0 14px;
+  border-bottom: 1px solid var(--ink);
+  align-items: baseline;
+}
+
+.section-num-label {
+  font-family: var(--font-apparatus);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--signal);
+  padding-right: 20px;
+}
+
+.section-title {
+  font-family: var(--font-spine);
+  font-size: 26px;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  line-height: 1.24;
+  margin: 0;
+}
+
+.talmud-row {
+  display: grid;
+  grid-template-columns: 14% 54% 32%;
+  gap: 0;
+  padding: 28px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.talmud-row:target {
+  border-top: 1px solid var(--signal);
+}
+
+/* Column 1 — Coordinate Rail (14%) */
+.coord-rail {
+  padding-right: 20px;
+  padding-top: 4px;
+  font-family: var(--font-apparatus);
+  font-size: 11.5px;
+  letter-spacing: 0.06em;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-fossil);
+}
+
+.mono-coord {
+  color: var(--ink);
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.mono-sub {
+  font-size: 10.5px;
+  line-height: 1.45;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+  word-break: break-word;
+}
+
+.prov-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--ink-muted);
+}
+
+.prov-dot {
+  width: 5px;
+  height: 5px;
+  background: var(--signal);
+  display: inline-block;
+}
+
+.xref-badges {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.xref-badge {
+  display: inline-block;
+  border: 1px solid var(--rule);
+  border-left: 2px solid var(--signal);
+  padding: 3px 6px;
+  font-size: 9.5px;
+  line-height: 1.35;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--ink);
+  background: var(--surface-rail);
+}
+
+.xref-badge:hover {
+  border-color: var(--signal);
+  color: var(--signal);
+}
+
+/* Column 2 — Literary Spine (54%) */
+.spine-col {
+  padding-right: 32px;
+}
+
+.spine-p {
+  font-family: var(--font-spine);
+  font-size: 19px;
+  line-height: 1.68;
+  max-width: 65ch;
+  margin: 0;
+  color: var(--ink);
+}
+
+/* Fossil Strata (<details open class="fossil-details">) */
+.fossil-details {
+  border-left: 2px solid var(--ink-fossil);
+  padding: 2px 0 6px 14px;
+  margin: 0 0 18px;
+  max-width: 65ch;
+}
+
+.fossil-summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  user-select: none;
+}
+
+.fossil-summary::-webkit-details-marker {
+  display: none;
+}
+
+.fossil-summary::before {
+  content: "▾";
+  font-family: var(--font-apparatus);
+  font-size: 10px;
+  color: var(--ink-fossil);
+}
+
+.fossil-details:not([open]) .fossil-summary::before {
+  content: "▸";
+}
+
+.fossil-body {
+  margin-top: 6px;
+}
+
+.fossil-old {
+  font-family: var(--font-spine);
+  font-size: 15px;
+  line-height: 1.54;
+  color: var(--ink-fossil);
+  text-decoration: line-through;
+  margin: 0 0 6px;
+}
+
+.fossil-rupture {
+  font-family: var(--font-marginalia);
+  font-size: 13.5px;
+  line-height: 1.52;
+  color: var(--ink-muted);
+  margin: 0 0 5px;
+}
+
+.fossil-receipts {
+  font-family: var(--font-apparatus);
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  color: var(--ink-fossil);
+}
+
+.fossil-receipts a:hover {
+  color: var(--signal);
+}
+
+/* Footnote superscripts & inline provenance hover card */
+.fn-ref {
+  position: relative;
+  font-family: var(--font-apparatus);
+  font-size: 10.5px;
+  font-weight: 600;
+  line-height: 1;
+  margin-left: 2px;
+  vertical-align: super;
+  font-variant-numeric: tabular-nums;
+}
+
+.fn-ref-link {
+  color: var(--signal);
+  padding: 0 1px;
+}
+
+.fn-ref-link:hover {
+  text-decoration: underline;
+}
+
+.fn-card {
+  display: none;
+  position: absolute;
+  left: 0;
+  bottom: calc(100% + 6px);
+  width: 300px;
+  z-index: 35;
+  background: var(--ink);
+  color: var(--surface);
+  border-top: 2px solid var(--signal);
+  padding: 10px 12px;
+  font-family: var(--font-marginalia);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.45;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.fn-card-head {
+  display: block;
+  font-family: var(--font-apparatus);
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--signal);
+  margin-bottom: 4px;
+}
+
+.fn-ref:hover .fn-card,
+.fn-ref:focus-within .fn-card {
+  display: block;
+}
+
+.fn-ref--align-right .fn-card {
+  left: auto;
+  right: 0;
+}
+
+/* Lexicon Primer Popovers */
+.lex-term {
+  position: relative;
+  border-bottom: 1px dotted var(--ink-fossil);
+  cursor: help;
+}
+
+.lex-term:hover,
+.lex-term:focus {
+  border-bottom-color: var(--signal);
+}
+
+.lex-card {
+  display: none;
+  position: absolute;
+  left: 0;
+  bottom: calc(100% + 8px);
+  width: 300px;
+  z-index: 30;
+  background: var(--ink);
+  color: var(--surface);
+  padding: 11px 13px;
+  font-family: var(--font-marginalia);
+  font-size: 12.5px;
+  font-style: normal;
+  line-height: 1.48;
+  border-top: 2px solid var(--signal);
+}
+
+.lex-card strong {
+  display: block;
+  font-family: var(--font-apparatus);
+  font-size: 10.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--surface);
+  margin-bottom: 3px;
+}
+
+.lex-card-meta {
+  display: block;
+  font-family: var(--font-apparatus);
+  font-size: 9.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--signal);
+  margin-bottom: 5px;
+}
+
+.lex-card-body {
+  display: block;
+}
+
+.lex-term:hover .lex-card,
+.lex-term:focus .lex-card,
+.lex-term.is-open .lex-card {
+  display: block;
+}
+
+.lex-term--align-right .lex-card {
+  left: auto;
+  right: 0;
+}
+
+/* Column 3 — Right Chorus Rail (32%) */
+.chorus-rail {
+  border-left: 1px solid var(--rule);
+  padding-left: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  text-align: left;
+}
+
+.gloss {
+  font-family: var(--font-marginalia);
+  font-size: 13.5px;
+  line-height: 1.52;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.gloss:first-child {
+  padding-top: 0;
+}
+
+.gloss:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.gloss--signal {
+  border-left: 2px solid var(--signal);
+  padding-left: 12px;
+}
+
+.gloss-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  font-family: var(--font-apparatus);
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 5px;
+}
+
+.gloss-label {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.gloss--signal .gloss-label {
+  color: var(--signal);
+}
+
+.gloss-stance {
+  color: var(--ink-fossil);
+  font-weight: 400;
+  margin-left: 6px;
+}
+
+.gloss-orth {
+  color: var(--ink-fossil);
+}
+
+.gloss h4 {
+  font-family: var(--font-marginalia);
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1.38;
+  margin: 0 0 5px;
+  color: var(--ink);
+}
+
+.gloss p {
+  font-size: 13.5px;
+  line-height: 1.52;
+  color: var(--ink-muted);
+  margin: 0 0 7px;
+}
+
+.gloss-cites {
+  font-family: var(--font-apparatus);
+  font-size: 10.5px;
+  letter-spacing: 0.05em;
+  color: var(--ink-fossil);
+}
+
+.gloss-cites a:hover {
+  color: var(--signal);
+}
+
+/* Chorus Lens Filtering States */
+html[data-lens="systems_builder"] .gloss:not([data-lens="systems_builder"]),
+html[data-lens="long_duree_historian"] .gloss:not([data-lens="long_duree_historian"]),
+html[data-lens="ethnographer"] .gloss:not([data-lens="ethnographer"]),
+html[data-lens="adversarial_auditor"] .gloss:not([data-lens="adversarial_auditor"]) {
+  display: none;
+}
+
+html[data-lens="readers_cut"] .chorus-rail {
+  display: none;
+}
+
+html[data-lens="readers_cut"] .talmud-row {
+  grid-template-columns: 14% 86%;
+}
+
+/* ==========================================================================
+   CHAPTER FOOTER: CROSS-STRATUM NOTES, PROVENANCE APPARATUS & PAGINATION
+   ========================================================================== */
+
+.chapter-footer {
+  margin-top: 52px;
+}
+
+.apparatus-section {
+  border-top: 1px solid var(--ink);
+  padding: 24px 0 32px;
+}
+
+.apparatus-heading {
+  font-family: var(--font-apparatus);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin: 0 0 18px;
+}
+
+.xref-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+.xref-card {
+  border: 1px solid var(--rule);
+  border-left: 2px solid var(--signal);
+  padding: 12px 14px;
+  background: var(--surface-rail);
+}
+
+.xref-card-head {
+  font-family: var(--font-apparatus);
+  font-size: 10.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--signal);
+  margin-bottom: 6px;
+}
+
+.xref-card-note {
+  font-family: var(--font-marginalia);
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--ink);
+  margin: 0 0 6px;
+}
+
+.fn-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.fn-item {
+  display: grid;
+  grid-template-columns: 38px 110px minmax(0, 1fr);
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--rule);
+  font-family: var(--font-marginalia);
+  font-size: 13px;
+  line-height: 1.52;
+  color: var(--ink-muted);
+  align-items: baseline;
+}
+
+.fn-item:target {
+  border-left: 2px solid var(--signal);
+  padding-left: 10px;
+  background: var(--surface-rail);
+}
+
+.fn-num {
+  font-family: var(--font-apparatus);
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--signal);
+  font-variant-numeric: tabular-nums;
+}
+
+.fn-atom-col {
+  font-family: var(--font-apparatus);
+  font-size: 11px;
+  color: var(--ink);
+}
+
+.fn-locator {
+  font-family: var(--font-apparatus);
+  font-size: 11px;
+  color: var(--ink);
+  margin-right: 6px;
+}
+
+.fn-excerpt {
+  color: var(--ink-muted);
+}
+
+.fn-source-line {
+  margin-top: 4px;
+  font-family: var(--font-apparatus);
+  font-size: 10.5px;
+  letter-spacing: 0.04em;
+  color: var(--ink-fossil);
+}
+
+.fn-source-link {
+  color: var(--ink);
+  border-bottom: 1px dotted var(--ink-fossil);
+}
+
+.fn-source-link:hover {
+  color: var(--signal);
+  border-bottom-color: var(--signal);
+}
+
+.chapter-pagination {
+  border-top: 1px solid var(--ink);
+  padding-top: 24px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.page-nav-card {
+  display: block;
+  border: 1px solid var(--rule);
+  padding: 16px 20px;
+}
+
+.page-nav-card:hover {
+  border-color: var(--ink);
+}
+
+.page-nav-card:hover .page-nav-title {
+  color: var(--signal);
+}
+
+.page-nav-card--next {
+  text-align: right;
+}
+
+.page-nav-dir {
+  font-family: var(--font-apparatus);
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-fossil);
+  margin-bottom: 6px;
+}
+
+.page-nav-title {
+  font-family: var(--font-spine);
+  font-size: 20px;
+  line-height: 1.25;
+  color: var(--ink);
+}
+
+/* ==========================================================================
+   LIVING LEXICON PAGE (lexicon.html)
+   ========================================================================== */
+
+.filter-toolbar {
+  border-top: 1px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+  background: var(--surface-rail);
+  padding: 14px 18px;
+  margin-bottom: 36px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 20px;
+}
+
+.search-input {
+  appearance: none;
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--rule);
+  border-radius: 0;
+  box-shadow: none;
+  padding: 7px 12px;
+  font-family: var(--font-marginalia);
+  font-size: 13.5px;
+  min-width: 280px;
+  flex: 1 1 280px;
+  max-width: 440px;
+}
+
+.search-input:focus {
+  border-color: var(--ink);
+}
+
+.lexicon-grid {
+  display: flex;
+  flex-direction: column;
+}
+
+.lexicon-entry {
+  display: grid;
+  grid-template-columns: 24% 52% 24%;
+  gap: 0;
+  padding: 22px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.lexicon-entry[hidden] {
+  display: none;
+}
+
+.lex-col-term {
+  padding-right: 24px;
+}
+
+.lex-entry-term {
+  font-family: var(--font-spine);
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 0 0 6px;
+  color: var(--ink);
+}
+
+.lex-category-tag {
+  display: inline-block;
+  font-family: var(--font-apparatus);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--signal);
+  border: 1px solid var(--rule);
+  padding: 2px 6px;
+}
+
+.lex-coinage {
+  margin-top: 8px;
+  font-family: var(--font-apparatus);
+  font-size: 10.5px;
+  letter-spacing: 0.05em;
+  color: var(--ink-fossil);
+  line-height: 1.45;
+}
+
+.lex-col-body {
+  border-left: 1px solid var(--rule);
+  padding: 0 28px;
+}
+
+.lex-primer-title {
+  font-family: var(--font-apparatus);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin: 0 0 6px;
+}
+
+.lex-primer-summary {
+  font-family: var(--font-spine);
+  font-size: 17.5px;
+  line-height: 1.62;
+  color: var(--ink);
+  margin: 0;
+}
+
+.lex-drift-box {
+  margin-top: 10px;
+  padding-left: 12px;
+  border-left: 2px solid var(--signal);
+  font-family: var(--font-marginalia);
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--ink-muted);
+}
+
+.lex-col-refs {
+  border-left: 1px solid var(--rule);
+  padding-left: 22px;
+  font-family: var(--font-apparatus);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+}
+
+.ch-ref-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.ch-ref-link {
+  border: 1px solid var(--rule);
+  padding: 3px 8px;
+  color: var(--ink);
+}
+
+.ch-ref-link:hover {
+  border-color: var(--signal);
+  color: var(--signal);
+}
+
+.ch-ref-planned {
+  border: 1px solid var(--rule);
+  padding: 3px 8px;
+  color: var(--ink-fossil);
+}
+
+/* ==========================================================================
+   PROPHECY SCOREBOARD PAGE (prophecies.html)
+   ========================================================================== */
+
+.prophecy-timeline-wrap {
+  margin-bottom: 36px;
+}
+
+.scoreboard-table-wrap {
+  overflow-x: auto;
+  border-top: 1px solid var(--ink);
+}
+
+.scoreboard-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.scoreboard-table th {
+  font-family: var(--font-apparatus);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-fossil);
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--ink);
+  background: var(--surface-rail);
+  white-space: nowrap;
+}
+
+.scoreboard-table td {
+  padding: 16px 14px;
+  border-bottom: 1px solid var(--rule);
+  vertical-align: top;
+  font-family: var(--font-marginalia);
+  font-size: 13.5px;
+  line-height: 1.52;
+}
+
+.prophecy-row[hidden] {
+  display: none;
+}
+
+.status-pill {
+  display: inline-block;
+  font-family: var(--font-apparatus);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 3px 7px;
+  border: 1px solid var(--rule);
+}
+
+.status-pill--falsified {
+  color: var(--signal);
+  border-color: var(--signal);
+}
+
+.status-pill--vindicated {
+  background: var(--ink);
+  color: var(--surface);
+  border-color: var(--ink);
+}
+
+.status-pill--partially_vindicated {
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
+.status-pill--molted {
+  color: var(--ink-fossil);
+  text-decoration: line-through;
+}
+
+.status-pill--pending {
+  color: var(--ink-muted);
+  border-style: dashed;
+}
+
+.prophecy-claim {
+  font-family: var(--font-spine);
+  font-size: 16.5px;
+  line-height: 1.55;
+  color: var(--ink);
+  margin: 0 0 6px;
+}
+
+.prophecy-condition {
+  font-family: var(--font-marginalia);
+  font-size: 12.5px;
+  color: var(--ink-muted);
+  margin: 0;
+}
+
+/* ==========================================================================
+   MONOGRAPH COLOPHON FOOTER
+   ========================================================================== */
+
+.site-colophon {
+  margin-top: 64px;
+  padding-top: 20px;
+  border-top: 1px solid var(--ink);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px 24px;
+  font-family: var(--font-apparatus);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-fossil);
+}
+
+/* ==========================================================================
+   RESPONSIVE COLLAPSE (TABLET & MOBILE)
+   ========================================================================== */
+
+@media (max-width: 1024px) {
+  .cover-header,
+  .stratum-grid,
+  .visual-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .cover-main,
+  .stratum-meta {
+    padding-right: 0;
+  }
+
+  .cover-epigraph-col,
+  .syllabus-list {
+    border-left: none;
+    border-top: 1px solid var(--rule);
+    padding-left: 0;
+    padding-top: 20px;
+  }
+
+  .telemetry-strip {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .section-heading-row,
+  .talmud-row,
+  html[data-lens="readers_cut"] .talmud-row {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .coord-rail {
+    padding-right: 0;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--rule);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 16px;
+  }
+
+  .mono-coord,
+  .mono-sub {
+    margin-bottom: 0;
+  }
+
+  .xref-badges {
+    margin-top: 0;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .spine-col {
+    padding-right: 0;
+  }
+
+  .chorus-rail {
+    border-left: none;
+    border-top: 1px solid var(--rule);
+    padding-left: 0;
+    padding-top: 16px;
+  }
+
+  .lexicon-entry {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .lex-col-body,
+  .lex-col-refs {
+    border-left: none;
+    padding: 0;
+  }
+}
+
+@media (max-width: 720px) {
+  .top-bar-inner,
+  .chapter-controls-inner,
+  .page-shell {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .cover-title {
+    font-size: 36px;
+  }
+
+  .chapter-title {
+    font-size: 32px;
+  }
+
+  .chapter-row {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .chapter-metrics-col {
+    text-align: left;
+    align-items: flex-start;
+  }
+
+  .plate-badge {
+    align-self: flex-start;
+  }
+
+  .fn-item {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  .chapter-pagination {
+    grid-template-columns: 1fr;
+  }
+
+  .page-nav-card--next {
+    text-align: left;
+  }
+}
