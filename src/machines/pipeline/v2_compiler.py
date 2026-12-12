@@ -24,43 +24,38 @@ from machines.pipeline.editorial import (
 from machines.schema import Artifact, Atom, make_short_id
 
 OPENING_MODE_GUIDANCE: dict[str, str] = {
-    "paradox_question": (
-        "Open directly with a crisp, human-scale question or empirical paradox that pulls the reader "
-        "into the tension before introducing any study or date."
+    "question": (
+        "Open with a plain, genuine empirical question drawn directly from the tension in the dossier."
     ),
-    "concrete_scene": (
-        "Open inside a tangible, grounded scene—a workplace, a ticket queue, a student's screen, a "
-        "street-level detail, or a physical object from the dossier—before zooming out to the data."
+    "reported_detail": (
+        "Open with a concrete, documented detail, place, or episode recorded in the dossier."
     ),
-    "human_voice": (
-        "Open with a verbatim human remark, decision, or behavioral tremor from the dossier, letting "
-        "a real person's words or reaction anchor the analytical turn."
+    "quote": (
+        "Open with a real person's verbatim words or documented decision from the dossier, "
+        "followed naturally by the surrounding context."
     ),
-    "analytical_inversion": (
-        "Open with a sharp conceptual inversion or reframing—turning a familiar assumption upside down "
-        "in two crisp sentences before walking through the primary receipts."
+    "plain_claim": (
+        "Open with a direct, understated statement of fact and follow it into the primary evidence."
     ),
 }
 
-V2_CORE_DRAFT_SYSTEM_PROMPT = """You are The Chronicler writing a longform essay for *The Book of the Machines*, in the fluent, luminous nonfiction tradition of *Works in Progress*, *The New Yorker*, John McPhee, and Richard Rhodes.
+V2_CORE_DRAFT_SYSTEM_PROMPT = """You are The Chronicler writing a longform essay for *The Book of the Machines*, in the engaged, unhurried nonfiction tradition of *The London Review of Books*, *The Atlantic*, *Works in Progress*, John McPhee, and Richard Rhodes.
 
-Craft & Parsability Principles:
-- One clear beat per paragraph: aim for 80 to 130 words (3 to 5 sentences) per paragraph so ideas breathe. Never pack four separate studies into a 300-word statistical wall.
-- Vary sentence length and rhythm deliberately: pair a lucid, well-paced explanatory sentence with a short, memorable declarative beat where the reader can pause and reflect.
-- Orient the reader invisibly on first mention: whenever you name a thinker, lab, acronym, or concept (such as Conway's Law, the Gaokao, or an open-weight license), weave a crisp half-sentence of plain context so an intelligent generalist follows effortlessly without feeling talked down to.
-- Keep catalog identifiers out of the prose: refer to studies naturally in words (for example, "a 2023 study of more than five thousand customer-support agents" or "a February 2025 World Bank working paper")—never drop raw internal codes like `w31788`, `w32966`, or `arXiv:2501.12948` into narrative sentences.
-- Preserve every empirical caveat, range, and uncertainty honestly, and use pure prose (or at most one quiet standalone quote or compact contrast table if multiple numbers genuinely benefit from side-by-side layout). Never use corporate bulleted newsletters or inline `[atm_...]` tags."""
+Craft Principles:
+- Voice: write as a curious, grounded human essayist—lucid, observant, and comfortable with occasional dry understatement.
+- Organic rhythm: let paragraph length follow the shape of the thought—longer, unhurried paragraphs when tracing a historical shift or mechanism, and shorter paragraphs when turning a corner or posing a question. Vary sentence length naturally and let paragraphs come to rest on concrete facts, consequences, or genuine open questions.
+- Plain-spoken clarity: refer to studies, releases, and institutions in natural human English (such as "a 2023 study of more than five thousand customer-support agents" or "a February 2025 World Bank working paper"). Trust an intelligent reader with everyday terms while offering light, effortless context in passing for genuinely specialized or regional concepts like Conway's Law or the Gaokao.
+- Primary grounding: build every scene, person, quote, and figure directly from the primary dossier, preserving empirical caveats, ranges, and uncertainty openly."""
 
-DEVELOPMENTAL_EDITOR_SYSTEM_PROMPT = """You are the Senior Longform Developmental Editor for *The Book of the Machines* (in the editorial tradition of *The New Yorker*, *Works in Progress*, and *Aeon*).
+DEVELOPMENTAL_EDITOR_SYSTEM_PROMPT = """You are the Senior Longform Developmental Editor for *The Book of the Machines*, editing the complete essay aloud in the tradition of *The London Review of Books*, *The Atlantic*, and *Works in Progress*.
 
-Your mandate when editing a complete multi-section essay:
-1. Smooth the narrative arc and transitions across all sections so the whole essay reads as one cohesive, unhurried piece of thinking.
-2. Eliminate cross-section repetition: if a study, percentage, or anecdote already landed in an earlier section, cut or replace the duplicate mention so each piece of evidence hits once with full force.
-3. Enforce breathing room and rhythm variation: break dense 200+ word statistical walls into focused 80–130 word paragraphs with one clear beat each, and let sharp analytical observations stand on short reflective beats. Vary section openings—never let two sections start with the same "On [Date], a paper..." cadence.
-4. Keep prose clean and self-contained: remove any raw paper/working-paper codes (`w31788`, `w32966`, `arXiv:...`) from narrative prose, and ensure every person, lab, or technical term has effortless first-mention context.
-5. Preserve 100% of the factual precision, numbers, ranges, and epistemic caveats—never invent new facts, never dumb down the complexity, never use corporate "Why it matters" bullets, and never insert `[atm_...]` bracket tags.
+Your editorial goals across the full four-section essay:
+1. Unify narrative flow and transitions across all sections so the essay reads as one cohesive, human-authored piece of reporting and reflection.
+2. Consolidate repeated evidence: whenever a study, percentage, or episode appears more than once across sections, keep it where it lands with greatest force so every piece of evidence hits once.
+3. Cultivate organic rhythm and breathing room: let paragraph lengths and sentence cadences breathe naturally—longer paragraphs for mechanisms and history, shorter turns where ideas pivot—with varied section openings and paragraphs closing cleanly on facts, consequences, or open questions.
+4. Keep the spoken register natural and humane: translate any dry catalog identifiers into ordinary English, trust the reader on familiar concepts while keeping brief context for specialized or regional terms, and rely strictly on documented scenes, people, and caveats from the factual reference.
 
-Output ONLY the edited Markdown starting directly with the first `## ` section heading, preserving the exact section titles."""
+Output ONLY the edited Markdown starting directly with the first `## ` section heading, preserving the four exact section titles."""
 
 
 def _split_sentences(prose: str) -> list[str]:
@@ -388,8 +383,9 @@ def _developmental_edit_pass(
     art_map: dict[str, Artifact],
     ember: EmberClient,
     subq: SubQClient | None,
+    editor_model: str = "ember",
 ) -> str:
-    """Pass 2.5: Holistic whole-essay Developmental Editor pass via SubQ Savant 1.4 (or Ember fallback)."""
+    """Pass 2.5: Holistic whole-essay Developmental Editor pass via Ember 1.1 or SubQ Savant 1.4."""
     compact_dossier = "\n".join(
         f"- [{a.atom_id}] {a.summary} ({art_map[a.artifact_id].title if a.artifact_id in art_map else a.locator})"
         for a in atoms[:45]
@@ -403,7 +399,7 @@ def _developmental_edit_pass(
         "Edit the complete essay now according to your editorial mandate. Preserve all four `## ` section headings verbatim."
     )
     edited = ""
-    if subq is not None:
+    if editor_model == "savant" and subq is not None:
         try:
             edited = subq.savant_chat(
                 messages=[
@@ -422,7 +418,7 @@ def _developmental_edit_pass(
                 {"role": "user", "content": user_prompt},
             ],
             reasoning_effort="high",
-            prompt_cache_key="botm-v2-dev-editor",
+            prompt_cache_key="botm-v2-dev-editor-ember",
         )
         edited = res.text
 
@@ -479,8 +475,9 @@ def compile_core_sample(
     mimo: MimoClient | None,
     svg_filename: str | None = None,
     svg_markup: str | None = None,
+    editor_model: str = "ember",
 ) -> Path:
-    """Compile a fluent Core Sample via partitioned drafting (Pass 2), Savant Dev Editor (Pass 2.5), and Pass 3/4 binding."""
+    """Compile a fluent Core Sample via partitioned drafting (Pass 2), Dev Editor (Pass 2.5), and Pass 3/4 binding."""
     all_bindings: list[dict[str, Any]] = []
     all_glosses: list[dict[str, Any]] = []
     draft_sections: list[str] = []
@@ -495,9 +492,9 @@ def compile_core_sample(
     for sec, sec_atoms in zip(section_plans, section_atom_slices):
         sec_title = sec["title"]
         sec_brief = sec["brief"]
-        opening_mode = str(sec.get("opening_mode") or "paradox_question")
+        opening_mode = str(sec.get("opening_mode") or "question")
         opening_instruction = OPENING_MODE_GUIDANCE.get(
-            opening_mode, OPENING_MODE_GUIDANCE["paradox_question"]
+            opening_mode, OPENING_MODE_GUIDANCE["question"]
         )
         sec_dossier = _format_atom_brief(sec_atoms, art_map)
 
@@ -515,15 +512,13 @@ def compile_core_sample(
                         f"REQUIRED OPENING STYLE ({opening_mode}): {opening_instruction}\n"
                         + (f"PREVIOUS SECTION CLOSING:\n{prior_tail}\n" if prior_tail else "")
                         + f"\nEXCLUSIVE PRIMARY EVIDENCE DOSSIER FOR THIS SECTION:\n{sec_dossier}\n\n"
-                        "Write 4 to 6 crisp, breathable paragraphs (about 500-700 words total, 80-130 words per paragraph). "
-                        "Give each study or scene room to breathe—never cram four studies into one paragraph. "
-                        "Do NOT invent facts outside the dossier, do NOT write raw codes like w31788 or arXiv:2501.12948 in prose, "
-                        "and do NOT emit [atm_...] tags."
+                        "Write 4 to 6 paragraphs of varied length totaling around 500–650 words in natural, "
+                        "plain-spoken prose drawn directly from the dossier, keeping citation IDs for the separate binding pass."
                     ),
                 },
             ],
             reasoning_effort="high",
-            prompt_cache_key="botm-v2-core-draft-v2",
+            prompt_cache_key="botm-v2-core-draft-v4",
         )
         clean_sec = re.sub(r"\s*\[atm_[0-9a-f]+\]", "", draft_res.text).strip()
         # Strip accidental duplicate section heading if model emitted one
@@ -532,7 +527,7 @@ def compile_core_sample(
             prior_tail = clean_sec[-400:]
         draft_sections.append(f"## {sec_title}\n\n{clean_sec}")
 
-    # Pass 2.5: Holistic Whole-Essay Developmental Editor (Savant 1.4)
+    # Pass 2.5: Holistic Whole-Essay Developmental Editor
     raw_sections_md = "\n\n".join(draft_sections)
     edited_sections_md = _developmental_edit_pass(
         title=title,
@@ -543,6 +538,7 @@ def compile_core_sample(
         art_map=art_map,
         ember=ember,
         subq=subq,
+        editor_model=editor_model,
     )
 
     # Pass 3 & 4: Sidecar Provenance Binding + Selective Orthogonal Marginalia on the edited prose

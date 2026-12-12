@@ -68,6 +68,7 @@ def build_flagship_v2_bundles(
     settings: Settings,
     *,
     only_slugs: set[str] | None = None,
+    editor_model: str = "ember",
 ) -> dict[str, Any]:
     assert_disk_headroom(settings.min_free_disk_gb, settings.root_dir)
     art_map, all_atoms = load_all_verified_evidence(settings)
@@ -154,25 +155,25 @@ def build_flagship_v2_bundles(
                 section_plans=[
                     {
                         "title": "I. Artificial Time Hits the World Unevenly",
-                        "opening_mode": "paradox_question",
-                        "brief": "Frame the central paradox using Venkatesh Rao's Artificial Time / Superhistory lens alongside global public-opinion concerns and early adoption speed.",
+                        "opening_mode": "question",
+                        "brief": "Frame the central empirical question using Venkatesh Rao's Artificial Time / Superhistory lens alongside global public-opinion concerns and early adoption speed.",
                         "atoms": sec1_atoms,
                     },
                     {
                         "title": "II. The Ladder in the Global South",
-                        "opening_mode": "concrete_scene",
+                        "opening_mode": "reported_detail",
                         "brief": "Examine World Bank emerging-market studies, India diaspora circulation, and how AI compresses tacit expertise for novices where human specialists are scarce.",
                         "atoms": sec2_atoms,
                     },
                     {
                         "title": "III. Institutional Friction and the Incumbent Cliff",
-                        "opening_mode": "human_voice",
+                        "opening_mode": "quote",
                         "brief": "Explore anticipatory career shocks (diagnostic radiology applicants), firm-level productivity dispersion, labor share pressure, and Conway's Mush inside legacy hierarchies.",
                         "atoms": sec3_atoms,
                     },
                     {
                         "title": "IV. Open Weights and the Compression of Geography",
-                        "opening_mode": "analytical_inversion",
+                        "opening_mode": "plain_claim",
                         "brief": "Analyze how MIT-licensed weights, DHS/sovereign provenance disputes, US-China misperception spirals, and physical deployment gaps reshape the map.",
                         "atoms": sec4_atoms,
                     },
@@ -198,6 +199,7 @@ def build_flagship_v2_bundles(
                 mimo=mimo,
                 svg_filename="fig_divergence.svg",
                 svg_markup=render_divergence_svg(),
+                editor_model=editor_model,
             )
             created.append(str(cs_dir))
 
@@ -370,9 +372,11 @@ def build_flagship_v2_bundles(
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--only", action="append", dest="only_slugs", help="Only build specific bundle slug(s)")
+    parser.add_argument("--editor", choices=["ember", "savant"], default="ember", help="Model for Pass 2.5 Dev Editor")
     args = parser.parse_args()
     res = build_flagship_v2_bundles(
         Settings.load(),
         only_slugs=set(args.only_slugs) if args.only_slugs else None,
+        editor_model=args.editor,
     )
     print(json.dumps(res, indent=2))

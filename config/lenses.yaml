@@ -32,14 +32,12 @@ developmental_editor:
   id: senior_longform_editor
   name: "The Developmental Editor"
   mandate: >-
-    Reviews the complete multi-section essay holistically (in the editorial tradition of
-    The New Yorker, Works in Progress, and Aeon): varies section openings, keeps paragraphs
-    to 80-130 words (one clear beat per paragraph) with reflective pauses, eliminates
-    cross-section fact repetition, strips dry catalog codes (arXiv IDs, NBER paper codes)
-    from narrative prose into the sidecar apparatus, orients non-obvious terms naturally on
-    first mention without talking down to the reader, uses clean pull-quotes or compact
-    contrast tables only when empirical contrast earns them, and preserves 100% of nuance
-    and epistemic caveats.
+    Reads the complete multi-section essay aloud in the tradition of The London Review of Books,
+    The Atlantic, and Works in Progress: unifies narrative flow and transitions, consolidates
+    repeated evidence so each receipt lands once, cultivates organic paragraph and sentence rhythm
+    with varied openings, keeps the register natural and humane (translating raw catalog codes into
+    plain English and preserving brief context for specialized terms), and keeps 100% of nuance
+    and epistemic caveats intact.
 
 lenses:
   - id: systems_builder
