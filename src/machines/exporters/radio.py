@@ -24,6 +24,7 @@ from email.utils import format_datetime
 from pathlib import Path
 from typing import Any
 
+from machines.clients.mimo import MimoClient
 from machines.config import assert_disk_headroom
 from machines.schema import (
     Artifact,
@@ -418,12 +419,175 @@ def _render_cue_sheet_markdown(
     return "\n".join(lines)
 
 
+MIMO_VOICE_BY_SPEAKER: dict[str, tuple[str, str]] = {
+    "THE CHRONICLER": (
+        "Mia",
+        "Speak in clear, unhurried English documentary narration, measured and vivid.",
+    ),
+    "SYSTEMS": (
+        "Milo",
+        "Speak in crisp, analytical English technical commentary.",
+    ),
+    "HISTORY": (
+        "Dean",
+        "Speak in reflective, authoritative English historical commentary.",
+    ),
+    "ECONOMICS": (
+        "Chloe",
+        "Speak in lucid, grounded English economic analysis.",
+    ),
+    "ETHNOGRAPHY": (
+        "Chloe",
+        "Speak in grounded, human-centered English documentary reporting.",
+    ),
+    "AUDIT": (
+        "Dean",
+        "Speak in sharp, skeptical English investigative commentary.",
+    ),
+    "PRIMARY RECEIPT": (
+        "Dean",
+        "Read this archival primary quote in clear, restrained English.",
+    ),
+}
+
+
+def _chunk_tts_text(text: str, max_chars: int = 900) -> list[str]:
+    clean = " ".join((text or "").split())
+    if len(clean) <= max_chars:
+        return [clean] if clean else []
+    chunks: list[str] = []
+    cur = clean
+    while len(cur) > max_chars:
+        cut = cur[:max_chars].rfind(". ")
+        if cut < 200:
+            cut = cur[:max_chars].rfind(" ")
+        if cut <= 0:
+            cut = max_chars
+        chunks.append(cur[: cut + 1].strip())
+        cur = cur[cut + 1 :].strip()
+    if cur:
+        chunks.append(cur)
+    return chunks
+
+
+def _render_mimo_spoken_mp3(
+    mimo: MimoClient,
+    segments: list[dict[str, Any]],
+    tmp_dir: Path,
+    tmp_mp3: Path,
+) -> float:
+    """Synthesize spoken English segments via MiMo TTS and assemble with ffmpeg silence gaps."""
+    part_files: list[Path] = []
+    part_idx = 0
+    for seg in segments:
+        speaker = str(seg.get("speaker") or "THE CHRONICLER").upper()
+        voice, style = MIMO_VOICE_BY_SPEAKER.get(speaker, MIMO_VOICE_BY_SPEAKER["THE CHRONICLER"])
+        spoken_text = str(seg.get("text") or "").strip()
+        if seg.get("role") == "chorus":
+            spoken_text = f"{speaker.title()}. {spoken_text}"
+        elif seg.get("role") == "receipt":
+            spoken_text = f"Primary receipt. {spoken_text}"
+        for chunk in _chunk_tts_text(spoken_text):
+            mp3_bytes = mimo.synthesize_speech_mp3(
+                chunk,
+                voice=voice,
+                style_instruction=style,
+            )
+            seg_mp3 = tmp_dir / f"seg_{part_idx:03d}.mp3"
+            seg_mp3.write_bytes(mp3_bytes)
+            part_files.append(seg_mp3)
+            part_idx += 1
+
+    if not part_files:
+        raise RuntimeError("No audio segments produced by MiMo TTS")
+
+    silence_mp3 = tmp_dir / "gap.mp3"
+    subprocess.run(
+        _paced_cmd(
+            [
+                "ffmpeg",
+                "-y",
+                "-hide_banner",
+                "-loglevel",
+                "error",
+                "-f",
+                "lavfi",
+                "-i",
+                "anullsrc=r=44100:cl=mono:d=0.28",
+                "-ac",
+                "1",
+                "-ar",
+                "44100",
+                "-c:a",
+                "libmp3lame",
+                "-b:a",
+                "128k",
+                str(silence_mp3),
+            ]
+        ),
+        env=_paced_env(),
+        check=True,
+        capture_output=True,
+    )
+
+    inputs: list[str] = []
+    filter_parts: list[str] = []
+    concat_refs: list[str] = []
+    idx = 0
+    for pf in part_files:
+        inputs.extend(["-i", str(pf)])
+        filter_parts.append(
+            f"[{idx}:a]aformat=sample_fmts=fltp:sample_rates=44100:channel_layouts=mono[a{idx}]"
+        )
+        concat_refs.append(f"[a{idx}]")
+        idx += 1
+        inputs.extend(["-i", str(silence_mp3)])
+        filter_parts.append(
+            f"[{idx}:a]aformat=sample_fmts=fltp:sample_rates=44100:channel_layouts=mono[a{idx}]"
+        )
+        concat_refs.append(f"[a{idx}]")
+        idx += 1
+
+    filter_complex = ";".join(filter_parts) + f";{''.join(concat_refs)}concat=n={len(concat_refs)}:v=0:a=1[outa]"
+    subprocess.run(
+        _paced_cmd(
+            [
+                "ffmpeg",
+                "-y",
+                "-hide_banner",
+                "-loglevel",
+                "error",
+                *inputs,
+                "-filter_complex",
+                filter_complex,
+                "-map",
+                "[outa]",
+                "-ac",
+                "1",
+                "-ar",
+                "44100",
+                "-c:a",
+                "libmp3lame",
+                "-b:a",
+                "128k",
+                str(tmp_mp3),
+            ]
+        ),
+        env=_paced_env(),
+        check=True,
+        capture_output=True,
+    )
+    return _probe_audio_duration_sec(tmp_mp3, fallback_sec=30.0)
+
+
 def _render_episode_mp3(
     ast: ChapterAST,
     segments: list[dict[str, Any]],
     out_mp3: Path,
+    *,
+    mimo_client: MimoClient | None = None,
 ) -> tuple[int, float]:
-    """Render a playable MP3 episode via espeak-ng+ffmpeg if available, else a Swiss multi-tone archival cue track."""
+    """Render a playable MP3 episode via MiMo English TTS (preferred), espeak-ng, or Swiss cue track."""
     assert_disk_headroom(10.0)
     out_mp3.parent.mkdir(parents=True, exist_ok=True)
 
@@ -431,8 +595,18 @@ def _render_episode_mp3(
     try:
         tmp_mp3 = tmp_dir / "episode.mp3"
         espeak_bin = shutil.which("espeak-ng")
+        rendered = False
 
-        if espeak_bin:
+        if mimo_client is not None:
+            try:
+                expected_dur = _render_mimo_spoken_mp3(mimo_client, segments, tmp_dir, tmp_mp3)
+                rendered = True
+            except Exception as exc:
+                print(f"[radio] MiMo TTS fallback for Ch.{ast.chapter_number:02d}: {exc}")
+
+        if rendered:
+            pass
+        elif espeak_bin:
             # Synthesize concise spoken archival broadcast summary + primary receipts via espeak-ng -> ffmpeg MP3
             spoken_lines: list[str] = []
             for seg in segments[:8]:
@@ -576,6 +750,8 @@ def build_documentary_radio(
     *,
     base_url: str = "https://machines.press/radio",
     render_audio: bool = True,
+    mimo_client: MimoClient | None = None,
+    chapter_numbers: set[int] | None = None,
 ) -> dict[str, Any]:
     """Compile Documentary Radio episode scripts, cue sheets, playable MP3s, and Podcast RSS 2.0 feed."""
     corpus_dir = Path(corpus_dir)
@@ -611,8 +787,13 @@ def build_documentary_radio(
         audio_bytes = 0
         audio_duration_sec = est_script_dur
 
-        if render_audio:
-            audio_bytes, audio_duration_sec = _render_episode_mp3(ast, segments, mp3_path)
+        if render_audio and (chapter_numbers is None or ast.chapter_number in chapter_numbers):
+            audio_bytes, audio_duration_sec = _render_episode_mp3(
+                ast,
+                segments,
+                mp3_path,
+                mimo_client=mimo_client,
+            )
         elif mp3_path.is_file():
             audio_bytes = mp3_path.stat().st_size
             audio_duration_sec = _probe_audio_duration_sec(mp3_path, fallback_sec=est_script_dur)

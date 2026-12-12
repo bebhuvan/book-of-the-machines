@@ -12,6 +12,7 @@ from pathlib import Path
 import yaml
 
 from machines.clients.ember import EmberClient
+from machines.clients.mimo import MimoClient
 from machines.clients.subq import SubQClient
 from machines.config import Settings, assert_disk_headroom, free_disk_gb
 from machines.exporters import build_documentary_radio, build_epub, validate_epub
@@ -434,6 +435,7 @@ def cmd_build_outputs(
     epub_out: Path | None = None,
     radio_out_dir: Path | None = None,
     render_audio: bool = True,
+    chapter_numbers: set[int] | None = None,
 ) -> dict[str, object]:
     dist_dir = settings.root_dir / "dist"
     dist_dir.mkdir(parents=True, exist_ok=True)
@@ -448,11 +450,28 @@ def cmd_build_outputs(
         raise RuntimeError(f"EPUB validation failed: {epub_val}")
     build_epub(settings.corpus_dir, readers_epub, cut="readers")
 
-    radio_res = build_documentary_radio(
-        settings.corpus_dir,
-        target_radio,
-        render_audio=render_audio,
+    mimo = (
+        MimoClient(
+            settings.mimo_api_key,
+            settings.mimo_base_url,
+            settings.mimo_tts_model,
+            settings.mimo_tts_voicedesign_model,
+            settings.mimo_chat_model,
+        )
+        if (render_audio and settings.mimo_api_key)
+        else None
     )
+    try:
+        radio_res = build_documentary_radio(
+            settings.corpus_dir,
+            target_radio,
+            render_audio=render_audio,
+            mimo_client=mimo,
+            chapter_numbers=chapter_numbers,
+        )
+    finally:
+        if mimo is not None:
+            mimo.close()
     build_web_monograph = _load_web_builder(settings)
     web_res = build_web_monograph(
         corpus_dir=settings.corpus_dir,
@@ -482,6 +501,7 @@ def main() -> None:
     p_forage = sub.add_parser("forage", help="Poll cursor-tracked primary sources + founder inbox and mine Atoms")
     p_forage.add_argument("--source", action="append", dest="sources", help="Filter specific source_id(s)")
     p_forage.add_argument("--max-items", type=int, default=5, help="Max items per source")
+    p_forage.add_argument("--workers", type=int, default=6, help="Parallel worker threads for bulk/archive mining")
     p_forage.add_argument("--download-media", action="store_true", help="Download PDFs / 10-min podcast WAVs")
 
     p_synth = sub.add_parser("synthesize", help="Cluster unassigned Atoms into Spores/Chapters and build outputs")
@@ -512,6 +532,7 @@ def main() -> None:
     p_radio.add_argument("--out-dir", type=Path, default=None, help="Output directory (default: dist/radio)")
     p_radio.add_argument("--base-url", default="https://machines.press/radio", help="Public base URL for RSS enclosures")
     p_radio.add_argument("--no-audio", action="store_true", help="Skip MP3 audio synthesis")
+    p_radio.add_argument("--chapter", type=int, action="append", dest="chapters", help="Render audio only for specific chapter number(s)")
 
     p_all = sub.add_parser("build-all", help="Index corpus/ into SQLite and compile ePub, Radio RSS, and Swiss Web Monograph")
     p_all.add_argument("--no-audio", action="store_true", help="Skip MP3 audio synthesis")
@@ -534,6 +555,7 @@ def main() -> None:
             source_ids=args.sources,
             max_items_per_source=args.max_items,
             download_media=args.download_media,
+            max_workers=args.workers,
         )
         print(json.dumps(res, indent=2))
     elif args.cmd == "synthesize":
@@ -585,12 +607,29 @@ def main() -> None:
             raise SystemExit(1)
     elif args.cmd == "export-radio":
         out_dir = args.out_dir or (settings.root_dir / "dist" / "radio")
-        res = build_documentary_radio(
-            settings.corpus_dir,
-            out_dir,
-            base_url=args.base_url,
-            render_audio=not args.no_audio,
+        mimo = (
+            MimoClient(
+                settings.mimo_api_key,
+                settings.mimo_base_url,
+                settings.mimo_tts_model,
+                settings.mimo_tts_voicedesign_model,
+                settings.mimo_chat_model,
+            )
+            if (not args.no_audio and settings.mimo_api_key)
+            else None
         )
+        try:
+            res = build_documentary_radio(
+                settings.corpus_dir,
+                out_dir,
+                base_url=args.base_url,
+                render_audio=not args.no_audio,
+                mimo_client=mimo,
+                chapter_numbers=set(args.chapters) if args.chapters else None,
+            )
+        finally:
+            if mimo is not None:
+                mimo.close()
         print(json.dumps(res, indent=2, default=str))
     elif args.cmd == "build-all":
         idx_res = index_corpus_to_sqlite(settings)

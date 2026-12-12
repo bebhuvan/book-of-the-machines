@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bookofthemachines.org/schemas/v2/artifact.schema.json",
+  "title": "Artifact v2",
+  "type": "object",
+  "required": ["artifact_id", "source_id", "title", "canonical_url", "published_at", "media_type", "content_sha256"],
+  "properties": {
+    "schema_version": { "type": "string", "default": "2.0" },
+    "artifact_id": { "type": "string", "pattern": "^art_[0-9a-f]{6}$" },
+    "source_id": { "type": "string", "minLength": 1 },
+    "channel": { "type": "string" },
+    "title": { "type": "string", "minLength": 1 },
+    "canonical_url": { "type": "string" },
+    "published_at": { "type": "string" },
+    "media_type": { "type": "string", "enum": ["pdf", "audio", "video", "web", "book", "paper", "post", "dataset"] },
+    "content_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "authors": { "type": "array", "items": { "type": "string" } },
+    "archive_uri": { "type": ["string", "null"] }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bookofthemachines.org/schemas/v2/atom.schema.json",
+  "title": "Atom v2",
+  "type": "object",
+  "required": ["atom_id", "artifact_id", "atom_type", "locator", "verbatim_excerpt", "summary"],
+  "properties": {
+    "schema_version": { "type": "string", "default": "2.0" },
+    "atom_id": { "type": "string", "pattern": "^atm_[0-9a-f]{6}$" },
+    "artifact_id": { "type": "string", "pattern": "^art_[0-9a-f]{6}$" },
+    "atom_type": {
+      "type": "string",
+      "enum": ["claim", "verbatim_quote", "metric", "prediction", "coinage", "artifact_detail", "cultural_signal"]
+    },
+    "locator": { "type": "string", "minLength": 1 },
+    "verbatim_excerpt": { "type": "string", "maxLength": 1200 },
+    "summary": { "type": "string", "minLength": 1 },
+    "entities": { "type": "array", "items": { "type": "string" } },
+    "role_affinity": {
+      "type": "string",
+      "enum": ["spine", "systems_builder", "long_duree_historian", "economics", "ethnographer", "adversarial_auditor"]
+    },
+    "epistemic_certainty": {
+      "type": "string",
+      "enum": ["CONFIRMED", "REPORTED", "CONTESTED", "INFERRED", "UNKNOWN"]
+    },
+    "target_date": { "type": ["string", "null"] },
+    "falsifiable_condition": { "type": ["string", "null"] }
+  },
+  "additionalProperties": true
+}

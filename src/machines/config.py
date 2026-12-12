@@ -39,6 +39,11 @@ class Settings:
     subq_base_url: str
     subq_savant_model: str
     subq_snap_model: str
+    mimo_api_key: str = ""
+    mimo_base_url: str = "https://api.xiaomimimo.com/v1"
+    mimo_tts_model: str = "mimo-v2.5-tts"
+    mimo_tts_voicedesign_model: str = "mimo-v2.5-tts-voicedesign"
+    mimo_chat_model: str = "mimo-v2.6-pro"
     min_free_disk_gb: float = 10.0
 
     @classmethod
@@ -57,6 +62,11 @@ class Settings:
             subq_base_url=os.environ.get("SUBQ_API_BASE_URL", "https://api.subq.ai/v1").rstrip("/"),
             subq_savant_model=os.environ.get("SUBQ_SAVANT_MODEL", "subq-savant-1.4"),
             subq_snap_model=os.environ.get("SUBQ_SNAP_MODEL", "subq-snap-1.3"),
+            mimo_api_key=os.environ.get("MIMO_API_KEY", ""),
+            mimo_base_url=os.environ.get("MIMO_API_BASE_URL", "https://api.xiaomimimo.com/v1").rstrip("/"),
+            mimo_tts_model=os.environ.get("MIMO_TTS_MODEL", "mimo-v2.5-tts"),
+            mimo_tts_voicedesign_model=os.environ.get("MIMO_TTS_VOICEDESIGN_MODEL", "mimo-v2.5-tts-voicedesign"),
+            mimo_chat_model=os.environ.get("MIMO_CHAT_MODEL", "mimo-v2.6-pro"),
         )
 
 

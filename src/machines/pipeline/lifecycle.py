@@ -14,6 +14,12 @@ from machines.clients.ember import EmberClient
 from machines.clients.subq import SubQClient
 from machines.config import Settings, assert_disk_headroom
 from machines.ingest.arxiv import ingest_arxiv_papers
+from machines.ingest.bulk_sources import (
+    ingest_federal_register,
+    ingest_openalex_works,
+    ingest_substack_archive,
+    ingest_worldbank_reports,
+)
 from machines.ingest.podcast_audio import ingest_podcast_audio
 from machines.ingest.web_archival import ingest_web_or_feed_source, parse_rss_or_atom_feed
 from machines.pipeline.chapter_compiler import ChapterCompiler
@@ -91,7 +97,9 @@ def run_forage(
     source_ids: list[str] | None = None,
     max_items_per_source: int = 5,
     download_media: bool = False,
+    max_workers: int = 6,
     ember: EmberClient | None = None,
+    subq: SubQClient | None = None,
 ) -> dict[str, Any]:
     """Poll configured primary sources + `inbox/`, deduplicate by `content_sha256`, mine Atoms, and advance cursors."""
     assert_disk_headroom(settings.min_free_disk_gb, settings.root_dir)
@@ -134,6 +142,16 @@ def run_forage(
         if active_ember is None and settings.meta_api_key:
             active_ember = stack.enter_context(
                 EmberClient(settings.meta_api_key, settings.meta_base_url, settings.meta_model)
+            )
+        active_subq = subq
+        if active_subq is None and settings.subq_api_key:
+            active_subq = stack.enter_context(
+                SubQClient(
+                    settings.subq_api_key,
+                    settings.subq_base_url,
+                    settings.subq_snap_model,
+                    settings.subq_savant_model,
+                )
             )
 
         for src in selected_sources:
@@ -189,6 +207,51 @@ def run_forage(
                                 atoms.extend(p_atoms)
                         if ckey and (new_cursor is None or ckey > new_cursor):
                             new_cursor = ckey
+                elif kind == "substack_archive":
+                    arts, atoms, new_cursor = ingest_substack_archive(
+                        src,
+                        ember=active_ember,
+                        subq=active_subq,
+                        scratch_dir=settings.scratch_dir,
+                        cursor_state=cursor,
+                        seen_sha256=seen_hashes,
+                        max_items=max_items_per_source,
+                        max_workers=max_workers,
+                        min_free_gb=settings.min_free_disk_gb,
+                    )
+                elif kind == "openalex_api":
+                    arts, atoms, new_cursor = ingest_openalex_works(
+                        src,
+                        ember=active_ember,
+                        subq=active_subq,
+                        cursor_state=cursor,
+                        seen_sha256=seen_hashes,
+                        max_items=max_items_per_source,
+                        max_workers=max_workers,
+                        min_free_gb=settings.min_free_disk_gb,
+                    )
+                elif kind == "worldbank_api":
+                    arts, atoms, new_cursor = ingest_worldbank_reports(
+                        src,
+                        ember=active_ember,
+                        subq=active_subq,
+                        cursor_state=cursor,
+                        seen_sha256=seen_hashes,
+                        max_items=max_items_per_source,
+                        max_workers=max_workers,
+                        min_free_gb=settings.min_free_disk_gb,
+                    )
+                elif kind == "federal_register_api":
+                    arts, atoms, new_cursor = ingest_federal_register(
+                        src,
+                        ember=active_ember,
+                        subq=active_subq,
+                        cursor_state=cursor,
+                        seen_sha256=seen_hashes,
+                        max_items=max_items_per_source,
+                        max_workers=max_workers,
+                        min_free_gb=settings.min_free_disk_gb,
+                    )
                 else:
                     arts, atoms, new_cursor = ingest_web_or_feed_source(
                         src,

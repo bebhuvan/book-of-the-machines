@@ -220,7 +220,164 @@ sources:
     poll_interval_hours: 24
     trust_tier: institutional_economics
 
-  # --- 7. Practitioner & Cultural Discourse ---
+  # --- 7. Industrial Open-Data & Bulk APIs (OpenAlex, World Bank, Federal Register) ---
+  - id: openalex_ai_landmarks
+    channel: technical_papers
+    kind: openalex_api
+    uri: "https://api.openalex.org/works?search=artificial+intelligence+OR+large+language+model+OR+reinforcement+learning&filter=cited_by_count:>500,publication_year:>2012&sort=cited_by_count:desc"
+    poll_interval_hours: 168
+    trust_tier: primary_technical
+
+  - id: openalex_nber_ai_economics
+    channel: economics_institutions
+    kind: openalex_api
+    uri: "https://api.openalex.org/works?search=artificial+intelligence+productivity+labor&filter=primary_location.source.id:s2809516038|s4306520956|s4210172589,publication_year:>2020&sort=cited_by_count:desc"
+    poll_interval_hours: 168
+    trust_tier: institutional_economics
+
+  - id: openalex_cybernetics_foundations
+    channel: deep_time_archives
+    kind: openalex_api
+    uri: "https://api.openalex.org/works?search=cybernetics+perceptron+automata+neural+networks&filter=publication_year:1943-2011,cited_by_count:>250&sort=cited_by_count:desc"
+    poll_interval_hours: 336
+    trust_tier: primary_historical
+
+  - id: worldbank_ai_reports
+    channel: economics_institutions
+    kind: worldbank_api
+    uri: "https://search.worldbank.org/api/v2/wds?format=json&qterm=artificial+intelligence&fl=display_title,url,docdt,authr,abstracts,count,docty&srt=docdt&order=desc"
+    poll_interval_hours: 72
+    trust_tier: institutional_economics
+
+  - id: federal_register_ai_rules
+    channel: policy_and_law
+    kind: federal_register_api
+    uri: "https://www.federalregister.gov/api/v1/documents.json?conditions[term]=artificial+intelligence&order=newest"
+    poll_interval_hours: 48
+    trust_tier: primary_legal
+
+  # --- 8. Full Substack Archive Mines (`/api/v1/archive`) ---
+  - id: contraptions_archive
+    channel: substacks
+    kind: substack_archive
+    uri: "https://contraptions.venkateshrao.com/api/v1/archive?sort=new&limit=15"
+    poll_interval_hours: 72
+    trust_tier: interpretive_essay
+
+  - id: interconnects_archive
+    channel: substacks
+    kind: substack_archive
+    uri: "https://www.interconnects.ai/api/v1/archive?sort=new&limit=15"
+    poll_interval_hours: 72
+    trust_tier: curated_technical
+
+  - id: one_useful_thing_archive
+    channel: substacks
+    kind: substack_archive
+    uri: "https://www.oneusefulthing.org/api/v1/archive?sort=new&limit=15"
+    poll_interval_hours: 72
+    trust_tier: empirical_practitioner
+
+  - id: chinai_archive
+    channel: substacks
+    kind: substack_archive
+    uri: "https://chinai.substack.com/api/v1/archive?sort=new&limit=15"
+    poll_interval_hours: 72
+    trust_tier: primary_translation
+
+  - id: chinatalk_archive
+    channel: substacks
+    kind: substack_archive
+    uri: "https://www.chinatalk.media/api/v1/archive?sort=new&limit=15"
+    poll_interval_hours: 72
+    trust_tier: geopolitical_analysis
+
+  - id: import_ai_archive
+    channel: substacks
+    kind: substack_archive
+    uri: "https://importai.substack.com/api/v1/archive?sort=new&limit=15"
+    poll_interval_hours: 72
+    trust_tier: curated_technical
+
+  - id: ahead_of_ai_archive
+    channel: substacks
+    kind: substack_archive
+    uri: "https://magazine.sebastianraschka.com/api/v1/archive?sort=new&limit=15"
+    poll_interval_hours: 72
+    trust_tier: curated_technical
+
+  - id: zvi_archive
+    channel: substacks
+    kind: substack_archive
+    uri: "https://thezvi.substack.com/api/v1/archive?sort=new&limit=12"
+    poll_interval_hours: 72
+    trust_tier: weekly_synthesis
+
+  - id: gary_marcus_archive
+    channel: substacks
+    kind: substack_archive
+    uri: "https://garymarcus.substack.com/api/v1/archive?sort=new&limit=15"
+    poll_interval_hours: 72
+    trust_tier: adversarial_critique
+
+  - id: semianalysis_archive
+    channel: substacks
+    kind: rss
+    uri: "https://semianalysis.com/feed"
+    poll_interval_hours: 72
+    trust_tier: hardware_economics
+
+  # --- 9. Think Tanks, Open Books & Global Empirical Archives ---
+  - id: mit_press_open
+    channel: deep_time_archives
+    kind: web_feed
+    uri: "https://direct.mit.edu/books"
+    poll_interval_hours: 168
+    trust_tier: primary_historical
+
+  - id: rand_ai
+    channel: policy_and_law
+    kind: web_feed
+    uri: "https://www.rand.org/topics/artificial-intelligence.html"
+    poll_interval_hours: 72
+    trust_tier: think_tank
+
+  - id: cset_georgetown
+    channel: policy_and_law
+    kind: rss
+    uri: "https://cset.georgetown.edu/feed/"
+    poll_interval_hours: 72
+    trust_tier: think_tank
+
+  - id: brookings_ai
+    channel: policy_and_law
+    kind: web_feed
+    uri: "https://www.brookings.edu/topic/artificial-intelligence/"
+    poll_interval_hours: 72
+    trust_tier: think_tank
+
+  - id: ai_now_institute
+    channel: policy_and_law
+    kind: rss
+    uri: "https://ainowinstitute.org/feed"
+    poll_interval_hours: 72
+    trust_tier: adversarial_critique
+
+  - id: our_world_in_data_ai
+    channel: empirical_oracles
+    kind: web_feed
+    uri: "https://ourworldindata.org/artificial-intelligence"
+    poll_interval_hours: 168
+    trust_tier: curated_empirical
+
+  - id: chm_blog
+    channel: deep_time_archives
+    kind: rss
+    uri: "https://computerhistory.org/feed/"
+    poll_interval_hours: 168
+    trust_tier: primary_historical
+
+  # --- 10. Practitioner & Cultural Discourse ---
   - id: hn_ai_frontpage
     channel: community_pulse
     kind: hn_algolia

@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bookofthemachines.org/schemas/v2/apparatus.schema.json",
+  "title": "Content Apparatus Sidecar v2",
+  "type": "object",
+  "required": ["schema_version", "collection", "slug", "epistemic_status", "certainty_summary", "bindings"],
+  "properties": {
+    "schema_version": { "type": "string", "const": "2.0" },
+    "collection": { "type": "string", "enum": ["core-samples", "strata", "people", "orgs", "events", "primers", "fractures"] },
+    "slug": { "type": "string", "minLength": 1 },
+    "epistemic_status": { "type": "string", "enum": ["SPORE", "FRACTURE", "CORE", "FOSSIL"] },
+    "certainty_summary": { "type": "string", "enum": ["CONFIRMED", "REPORTED", "CONTESTED", "INFERRED", "UNKNOWN"] },
+    "inspirations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["thinker", "work"],
+        "properties": {
+          "thinker": { "type": "string" },
+          "work": { "type": "string" },
+          "url": { "type": "string" },
+          "note": { "type": "string" }
+        }
+      }
+    },
+    "bindings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["block_id", "sentence", "atom_ids", "grounded"],
+        "properties": {
+          "block_id": { "type": "string" },
+          "sentence": { "type": "string" },
+          "atom_ids": { "type": "array", "items": { "type": "string", "pattern": "^atm_[0-9a-f]{6}$" } },
+          "grounded": { "type": "boolean" },
+          "certainty": { "type": "string", "enum": ["CONFIRMED", "REPORTED", "CONTESTED", "INFERRED", "UNKNOWN"] }
+        }
+      }
+    },
+    "glosses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["block_id", "lens_id", "label", "headline", "body", "atom_ids"],
+        "properties": {
+          "block_id": { "type": "string" },
+          "lens_id": { "type": "string" },
+          "label": { "type": "string" },
+          "headline": { "type": "string" },
+          "body": { "type": "string" },
+          "atom_ids": { "type": "array", "items": { "type": "string", "pattern": "^atm_[0-9a-f]{6}$" } },
+          "orthogonality_score": { "type": "number" }
+        }
+      }
+    },
+    "fossils": { "type": "array" },
+    "guest_dispatches": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["model_id", "authored_at", "stance", "headline", "body", "atom_ids"],
+        "properties": {
+          "model_id": { "type": "string" },
+          "authored_at": { "type": "string" },
+          "stance": { "type": "string" },
+          "headline": { "type": "string" },
+          "body": { "type": "string" },
+          "atom_ids": { "type": "array", "items": { "type": "string", "pattern": "^atm_[0-9a-f]{6}$" } }
+        }
+      }
+    },
+    "figures": { "type": "array" },
+    "unknowns": { "type": "array", "items": { "type": "string" } }
+  },
+  "additionalProperties": true
+}
