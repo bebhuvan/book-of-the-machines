@@ -31,6 +31,7 @@ from machines.schema import (
     save_chapter_bundle,
 )
 from machines.store import LedgerStore, utc_now_iso
+from machines.vault import append_to_vault
 
 VALID_LINK_RELATIONS = {
     "echoes",
@@ -120,6 +121,9 @@ def run_forage(
     errors: list[dict[str, str]] = []
     total_artifacts = 0
     total_atoms = 0
+    vault_artifacts_written = 0
+    vault_atoms_written = 0
+    vault_dir = settings.root_dir / "vault"
 
     with ExitStack() as stack:
         store = stack.enter_context(LedgerStore(settings.state_db))
@@ -202,6 +206,10 @@ def run_forage(
                     seen_hashes.add(art.content_sha256)
                 if atoms:
                     store.upsert_atoms(atoms)
+                if arts or atoms:
+                    v_res = append_to_vault(vault_dir, arts, atoms)
+                    vault_artifacts_written += int(v_res["artifacts_written"])
+                    vault_atoms_written += int(v_res["atoms_written"])
                 if new_cursor:
                     store.update_cursor(sid, new_cursor)
 
@@ -216,6 +224,10 @@ def run_forage(
         "polled_sources": len(selected_sources),
         "new_artifacts": total_artifacts,
         "new_atoms": total_atoms,
+        "vault_written": {
+            "artifacts": vault_artifacts_written,
+            "atoms": vault_atoms_written,
+        },
         "per_source": per_source,
         "errors": errors,
     }

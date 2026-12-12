@@ -18,6 +18,7 @@ from machines.schema import (
     load_chapter_bundle,
 )
 from machines.store import LedgerStore
+from machines.vault import load_vault
 
 
 def _extract_json_rows(raw: Any, *candidate_keys: str) -> list[dict[str, Any]]:
@@ -76,10 +77,17 @@ def index_corpus_to_sqlite(
     indexed_chapters = 0
     indexed_artifacts = 0
     indexed_atoms = 0
+    vault_artifacts, vault_atoms = load_vault(settings.root_dir / "vault")
 
     with LedgerStore(target_db) as store:
         if sources_cfg:
             store.sync_sources_config(sources_cfg)
+
+        # 1b. Index Git-tracked open-source vault/ before compiled chapters so chapter atoms retain compiled status
+        for art in vault_artifacts:
+            store.upsert_artifact(art)
+        if vault_atoms:
+            store.upsert_atoms(vault_atoms, status="unassigned")
 
         # 2. Index every compiled chapter directory in deterministic chapter order
         for ch_dir in chapter_dirs:
@@ -179,6 +187,8 @@ def index_corpus_to_sqlite(
         "chapters": final_counts["chapters"],
         "artifacts": final_counts["artifacts"],
         "atoms": final_counts["atoms"],
+        "vault_artifacts": len(vault_artifacts),
+        "vault_atoms": len(vault_atoms),
         "lexicon": final_counts["lexicon"],
         "prophecies": final_counts["prophecies"],
         "spores": final_counts["spores"],

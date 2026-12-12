@@ -1,9 +1,11 @@
-# Continuous Forage Source Registry (Cursor-Driven)
+# Continuous Forage Source Registry (Multi-Sensor, Cursor-Driven)
 # Each entry tracks its own cursor_state in state/ledger.db so daily runs pick up seamlessly.
+# Policy: never poll raw cs.AI arXiv without signal gating; cite primary URLs; quote <= 1-2 paragraphs (fair use).
 
 sources:
-  # --- Research & Technical Preprints ---
+  # --- 1. Technical Papers & Signal-Gated Preprints ---
   - id: arxiv_ai_cl_lg
+    channel: technical_papers
     kind: arxiv_api
     uri: "https://export.arxiv.org/api/query?search_query=cat:cs.AI+OR+cat:cs.CL+OR+cat:cs.LG"
     filter_signal: "crossref_hf_daily_or_hn_points>=40"
@@ -11,58 +13,224 @@ sources:
     trust_tier: primary_technical
 
   - id: hf_daily_papers
+    channel: technical_papers
     kind: json_api
     uri: "https://huggingface.co/api/daily_papers"
     poll_interval_hours: 12
     trust_tier: curated_technical
 
-  # --- Frontier & Open Lab Releases ---
+  # --- 2. Frontier & Open Lab Blogs (Global) ---
   - id: anthropic_news
+    channel: lab_blogs
     kind: web_feed
     uri: "https://www.anthropic.com/news"
     poll_interval_hours: 12
     trust_tier: primary_lab
 
   - id: openai_news
+    channel: lab_blogs
     kind: rss
     uri: "https://openai.com/news/rss.xml"
     poll_interval_hours: 12
     trust_tier: primary_lab
 
   - id: deepmind_blog
+    channel: lab_blogs
     kind: rss
     uri: "https://deepmind.google/blog/rss.xml"
     poll_interval_hours: 12
     trust_tier: primary_lab
 
   - id: meta_ai_research
+    channel: lab_blogs
     kind: web_feed
     uri: "https://ai.meta.com/blog/"
     poll_interval_hours: 12
     trust_tier: primary_lab
 
-  # --- Long-Form Oral History (Podcasts & Interviews) ---
+  - id: deepseek_news
+    channel: lab_blogs
+    kind: web_feed
+    uri: "https://api-docs.deepseek.com/news/"
+    poll_interval_hours: 24
+    trust_tier: primary_lab
+
+  - id: qwen_blog
+    channel: lab_blogs
+    kind: rss
+    uri: "https://qwenlm.github.io/blog/index.xml"
+    poll_interval_hours: 24
+    trust_tier: primary_lab
+
+  - id: mistral_news
+    channel: lab_blogs
+    kind: web_feed
+    uri: "https://mistral.ai/news/"
+    poll_interval_hours: 24
+    trust_tier: primary_lab
+
+  # --- 3. Benchmarks & Empirical Oracles ---
+  - id: epoch_ai_blog
+    channel: empirical_oracles
+    kind: rss
+    uri: "https://epoch.ai/blog/rss.xml"
+    poll_interval_hours: 24
+    trust_tier: curated_empirical
+
+  - id: metr_blog
+    channel: empirical_oracles
+    kind: rss
+    uri: "https://metr.org/blog/rss.xml"
+    poll_interval_hours: 24
+    trust_tier: curated_empirical
+
+  # --- 4. High-Signal Substacks & Practitioner Newsletters (/feed) ---
+  - id: contraptions_rao
+    channel: substacks
+    kind: rss
+    uri: "https://contraptions.venkateshrao.com/feed"
+    poll_interval_hours: 24
+    trust_tier: interpretive_essay
+
+  - id: one_useful_thing_mollick
+    channel: substacks
+    kind: rss
+    uri: "https://www.oneusefulthing.org/feed"
+    poll_interval_hours: 24
+    trust_tier: empirical_practitioner
+
+  - id: interconnects_lambert
+    channel: substacks
+    kind: rss
+    uri: "https://www.interconnects.ai/feed"
+    poll_interval_hours: 24
+    trust_tier: curated_technical
+
+  - id: import_ai_clark
+    channel: substacks
+    kind: rss
+    uri: "https://importai.substack.com/feed"
+    poll_interval_hours: 24
+    trust_tier: curated_technical
+
+  - id: chinai_ding
+    channel: substacks
+    kind: rss
+    uri: "https://chinai.substack.com/feed"
+    poll_interval_hours: 24
+    trust_tier: primary_translation
+
+  - id: chinatalk_schneider
+    channel: substacks
+    kind: rss
+    uri: "https://www.chinatalk.media/feed"
+    poll_interval_hours: 24
+    trust_tier: geopolitical_analysis
+
+  - id: wheres_your_ed_at_zitron
+    channel: substacks
+    kind: rss
+    uri: "https://www.wheresyoured.at/rss/"
+    poll_interval_hours: 24
+    trust_tier: adversarial_critique
+
+  - id: ahead_of_ai_raschka
+    channel: substacks
+    kind: rss
+    uri: "https://magazine.sebastianraschka.com/feed"
+    poll_interval_hours: 24
+    trust_tier: curated_technical
+
+  - id: zvi_mowshowitz
+    channel: substacks
+    kind: rss
+    uri: "https://thezvi.substack.com/feed"
+    poll_interval_hours: 24
+    trust_tier: weekly_synthesis
+
+  - id: simon_willison
+    channel: practitioner_logs
+    kind: rss
+    uri: "https://simonwillison.net/atom/everything/"
+    poll_interval_hours: 12
+    trust_tier: empirical_practitioner
+
+  # --- 5. Long-Form Oral History (Podcasts & Transcripts) ---
   - id: latent_space_podcast
+    channel: oral_history
     kind: podcast_rss
     uri: "https://api.substack.com/feed/podcast/1084089.rss"
     poll_interval_hours: 24
     trust_tier: oral_primary
 
   - id: dwarkesh_podcast
+    channel: oral_history
     kind: podcast_rss
     uri: "https://api.substack.com/feed/podcast/69345.rss"
     poll_interval_hours: 24
     trust_tier: oral_primary
 
-  # --- Practitioner & Cultural Discourse ---
+  - id: conversations_with_tyler
+    channel: oral_history
+    kind: rss
+    uri: "https://conversationswithtyler.com/feed/"
+    poll_interval_hours: 24
+    trust_tier: oral_primary
+
+  - id: lex_fridman_podcast
+    channel: oral_history
+    kind: podcast_rss
+    uri: "https://lexfridman.com/feed/podcast/"
+    poll_interval_hours: 24
+    trust_tier: oral_primary
+
+  - id: eighty_thousand_hours
+    channel: oral_history
+    kind: podcast_rss
+    uri: "https://80000hours.org/podcast/feed/"
+    poll_interval_hours: 24
+    trust_tier: oral_primary
+
+  # --- 6. Economics, Institutions & Global Lived Reality ---
+  - id: rest_of_world
+    channel: global_lived_reality
+    kind: rss
+    uri: "https://restofworld.org/feed/latest/"
+    poll_interval_hours: 24
+    trust_tier: field_reporting
+
+  - id: world_bank_blogs
+    channel: economics_institutions
+    kind: rss
+    uri: "https://blogs.worldbank.org/en/rss.xml"
+    poll_interval_hours: 24
+    trust_tier: institutional_economics
+
+  - id: pew_research_tech
+    channel: global_lived_reality
+    kind: rss
+    uri: "https://www.pewresearch.org/internet/feed/"
+    poll_interval_hours: 24
+    trust_tier: empirical_survey
+
+  - id: nber_new_papers
+    channel: economics_institutions
+    kind: rss
+    uri: "https://www.nber.org/rss/new.xml"
+    poll_interval_hours: 24
+    trust_tier: institutional_economics
+
+  # --- 7. Practitioner & Cultural Discourse ---
   - id: hn_ai_frontpage
+    channel: community_pulse
     kind: hn_algolia
     uri: "https://hn.algolia.com/api/v1/search_by_date?tags=story&numericFilters=points>120"
     poll_interval_hours: 12
     trust_tier: community_pulse
 
-  # --- Human Taste Override ---
+  # --- 8. Human Taste Override ---
   - id: founder_inbox
+    channel: founder_inbox
     kind: local_inbox
     uri: "inbox/"
     poll_interval_hours: 1

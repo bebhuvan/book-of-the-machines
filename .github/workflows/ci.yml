@@ -1,0 +1,58 @@
+name: Vault & Corpus Validation
+
+on:
+  push:
+    branches: [main, "feat/**"]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v4
+
+      - name: Set up Python 3.12
+        run: uv python install 3.12 && uv sync --no-dev
+
+      - name: Validate vault JSONL and atom IDs
+        run: |
+          uv run python -c "
+          import json, re
+          from pathlib import Path
+          atom_re = re.compile(r'^atm_[0-9a-f]{6}$')
+          for p in sorted(Path('vault').glob('*/*.jsonl')):
+              for i, line in enumerate(p.read_text(encoding='utf-8').splitlines(), 1):
+                  if not line.strip():
+                      continue
+                  row = json.loads(line)
+                  if p.name == 'atoms.jsonl':
+                      aid = row.get('atom_id', '')
+                      assert atom_re.match(aid), f'{p}:{i} invalid atom_id {aid!r}'
+                      assert len(row.get('verbatim_excerpt', '')) <= 1200, f'{p}:{i} exceeds fair-use cap'
+          print('Vault JSONL validation passed.')
+          "
+
+      - name: Rebuild SQLite ledger from vault + corpus
+        run: uv run machines index
+
+      - name: Secret leak check on tracked files
+        run: |
+          python3 -c "
+          import subprocess, re
+          files = subprocess.check_output(['git', 'ls-files'], text=True).splitlines()
+          pat = re.compile(r'(?:sk-[a-zA-Z0-9]{20,}|gho_[a-zA-Z0-9]{20,}|ghp_[a-zA-Z0-9]{20,})')
+          hits = []
+          for f in files:
+              try:
+                  txt = open(f, encoding='utf-8', errors='ignore').read()
+              except OSError:
+                  continue
+              if pat.search(txt):
+                  hits.append(f)
+          assert not hits, f'Potential secret prefixes found in: {hits}'
+          print('No secret leaks in tracked files.')
+          "

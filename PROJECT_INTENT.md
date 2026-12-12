@@ -70,3 +70,15 @@ Negative prompt checklists (*"Do not use tapestry, do not delve..."*) and inline
   2. **Nightly `.epub`** (*Reader's Cut* & *Talmudic Cut* with crisp embedded SVGs and edition colophon).
   3. **Documentary Radio Podcast RSS** (Xiaomi MiMo TTS narration interleaved with real 10–15s primary audio quotes sliced via `ffmpeg`).
   4. **Living Lexicon & Prophecy Scoreboard**.
+
+---
+
+## 7. v2 Evolution — Living Stratigraphy, Core Samples & Multi-Model Voices (Dec 2026)
+
+Following the v1 compilation of Strata 0–III (`Ch. 01–13`, `9,088` words) and its blind audit (`corpus/molt/blind_audit_report.json`), the architecture evolved beyond uniform 700-word chronological chapters toward a genuinely AI-native **Living Stratigraphy**:
+
+- **Frames First, Sources in Service of Frames:** Keep Strata 0–II (`Ch. 01–08`) as the **Bedrock Archive**, while compiling the unfolding present into deep **Core Samples** (`2,500–4,000` words slicing vertically across mechanism, economics, global lived reality, language/philosophy, and oral history), paired with **The Fracture Ledger** (unresolved empirical contradictions) and **The Molt Diff** (anti-hindsight time machine).
+- **Signed Multi-Model Guest Dispatches:** Frontier models (**Gemini**, **Claude Opus**, **Muse Ember 1.1**, **SubQ Savant 1.4**) contribute explicitly attributed takes over the exact same verified `Atom` IDs.
+- **8-Channel Global Source & Fair-Use Discipline:** Curated Substacks (`/feed`, e.g. Rao's *Contraptions*), public podcast transcripts (Dwarkesh, *Conversations with Tyler*, Lex Fridman, Turpentine), global Tier 1–3 lab blogs (US/EU/China), NBER/World Bank/IMF, Pew/Ipsos/*Rest of World*, Epoch/METR/HF Daily Papers (avoiding raw arXiv noise), and think-tank/legal filings—quoting at most 1–2 short paragraphs per source with real fetched provenance (never synthetic composites, and using Wikipedia strictly as a discovery index).
+
+Full architectural blueprint, v1 gap audit, and two-phase roadmap: **[docs/EVOLUTION_V2_LIVING_STRATIGRAPHY.md](./docs/EVOLUTION_V2_LIVING_STRATIGRAPHY.md)**.

@@ -1,10 +1,22 @@
-# Functional Forensic Workers & Interpretive Lenses
+# Functional Forensic Workers, Epistemic Protocol & Interpretive Lenses
+
+epistemic_humility_rule: >-
+  Never claim false certainty or smooth over evidence gaps. If the primary record is silent,
+  explicitly state UNKNOWN rather than extrapolating. Distinguish verified primary measurements
+  from interpretive frames.
+
+epistemic_certainty_levels:
+  CONFIRMED: "Backed by primary measurements, code/data artifacts, or multiple independent primary sources."
+  REPORTED: "Attributed to a single primary source, talk, or interview without independent corroboration."
+  CONTESTED: "Colliding empirical evidence or active expert schism (link to Fracture Ledger)."
+  INFERRED: "Interpretive frame, indirect-influence hypothesis, or cross-stratum synthesis (mark explicitly as interpretation)."
+  UNKNOWN: "Public record does not establish this fact; state the gap openly."
 
 forensic_workers:
   - id: primary_miner
-    role: "Extracts verbatim quotes, hard metrics, physical/temporal locators, and primary figures into Scene & Fact Dossiers."
+    role: "Extracts verbatim quotes (1-2 paragraph fair-use cap), hard metrics, physical/temporal locators, and certainty tags into immutable Atoms."
   - id: retcon_hunter
-    role: "Diffs new statements against the cached multi-stratum ledger to surface silent pivots and extinct topics."
+    role: "Diffs new statements against the cached multi-stratum vault to surface silent pivots, contradictions, and extinct topics."
   - id: prophecy_and_lexicon_clerk
     role: "Logs dated falsifiable predictions with due dates, and tracks first-seen coinages and semantic drift."
 
@@ -12,8 +24,9 @@ spine:
   id: chronicler
   name: "The Chronicler"
   mandate: >-
-    Writes the primary literary Narrative Spine from the verified Scene & Fact Dossier.
-    Concrete, vivid, unhurried, and zero-fluff—in the lineage of Richard Rhodes and John McPhee.
+    Writes the primary Narrative Spine from verified Atoms and interpretive frames.
+    Concrete, accessible without dumbing down, epistemically honest, and zero-fluff—in the
+    lineage of Richard Rhodes and John McPhee.
 
 lenses:
   - id: systems_builder
@@ -27,19 +40,28 @@ lenses:
     label: "HISTORY"
     name: "The Long-Durée Historian"
     mandate: >-
-      Connects unfolding ruptures to receipts from Strata 0–II (1843 Lovelace, 1863 Butler,
-      1956 Dartmouth, 1973 Lighthill, 1990s winters) and broader histories of capital, science, and infrastructure.
+      Surfaces hidden and indirect influences across Strata 0-II and open-access archives
+      (MIT Press Open Access, cybernetics, non-US computing histories, Babbage, Dartmouth, Lighthill),
+      tracing institutional power and intellectual lineage.
+
+  - id: economics
+    label: "ECONOMICS"
+    name: "The Political Economist"
+    mandate: >-
+      Examines labor dispersion, firm productivity, capital expenditure, SEC filings,
+      NBER/World Bank/IMF studies, and Jevons rebound or market concentration dynamics.
 
   - id: ethnographer
     label: "ETHNOGRAPHY"
     name: "The Ethnographer"
     mandate: >-
-      Documents grounded, real-world human experience outside AI labs—workers, students, artists,
-      subcultures, emerging slang, grief, adaptation, and moral panics—strictly from primary testimony.
+      Documents grounded, real-world human experience outside AI labs—global-South adoption,
+      surveys (Pew/Ipsos), workers, students, artists, emerging slang, and cultural friction—strictly
+      from primary testimony.
 
   - id: adversarial_auditor
     label: "AUDIT"
     name: "The Adversarial Auditor"
     mandate: >-
       Examines missing ablations, benchmark contamination, reward hacking, cherry-picked baselines,
-      and the gap between claimed generality and measured performance.
+      unverified claims, and explicit gaps in the public record.
