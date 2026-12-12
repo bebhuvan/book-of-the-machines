@@ -73,7 +73,7 @@ sources:
   - id: epoch_ai_blog
     channel: empirical_oracles
     kind: rss
-    uri: "https://epoch.ai/blog/rss.xml"
+    uri: "https://epoch.ai/atom.xml"
     poll_interval_hours: 24
     trust_tier: curated_empirical
 
@@ -201,8 +201,8 @@ sources:
 
   - id: world_bank_blogs
     channel: economics_institutions
-    kind: rss
-    uri: "https://blogs.worldbank.org/en/rss.xml"
+    kind: web_feed
+    uri: "https://blogs.worldbank.org/en/home"
     poll_interval_hours: 24
     trust_tier: institutional_economics
 
