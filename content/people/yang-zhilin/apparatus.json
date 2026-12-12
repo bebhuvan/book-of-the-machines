@@ -1,0 +1,323 @@
+{
+  "schema_version": "2.0",
+  "collection": "people",
+  "slug": "yang-zhilin",
+  "epistemic_status": "CORE",
+  "certainty_summary": "REPORTED",
+  "claims": [
+    {
+      "statement": "Qwen-MT, model name qwen-mt-turbo, was released via the Qwen API on 2025-07-24.",
+      "certainty": "CONFIRMED",
+      "atom_ids": [
+        "atm_a00f6d"
+      ]
+    },
+    {
+      "statement": "Jeffrey Ding frames the trash TV narrative as echoing his misperception spiral thesis: Chinese researchers overestimate U.S. coherence and U.S. researchers overestimate Chinese coherence in technology strategy.",
+      "certainty": "REPORTED",
+      "atom_ids": [
+        "atm_73f10c"
+      ]
+    },
+    {
+      "statement": "Qwen-Image-Edit was introduced on 2025-08-18 as the image editing version of Qwen-Image, built upon the 20B Qwen-Image model.",
+      "certainty": "CONFIRMED",
+      "atom_ids": [
+        "atm_5ce105"
+      ]
+    },
+    {
+      "statement": "Qwen3Guard is introduced as the first safety guardrail model in the Qwen family.",
+      "certainty": "CONFIRMED",
+      "atom_ids": [
+        "atm_2b6e19"
+      ]
+    },
+    {
+      "statement": "Qwen3Guard is built on Qwen3 foundation models, fine-tuned for safety classification, and provides prompt and response detection with risk levels and categorized classifications for moderation.",
+      "certainty": "CONFIRMED",
+      "atom_ids": [
+        "atm_926cce"
+      ]
+    },
+    {
+      "statement": "Chinese large model architectures are mixing Kimi's linear attention for some layers with DeepSeek's sparse attention for other layers.",
+      "certainty": "REPORTED",
+      "atom_ids": [
+        "atm_d8d904"
+      ]
+    },
+    {
+      "statement": "Qwen3Guard is claimed to achieve state-of-the-art performance on major safety benchmarks for prompt and response classification across English, Chinese, and multilingual environments.",
+      "certainty": "REPORTED",
+      "atom_ids": [
+        "atm_ec2620"
+      ]
+    },
+    {
+      "statement": "Qwen-Image-Edit simultaneously feeds the input image into Qwen2.5-VL for visual semantic control and the VAE Encoder for visual appearance control.",
+      "certainty": "CONFIRMED",
+      "atom_ids": [
+        "atm_ddb114"
+      ]
+    },
+    {
+      "statement": "Qwen-Image-Edit extends Qwen-Image's text rendering capability from image generation to image editing tasks, specifically enabling precise text editing.",
+      "certainty": "CONFIRMED",
+      "atom_ids": [
+        "atm_b85f40"
+      ]
+    },
+    {
+      "statement": "Qwen-MT turbo builds on Qwen3 and was trained/enhanced using trillions of multilingual and translation tokens to improve multilingual understanding and translation.",
+      "certainty": "CONFIRMED",
+      "atom_ids": [
+        "atm_06e0a8"
+      ]
+    },
+    {
+      "statement": "On 2025-07-22, Qwen announced Qwen3-Coder as its most agentic code model to date, available in multiple sizes.",
+      "certainty": "CONFIRMED",
+      "atom_ids": [
+        "atm_2800e6"
+      ]
+    },
+    {
+      "statement": "The Qwen3-Coder announcement presents the most powerful variant first while noting the model is available in multiple sizes, signaling a staged rollout hierarchy.",
+      "certainty": "CONFIRMED",
+      "atom_ids": [
+        "atm_e73328"
+      ]
+    },
+    {
+      "statement": "Domestic Chinese chips remain unproven for model training versus Nvidia due to stringent raw performance, interconnect, and cluster stability requirements, despite Alibaba CEO's November earnings call announcement that next Qwen models would train on T-Head/Pingtouge chips; Enflame also derived 84% of 2025 revenues from Tencent.",
+      "certainty": "REPORTED",
+      "atom_ids": [
+        "atm_52a74a"
+      ]
+    },
+    {
+      "statement": "An Indian company promoted a model as 'Made in India' that sparked controversy over its dependence on Qwen 3.5, illustrating sovereign-AI wrapping and provenance failure modes.",
+      "certainty": "REPORTED",
+      "atom_ids": [
+        "atm_b75004"
+      ]
+    },
+    {
+      "statement": "Despite Alibaba CEO announcing next-generation Qwen trained on T-Head/Pingtouge chips on a November earnings call, evidence is insufficient for domestic training competitiveness; inference margins are smaller, e.g. Illuvatar CoreX revenue rose but overall gross margin declined as inference segment grew most.",
+      "certainty": "REPORTED",
+      "atom_ids": [
+        "atm_54d7a7"
+      ]
+    },
+    {
+      "statement": "Flagship Qwen3-Coder-480B-A35B-Instruct is a 480B-parameter Mixture-of-Experts model with 35B active parameters, 256K tokens native context, and 1M tokens with extrapolation methods.",
+      "certainty": "CONFIRMED",
+      "atom_ids": [
+        "atm_02fdfa"
+      ]
+    },
+    {
+      "statement": "Liu Xiaoqing, director of analysis at IT Juzi, frames 2026 Chinese VC around embodied AI and pervasive counter-common-sense practices, with her thesis that the ecosystem is far too fragile.",
+      "certainty": "REPORTED",
+      "atom_ids": [
+        "atm_3206ae"
+      ]
+    },
+    {
+      "statement": "Chinese companies with overseas operations such as NetEase Games and Bilibili rely heavily on Amazon, which commands nearly 80% of the market share for data processing services supporting Chinese companies' international expansion.",
+      "certainty": "REPORTED",
+      "atom_ids": [
+        "atm_6bc7b6"
+      ]
+    },
+    {
+      "statement": "The verified dossier contains no primary biographical source directly documenting Yang Zhilin's roles, dates, or authorship; the only direct trace is Kimi's linear attention being mixed into other Chinese architectures.",
+      "certainty": "UNKNOWN",
+      "atom_ids": [
+        "atm_d8d904"
+      ]
+    }
+  ],
+  "bindings": [
+    {
+      "sentence": "On 22 July 2025, the Qwen blog announced Qwen3-Coder as its most agentic code model to date, presenting the flagship first.",
+      "atom_ids": [
+        "atm_2800e6",
+        "atm_e73328"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_43a60b"
+    },
+    {
+      "sentence": "The flagship, Qwen3-Coder-480B-A35B-Instruct, was a 480-billion-parameter Mixture-of-Experts model—only 35 billion parameters active for any given token, the rest held in reserve—with 256,000 tokens of native context, the stretch of text it could hold in working memory at once, and 1 million tokens with extrapolation methods.",
+      "atom_ids": [
+        "atm_02fdfa"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_43a60b"
+    },
+    {
+      "sentence": "Two days later, on 24 July 2025, Qwen-MT appeared via the Qwen API as qwen-mt-turbo, built on Qwen3 and trained on trillions of multilingual and translation tokens to make translation faster without making it dumber.",
+      "atom_ids": [
+        "atm_a00f6d",
+        "atm_06e0a8"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_43a60b"
+    },
+    {
+      "sentence": "The material world around Yang Zhilin's Kimi was therefore not empty.",
+      "atom_ids": [
+        "atm_d8d904"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_43a60b"
+    },
+    {
+      "sentence": "On 18 August 2025, Qwen-Image-Edit, built on the 20B Qwen-Image model, fed an input image simultaneously into Qwen2.5-VL for visual semantic control, Qwen2.5-VL being the vision-language model that reads what is in the picture, and into a VAE Encoder for visual appearance control, the encoder that preserves how the picture looks, extending Qwen-Image's text rendering from generation into precise editing.",
+      "atom_ids": [
+        "atm_5ce105",
+        "atm_ddb114",
+        "atm_b85f40"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_43a60b"
+    },
+    {
+      "sentence": "On 22 September 2025, Qwen3Guard arrived, the Qwen family's first safety guardrail model, built on Qwen3 foundation models and fine-tuned for safety classification to screen both prompts and responses, returning risk levels and categorized classifications on the token stream.",
+      "atom_ids": [
+        "atm_2b6e19",
+        "atm_926cce"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_43a60b"
+    },
+    {
+      "sentence": "Against that crowded bench, Kimi's presence in the dossier is spare and physical: a choice of layer.",
+      "atom_ids": [
+        "atm_d8d904"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_43a60b"
+    },
+    {
+      "sentence": "A ChinAI report dated 5 October 2026 states that some layers follow Kimi's linear attention approach while others mix in DeepSeek's sparse attention.",
+      "atom_ids": [
+        "atm_d8d904"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_43a60b"
+    },
+    {
+      "sentence": "Linear attention is the architectural bet Kimi is identified with in that sentence—attention computed in a form that scales linearly rather than quadratically with sequence length—and its adoption by other Chinese architectures is the one place where Yang's named affiliation leaves a verified fingerprint in the material provided.",
+      "atom_ids": [
+        "atm_d8d904"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_43a60b"
+    },
+    {
+      "sentence": "No founding date, training budget, cluster size, or internal Moonshot decision is documented in the dossier.",
+      "atom_ids": [
+        "atm_52a74a"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_43a60b"
+    },
+    {
+      "sentence": "The fingerprint matters because it is not a press claim.",
+      "atom_ids": [
+        "atm_54d7a7"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_43a60b"
+    },
+    {
+      "sentence": "It is a component, lifted into other people's machines.",
+      "atom_ids": [
+        "atm_d8d904"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_43a60b"
+    },
+    {
+      "sentence": "Jeffrey Ding, in ChinAI #379 dated 26 October 2026, reframed the 'Chinese AI only makes trash TV' narrative through his earlier misperception spiral thesis from ChinAI #292: Chinese researchers overestimate how coherent and coordinated U.S. technology strategy is, while U.S. researchers overestimate how coherent and coordinated Chinese AI policy is.",
+      "atom_ids": [
+        "atm_73f10c"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_43a60b"
+    },
+    {
+      "sentence": "That mutual inflation shaped the pressure under which Beijing labs were read abroad.",
+      "atom_ids": [
+        "atm_a00f6d"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_43a60b"
+    },
+    {
+      "sentence": "At home, Liu Xiaoqing of IT Juzi framed 2026 Chinese venture capital around embodied AI and practices counter to common sense, arguing the ecosystem was far too fragile.",
+      "atom_ids": [
+        "atm_3206ae"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_43a60b"
+    },
+    {
+      "sentence": "Hardware imposed a harder limit: ChinAI #384, dated 7 December 2026, reported insufficient evidence that domestic Chinese chips could yet compete with Nvidia for training, where raw performance, interconnect, and cluster stability are stringent, even after Alibaba's CEO said on a November earnings call that next Qwen models would train on T-Head/Pingtouge chips; Enflame derived 84% of 2025 revenues from Tencent, and Illuvatar CoreX saw revenue rise while overall gross margin fell as its lower-margin inference segment grew fastest.",
+      "atom_ids": [
+        "atm_52a74a",
+        "atm_54d7a7"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_43a60b"
+    },
+    {
+      "sentence": "Overseas, companies such as NetEase Games and Bilibili relied heavily on Amazon, which commanded nearly 80% of the market share for data processing services supporting Chinese companies' international expansion.",
+      "atom_ids": [
+        "atm_6bc7b6"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_43a60b"
+    },
+    {
+      "sentence": "A November 2026 controversy over an Indian model promoted as 'Made in India' while depending on Qwen 3.5 showed the opposite failure: provenance collapsing under a wrapper.",
+      "atom_ids": [
+        "atm_b75004"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_43a60b"
+    }
+  ],
+  "glosses": [],
+  "unknowns": [
+    "Yang Zhilin's birth date, birthplace, and biographical details",
+    "Dates, degrees, and advisors for his time at Tsinghua University and CMU",
+    "His founding role, title, and dates at Recurrent AI",
+    "His founding role, title, and dates at Moonshot AI",
+    "The specific authorship of Kimi's linear attention approach within Moonshot AI",
+    "Kimi model training budgets, compute budgets, cluster sizes, and undisclosed lab internals",
+    "Moonshot AI founding date, funding history, and internal decision-making",
+    "Any primary-source confirmation of Yang Zhilin's current title or responsibilities"
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "schema_version": "2.0",
+  "collection": "primers",
+  "slug": "attention-and-transformers",
+  "epistemic_status": "CORE",
+  "certainty_summary": "CONFIRMED",
+  "bindings": [
+    {
+      "sentence": "On 12 June 2017, in Mountain View, eight Google researchers posted arXiv:1706.03762v7 and removed the loop that had defined sequence learning.",
+      "atom_ids": [
+        "atm_b51f4c"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_673344"
+    },
+    {
+      "sentence": "An RNN, and its gated descendant the LSTM, read a sentence the way a man reads a ledger, one token at a time, carrying a hidden state forward and hoping the ink from page one had not faded by page fifty.",
+      "atom_ids": [
+        "atm_8f5d8b"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_673344"
+    },
+    {
+      "sentence": "Self-attention abolished the march.",
+      "atom_ids": [
+        "atm_b51f4c"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_673344"
+    },
+    {
+      "sentence": "Every token was allowed, in a single layer, to look at every other token at once and decide, by measured compatibility, how much of each to take in.",
+      "atom_ids": [
+        "atm_b78e01"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_673344"
+    },
+    {
+      "sentence": "The Query is the question a token asks, the Key is the label it advertises to others, and the Value is the substance it hands over when it is chosen.",
+      "atom_ids": [
+        "atm_9f85e2"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_673344"
+    },
+    {
+      "sentence": "At a table, that is conversation reduced to arithmetic: ask, match, fetch.",
+      "atom_ids": [
+        "atm_93c0cc"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_673344"
+    },
+    {
+      "sentence": "Physically, no token is handed a Query directly.",
+      "atom_ids": [
+        "atm_6ca131"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_673344"
+    },
+    {
+      "sentence": "Each input vector x, of dimension d_model = 512, is multiplied by three learned projection matrices, W_Q, W_K and W_V, to produce Q = x W_Q, K = x W_K and V = x W_V.",
+      "atom_ids": [
+        "atm_b78e01"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_673344"
+    },
+    {
+      "sentence": "For token i, its Query vector is dotted against the Key vector of every token j; the dot product is a literal similarity score accumulated over 64 dimensions.",
+      "atom_ids": [
+        "atm_b78e01"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_673344"
+    },
+    {
+      "sentence": "Noam Shazeer's normalization divides by 1/sqrt(d_k), because for large d_k dot products grow large in magnitude and push softmax into regions where it has extremely small gradients.",
+      "atom_ids": [
+        "atm_b78e01"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_673344"
+    },
+    {
+      "sentence": "The scores become weights through Attention(Q, K, V) = softmax(Q K^T / sqrt(d_k)) V, a weighted sum of Values, with -infinity masking where causality forbids looking ahead.",
+      "atom_ids": [
+        "atm_b78e01"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_673344"
+    },
+    {
+      "sentence": "Eight heads run in parallel in this work, h = 8, each with d_k = d_v = d_model/h = 64, so different heads can track syntax, coreference and position by different matches, then concatenate and reproject.",
+      "atom_ids": [
+        "atm_b78e01"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_673344"
+    },
+    {
+      "sentence": "Position, lost when recurrence was discarded, is injected by parameter-free sinusoidal encodings, sines and cosines of different wavelengths added to each embedding.",
+      "atom_ids": [
+        "atm_f7651e"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_673344"
+    },
+    {
+      "sentence": "Because there is no step-to-step dependency, the whole n by n score matrix is a single GPU matrix multiplication, and a token pair separated by a thousand words is one operation apart, not a thousand recurrent steps through which an LSTM gradient must survive.",
+      "atom_ids": [
+        "atm_b78e01"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_673344"
+    },
+    {
+      "sentence": "The paper states the result plainly: based solely on attention mechanisms, dispensing with recurrence and convolutions entirely, the model achieved 28.4 BLEU on WMT 2014 English-to-German, over 2 BLEU above prior ensembles, and 41.8 BLEU on English-to-French, after 3.5 days on eight NVIDIA P100 GPUs.",
+      "atom_ids": [
+        "atm_b51f4c"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_673344"
+    },
+    {
+      "sentence": "The price is written in Table 1: Self-Attention Complexity per Layer: O(n^2 d).",
+      "atom_ids": [
+        "atm_b78e01"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_673344"
+    },
+    {
+      "sentence": "Double the context length n and the pairwise matrix quadruples in entries before dimension is even counted.",
+      "atom_ids": [
+        "atm_b78e01"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_673344"
+    },
+    {
+      "sentence": "That trade was a triumph at sentence length, where parallel matrix multiplication saturated GPU warps and shortened the computational path between distant tokens from O(n) to O(1).",
+      "atom_ids": [
+        "atm_b78e01"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_673344"
+    },
+    {
+      "sentence": "At document length it becomes the wall: for n = 100,000, one head forms 10 billion scores, and memory for the matrix, and later the KV cache of Keys and Values retained for generation, grows until long context breaks on cost, latency and memory rather than on intelligence.",
+      "atom_ids": [
+        "atm_b78e01",
+        "atm_9f487e"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_673344"
+    },
+    {
+      "sentence": "The ablations in Table 3 expose further cliffs baked into the design.",
+      "atom_ids": [
+        "atm_f7651e"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_673344"
+    },
+    {
+      "sentence": "Single-head attention was 0.9 BLEU worse than the best setting, while 32 heads shrank d_k to 16 and degraded compatibility scoring.",
+      "atom_ids": [
+        "atm_f7651e"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_673344"
+    },
+    {
+      "sentence": "Removing dropout, P_drop = 0.0, crashed dev BLEU from 25.8 to 24.6.",
+      "atom_ids": [
+        "atm_f7651e"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_673344"
+    },
+    {
+      "sentence": "Learned positional embeddings tied sinusoids at 25.7 versus 25.8 BLEU, and neither delivered true unbounded length extrapolation, because position had to be supplied artificially once the recurrent clock was removed.",
+      "atom_ids": [
+        "atm_f7651e"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_673344"
+    }
+  ],
+  "glosses": [],
+  "figures": [
+    {
+      "svg_path": "figures/attention-and-transformers.svg",
+      "title": "Attention & The Transformer Architecture"
+    }
+  ],
+  "inspirations_note": "The byline itself records the workshop floor. In the equal-contribution footnote, listing order is random: Jakob Uszkoreit proposed replacing RNNs with self-attention over Mountain View lunches and started the effort to evaluate the idea, Ashish Vaswani with Illia Polosukhin designed and implemented the first Transformer models, Noam Shazeer proposed scaled dot-product attention, multi-head attention and the parameter-free position representation, and Lukasz Kaiser with 20-year-old Toronto intern Aidan Gomez spent countless long days designing and implementing tensor2tensor. The architecture was not a deductive deduction from first principles; it was an engineered removal, tested until the simpler machine translated better and trained faster."
+}

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 410" width="980" height="410">
+  <rect width="980" height="410" fill="#FAFAFA"/>
+  <line x1="0" y1="1" x2="980" y2="1" stroke="#0A0A0B" stroke-width="2"/>
+  <text x="46" y="34" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#FF3B00">PRIMER 01 · ARCHITECTURAL MECHANISM</text>
+  <text x="46" y="58" font-family="Inter, -apple-system, Helvetica Neue, sans-serif" font-size="19" font-weight="600" letter-spacing="-0.015em" fill="#0A0A0B">Sequential Recurrence vs. Parallel All-to-All Attention</text>
+  <text x="46" y="78" font-family="Inter, -apple-system, Helvetica Neue, sans-serif" font-size="12.5" fill="#52525B">Why replacing hidden-state recurrence (O(n) serial steps) with Attention(Q,K,V) = softmax(QK^T / sqrt(d_k))V unlocked GPU saturation.</text>
+  <rect x="46" y="112" width="410" height="236" fill="none" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="64" y="136" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#71717A">A. RECURRENT BOTTLENECK · O(n) SERIAL PATH</text>
+  <rect x="82" y="194" width="52" height="44" fill="#FAFAFA" stroke="#0A0A0B" stroke-width="1.2"/>
+  <text x="108" y="220" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11" fill="#0A0A0B">h_1</text>
+  <text x="108" y="274" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#71717A">x_1</text>
+  <line x1="108" y1="258" x2="108" y2="238" stroke="#0A0A0B" stroke-width="1"/>
+  <line x1="134" y1="216" x2="178" y2="216" stroke="#FF3B00" stroke-width="1.6"/>
+  <polygon points="178,216 171,212 171,220" fill="#FF3B00"/>
+  <rect x="178" y="194" width="52" height="44" fill="#FAFAFA" stroke="#0A0A0B" stroke-width="1.2"/>
+  <text x="204" y="220" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11" fill="#0A0A0B">h_2</text>
+  <text x="204" y="274" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#71717A">x_2</text>
+  <line x1="204" y1="258" x2="204" y2="238" stroke="#0A0A0B" stroke-width="1"/>
+  <line x1="230" y1="216" x2="274" y2="216" stroke="#FF3B00" stroke-width="1.6"/>
+  <polygon points="274,216 267,212 267,220" fill="#FF3B00"/>
+  <rect x="274" y="194" width="52" height="44" fill="#FAFAFA" stroke="#0A0A0B" stroke-width="1.2"/>
+  <text x="300" y="220" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11" fill="#0A0A0B">h_3</text>
+  <text x="300" y="274" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#71717A">x_3</text>
+  <line x1="300" y1="258" x2="300" y2="238" stroke="#0A0A0B" stroke-width="1"/>
+  <line x1="326" y1="216" x2="370" y2="216" stroke="#FF3B00" stroke-width="1.6"/>
+  <polygon points="370,216 363,212 363,220" fill="#FF3B00"/>
+  <rect x="370" y="194" width="52" height="44" fill="#FAFAFA" stroke="#0A0A0B" stroke-width="1.2"/>
+  <text x="396" y="220" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11" fill="#0A0A0B">h_4</text>
+  <text x="396" y="274" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#71717A">x_4</text>
+  <line x1="396" y1="258" x2="396" y2="238" stroke="#0A0A0B" stroke-width="1"/>
+  <text x="64" y="322" font-family="Inter, sans-serif" font-size="11.5" fill="#52525B">Step t+1 stalls until h_t completes; long-range signal decays over hops.</text>
+  <rect x="494" y="112" width="440" height="236" fill="none" stroke="#0A0A0B" stroke-width="1.2"/>
+  <text x="514" y="136" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#FF3B00">B. SCALED DOT-PRODUCT ATTENTION · O(1) PATH</text>
+  <circle cx="552" cy="272" r="14" fill="#FAFAFA" stroke="#0A0A0B" stroke-width="1.2"/>
+  <text x="552" y="276" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#0A0A0B">t_1</text>
+  <circle cx="552" cy="176" r="14" fill="#FAFAFA" stroke="#0A0A0B" stroke-width="1.2"/>
+  <text x="552" y="180" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#0A0A0B">y_1</text>
+  <circle cx="652" cy="272" r="14" fill="#FAFAFA" stroke="#0A0A0B" stroke-width="1.2"/>
+  <text x="652" y="276" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#0A0A0B">t_2</text>
+  <circle cx="652" cy="176" r="14" fill="#FAFAFA" stroke="#0A0A0B" stroke-width="1.2"/>
+  <text x="652" y="180" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#0A0A0B">y_2</text>
+  <circle cx="752" cy="272" r="14" fill="#FAFAFA" stroke="#0A0A0B" stroke-width="1.2"/>
+  <text x="752" y="276" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#0A0A0B">t_3</text>
+  <circle cx="752" cy="176" r="14" fill="#FAFAFA" stroke="#0A0A0B" stroke-width="1.2"/>
+  <text x="752" y="180" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#0A0A0B">y_3</text>
+  <circle cx="852" cy="272" r="14" fill="#FAFAFA" stroke="#0A0A0B" stroke-width="1.2"/>
+  <text x="852" y="276" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#0A0A0B">t_4</text>
+  <circle cx="852" cy="176" r="14" fill="#FAFAFA" stroke="#0A0A0B" stroke-width="1.2"/>
+  <text x="852" y="180" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#0A0A0B">y_4</text>
+  <line x1="552" y1="258" x2="552" y2="190" stroke="#FF3B00" stroke-width="1.5"/>
+  <line x1="552" y1="258" x2="652" y2="190" stroke="#D4D4D8" stroke-width="0.9"/>
+  <line x1="552" y1="258" x2="752" y2="190" stroke="#D4D4D8" stroke-width="0.9"/>
+  <line x1="552" y1="258" x2="852" y2="190" stroke="#D4D4D8" stroke-width="0.9"/>
+  <line x1="652" y1="258" x2="552" y2="190" stroke="#D4D4D8" stroke-width="0.9"/>
+  <line x1="652" y1="258" x2="652" y2="190" stroke="#FF3B00" stroke-width="1.5"/>
+  <line x1="652" y1="258" x2="752" y2="190" stroke="#D4D4D8" stroke-width="0.9"/>
+  <line x1="652" y1="258" x2="852" y2="190" stroke="#D4D4D8" stroke-width="0.9"/>
+  <line x1="752" y1="258" x2="552" y2="190" stroke="#D4D4D8" stroke-width="0.9"/>
+  <line x1="752" y1="258" x2="652" y2="190" stroke="#D4D4D8" stroke-width="0.9"/>
+  <line x1="752" y1="258" x2="752" y2="190" stroke="#FF3B00" stroke-width="1.5"/>
+  <line x1="752" y1="258" x2="852" y2="190" stroke="#D4D4D8" stroke-width="0.9"/>
+  <line x1="852" y1="258" x2="552" y2="190" stroke="#D4D4D8" stroke-width="0.9"/>
+  <line x1="852" y1="258" x2="652" y2="190" stroke="#D4D4D8" stroke-width="0.9"/>
+  <line x1="852" y1="258" x2="752" y2="190" stroke="#D4D4D8" stroke-width="0.9"/>
+  <line x1="852" y1="258" x2="852" y2="190" stroke="#FF3B00" stroke-width="1.5"/>
+  <text x="514" y="322" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" fill="#0A0A0B">Attention(Q,K,V) = softmax(Q·Kᵀ / √d_k) · V</text>
+  <text x="46" y="392" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" fill="#71717A">SOURCE: VASWANI ET AL., "ATTENTION IS ALL YOU NEED", ARXIV:1706.03762 (2017), §3.2 &amp; TABLE 1.</text>
+</svg>

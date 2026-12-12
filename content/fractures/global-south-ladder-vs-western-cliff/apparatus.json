@@ -1,0 +1,186 @@
+{
+  "schema_version": "2.0",
+  "collection": "fractures",
+  "slug": "global-south-ladder-vs-western-cliff",
+  "epistemic_status": "FRACTURE",
+  "certainty_summary": "CONTESTED",
+  "status": "OPEN",
+  "thesis_a": {
+    "label": "Western Institutional Anxiety & Displacement",
+    "certainty": "REPORTED",
+    "atom_ids": [
+      "atm_0f2b00",
+      "atm_0d0c05",
+      "atm_f2e7e3",
+      "atm_52b729",
+      "atm_7183e8",
+      "atm_1fa48f"
+    ]
+  },
+  "thesis_b": {
+    "label": "Emerging-Market Access & Scarcity Compression",
+    "certainty": "REPORTED",
+    "atom_ids": [
+      "atm_1bbbf6",
+      "atm_580685",
+      "atm_93d50a",
+      "atm_501742",
+      "atm_2db8e9",
+      "atm_65ae3c"
+    ]
+  },
+  "what_would_settle_it": "Multi-year household income, wage-dispersion, and cross-country public opinion panels across 2027–2029.",
+  "bindings": [
+    {
+      "sentence": "On December 27, 2023, in case 1:23-cv-11195 in the Southern District of New York, the *New York Times* sued Microsoft and OpenAI for training generative models — systems that ingest vast archives of text and images in order to synthesize new text or pictures in recognizable styles — on its reporting.",
+      "atom_ids": [
+        "atm_f2e7e3"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_215004"
+    },
+    {
+      "sentence": "That fall the Writers Guild had already struck over Article 72 of its 2023 agreement, seeking limits on the same process applied to scripts.",
+      "atom_ids": [
+        "atm_f2e7e3"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_215004"
+    },
+    {
+      "sentence": "The comparison everyone reached for was *White-Smith v.",
+      "atom_ids": [
+        "atm_f2e7e3"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_215004"
+    },
+    {
+      "sentence": "Apollo* in 1908, when the Supreme Court held that player-piano rolls, punched paper that replayed a performance without a pianist present, were not copies of sheet music — a mechanical reproduction shock stretching back to the daguerreotype in 1839.",
+      "atom_ids": [
+        "atm_f2e7e3"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_215004"
+    },
+    {
+      "sentence": "The inversion now was plain: a piano roll reproduced a fixed performance, while a generative model absorbed living writers’ and reporters’ entire stylistic archives to produce direct market substitutes on demand.",
+      "atom_ids": [
+        "atm_f2e7e3"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_215004"
+    },
+    {
+      "sentence": "Three years later, on December 11, 2026, Pew Research Center’s Global Attitudes team was still summing up a year spent asking publics how technology is shaping their lives, “including concerns,” and at Georgetown that same month Democrats were reckoning with how hard it is to convince constituents that legislation answers all of those concerns at once.",
+      "atom_ids": [
+        "atm_0f2b00",
+        "atm_0d0c05",
+        "atm_1fa48f"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_215004"
+    },
+    {
+      "sentence": "The protective instinct is institutional and retrospective: redraw the boundary of authorship, defend the guild, slow the extraction.",
+      "atom_ids": [
+        "atm_f2e7e3"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_215004"
+    },
+    {
+      "sentence": "The measurements taken in the same years point the other way.",
+      "atom_ids": [
+        "atm_580685"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_215004"
+    },
+    {
+      "sentence": "An October 1, 2023 NBER study, w31788, found early AI adoption in production — automated-guided vehicles, machine learning, machine vision, natural language processing, and voice recognition, clustered with cloud computing and robotics and present in every sector — was not evenly spread but led by a handful of “superstar” cities and emerging startup hubs, a geography that could harden into a lasting divide.",
+      "atom_ids": [
+        "atm_1bbbf6",
+        "atm_65ae3c"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_215004"
+    },
+    {
+      "sentence": "A September 1, 2024 study, w32966, then measured from each technology’s first mass-market launch and found work adoption of generative AI had been as fast as the personal computer, and overall adoption faster than PCs or the internet, following the same early pattern by education and occupation.",
+      "atom_ids": [
+        "atm_580685"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_215004"
+    },
+    {
+      "sentence": "For economies outside those superstar hubs, speed changes the meaning of scarcity.",
+      "atom_ids": [
+        "atm_1bbbf6"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_215004"
+    },
+    {
+      "sentence": "On December 12, 2026, the World Bank blogs homepage still carried two July listings side by side: on July 1, “Who moves up and why?",
+      "atom_ids": [
+        "atm_501742"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_215004"
+    },
+    {
+      "sentence": "A closer look at the 2026-2027 World Bank Group Country Income Classifications Release,” and on July 6, “Small AI, Big Bets: How the World’s Most Impactful AI Startups Will Be Built in Emerging Markets.” Even Zilan Qian’s account of a viral Chinese meme — that more than half of China’s compute makes “AI slop” while more than half of America’s makes productivity — records not fear of displacement but anxiety about using the tool wrongly and falling behind in the US–China competition Sam Bresnick was discussing at CSET on November 26, 2026.",
+      "atom_ids": [
+        "atm_501742",
+        "atm_93d50a",
+        "atm_7183e8",
+        "atm_2db8e9"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_215004"
+    },
+    {
+      "sentence": "The collision is functional, not rhetorical: the same rapid, unevenly distributed diffusion that lets an emerging-market startup treat cloud-based AI as a compressed ladder up the income classifications is what allows a model trained in Seattle to synthesize a competing script, article, or image overnight.",
+      "atom_ids": [
+        "atm_f2e7e3"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_215004"
+    },
+    {
+      "sentence": "One side is trying to fence an archive already ingested.",
+      "atom_ids": [
+        "atm_0f2b00"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_215004"
+    },
+    {
+      "sentence": "The other is trying to climb before the fence becomes the map.",
+      "atom_ids": [
+        "atm_580685"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_215004"
+    }
+  ],
+  "glosses": []
+}

@@ -36,6 +36,48 @@ jobs:
           print('Vault JSONL validation passed.')
           "
 
+      - name: Validate migration-proof content/ bundles and provenance
+        run: |
+          uv run python -c "
+          import json, re, yaml
+          from pathlib import Path
+          known_atoms = set()
+          for p in sorted(Path('vault').glob('*/atoms.jsonl')):
+              for line in p.read_text(encoding='utf-8').splitlines():
+                  if line.strip():
+                      known_atoms.add(json.loads(line)['atom_id'])
+          for p in sorted(Path('corpus/strata').glob('*/atoms.jsonl')):
+              for line in p.read_text(encoding='utf-8').splitlines():
+                  if line.strip():
+                      known_atoms.add(json.loads(line)['atom_id'])
+          inline_tag_re = re.compile(r'\[atm_[0-9a-f]{6}\]')
+          checked = 0
+          for app_path in sorted(Path('content').glob('*/*/apparatus.json')):
+              bundle_dir = app_path.parent
+              md_path = bundle_dir / 'index.md'
+              assert md_path.exists(), f'Missing index.md in {bundle_dir}'
+              md_txt = md_path.read_text(encoding='utf-8')
+              assert md_txt.startswith('---\n'), f'Missing YAML frontmatter in {md_path}'
+              fm_end = md_txt.index('\n---\n', 4)
+              fm = yaml.safe_load(md_txt[4:fm_end])
+              assert fm.get('schema_version') == '2.0', f'Bad schema_version in {md_path}'
+              body = md_txt[fm_end + 5:]
+              assert not inline_tag_re.search(body), f'Inline [atm_...] tag leaked into {md_path}'
+              app = json.loads(app_path.read_text(encoding='utf-8'))
+              assert app.get('schema_version') == '2.0', f'Bad schema_version in {app_path}'
+              for b in app.get('bindings', []):
+                  for aid in b.get('atom_ids', []):
+                      assert aid in known_atoms, f'Unknown atom_id {aid} in {app_path}'
+              for g in app.get('glosses', []):
+                  for aid in g.get('atom_ids', []):
+                      assert aid in known_atoms, f'Unknown atom_id {aid} in gloss of {app_path}'
+              for d in app.get('guest_dispatches', []):
+                  for aid in d.get('atom_ids', []):
+                      assert aid in known_atoms, f'Unknown atom_id {aid} in dispatch of {app_path}'
+              checked += 1
+          print(f'Content bundle validation passed ({checked} bundles).')
+          "
+
       - name: Rebuild SQLite ledger from vault + corpus
         run: uv run machines index
 

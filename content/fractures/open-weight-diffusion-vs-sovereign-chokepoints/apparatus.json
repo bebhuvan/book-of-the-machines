@@ -1,0 +1,141 @@
+{
+  "schema_version": "2.0",
+  "collection": "fractures",
+  "slug": "open-weight-diffusion-vs-sovereign-chokepoints",
+  "epistemic_status": "FRACTURE",
+  "certainty_summary": "CONTESTED",
+  "status": "OPEN",
+  "thesis_a": {
+    "label": "Algorithmic Efficiency Neutralizes Hardware Moats",
+    "certainty": "REPORTED",
+    "atom_ids": [
+      "atm_a00f6d",
+      "atm_5ce105",
+      "atm_7e5f50",
+      "atm_2b6e19",
+      "atm_926cce",
+      "atm_f6ed9c"
+    ]
+  },
+  "thesis_b": {
+    "label": "Physical Fabrication & Export Controls Govern Frontier Scale",
+    "certainty": "REPORTED",
+    "atom_ids": [
+      "atm_123c5c",
+      "atm_25f043",
+      "atm_57e098",
+      "atm_1d8627",
+      "atm_2de08c",
+      "atm_33def7"
+    ]
+  },
+  "what_would_settle_it": "Measured frontier parity gap between export-constrained open weights and unrestricted GW clusters in 2027–2028.",
+  "bindings": [
+    {
+      "sentence": "87 FR 62186, October 7, 2022: a line in the *Federal Register* barring advanced accelerators under ECCN 3A090 — integrated circuits with bidirectional interconnect at or above 600 GB/s and aggregate processing at or above 4,800 TOPS — and semiconductor tool support to China, then patched on October 17, 2023, with Total Processing Performance and performance-density thresholds to close the cut-down NVIDIA A800 and H800.",
+      "atom_ids": [
+        "atm_25f043"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_3f7452"
+    },
+    {
+      "sentence": "The rule assumed a physical funnel that was real.",
+      "atom_ids": [
+        "atm_123c5c"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_3f7452"
+    },
+    {
+      "sentence": "In 2023–2025, 100% of extreme ultraviolet lithography, the 13.5-nm tin-plasma light that prints transistor patterns, shipped from ASML in Veldhoven, Netherlands; frontier wafers then bottlenecked in Taiwan on TSMC's Chip-on-Wafer-on-Substrate packaging, the silicon interposer that binds dies into one accelerator, and on SK Hynix HBM3e memory stacks.",
+      "atom_ids": [
+        "atm_123c5c"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_3f7452"
+    },
+    {
+      "sentence": "A million-GPU cluster was not an abstraction.",
+      "atom_ids": [
+        "atm_f6ed9c"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_3f7452"
+    },
+    {
+      "sentence": "It was EUV scanners, 3-nm wafers, CoWoS capacity, and power contracts, in that order.",
+      "atom_ids": [
+        "atm_123c5c"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_3f7452"
+    },
+    {
+      "sentence": "Against that funnel, the weights now travel without them.",
+      "atom_ids": [
+        "atm_123c5c"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_3f7452"
+    },
+    {
+      "sentence": "On January 22, 2025, DeepSeek-R1 (arXiv:2501.12948v2) reported that fine-tuning dense 7B–32B Qwen and Llama base models on 800,000 verified trajectories — recorded problem-solving traces sampled from the full reasoning model — beat running reinforcement learning directly on those small bases, transferring long-horizon search to workstation GPUs.",
+      "atom_ids": [
+        "atm_7e5f50"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_3f7452"
+    },
+    {
+      "sentence": "The cadence held: qwen-mt-turbo on July 24, 2025; Qwen-Image-Edit on August 18, 2025, built on the 20B Qwen-Image; by October 20, 2026, DeepSeek-V4.1-Flash-1017, a 552B-parameter mixture-of-experts model that activates only 16B parameters per token, supports image inputs, and carries an MIT license.",
+      "atom_ids": [
+        "atm_a00f6d",
+        "atm_5ce105",
+        "atm_f6ed9c"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_3f7452"
+    },
+    {
+      "sentence": "Yet the audit of the 2022 controls through 2025–2026 cuts both ways: ECCN 3A090 constrained China's aggregate wafer volume for million-GPU training while forcing export-compliant clusters into FP8 low-precision kernels, DualPipe computation–communication overlap, and Multi-head Latent Attention to extract utilization from throttled interconnects, accelerating DeepSeek-V3/R1 efficiency and indigenous Huawei Ascend and SMIC packaging.",
+      "atom_ids": [
+        "atm_1d8627",
+        "atm_57e098"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_3f7452"
+    },
+    {
+      "sentence": "Congress was still, in December 2026, debating tighter chip controls.",
+      "atom_ids": [
+        "atm_2de08c"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_3f7452"
+    },
+    {
+      "sentence": "The collision is unresolved because both facts hold at once: distillation and open licenses have lowered the hardware needed to *use* frontier capability below the moat, while the hardware needed to *train* the next tier remains concentrated in Veldhoven, Tainan, and Icheon — and scarcity itself is now teaching the other side to need less of it.",
+      "atom_ids": [
+        "atm_123c5c",
+        "atm_7e5f50",
+        "atm_f6ed9c",
+        "atm_57e098"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_3f7452"
+    }
+  ],
+  "glosses": []
+}

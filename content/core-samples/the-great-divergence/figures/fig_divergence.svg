@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 420" width="980" height="420">
+  <rect width="980" height="420" fill="#FAFAFA"/>
+  <line x1="0" y1="1" x2="980" y2="1" stroke="#0A0A0B" stroke-width="2"/>
+  <text x="46" y="34" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#FF3B00">PLATE CS-01 · CORE SAMPLE SCHEMATIC</text>
+  <text x="46" y="58" font-family="Inter, -apple-system, Helvetica Neue, sans-serif" font-size="19" font-weight="600" letter-spacing="-0.015em" fill="#0A0A0B">One Compression Shock, Two Incompatible Horizons</text>
+  <text x="46" y="78" font-family="Inter, -apple-system, Helvetica Neue, sans-serif" font-size="12.5" fill="#52525B">Identical frontier inference costs diffract into institutional friction in high-wage incumbents and leapfrog velocity in emerging markets.</text>
+  <line x1="46" y1="112" x2="934" y2="112" stroke="#E4E4E7" stroke-width="1"/>
+  <rect x="46" y="130" width="240" height="214" fill="none" stroke="#0A0A0B" stroke-width="1.2"/>
+  <text x="62" y="156" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="600" fill="#71717A">01 · SHARED DRIVER</text>
+  <text x="62" y="180" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#0A0A0B">Artificial Time &amp; Cheap Tokens</text>
+  <text x="62" y="206" font-family="Inter, sans-serif" font-size="11.5" fill="#52525B">Open-weight parity + falling API cost</text>
+  <text x="62" y="224" font-family="Inter, sans-serif" font-size="11.5" fill="#52525B">compress expertise into ubiquitous</text>
+  <text x="62" y="242" font-family="Inter, sans-serif" font-size="11.5" fill="#52525B">mobile &amp; browser access globally.</text>
+  <line x1="62" y1="264" x2="270" y2="264" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="62" y="286" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#0A0A0B">STRATUM III · 2023–2026</text>
+  <text x="62" y="304" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" fill="#71717A">SAME WEIGHTS · SAME PHYSICS</text>
+  <path d="M 286 210 C 350 210, 355 168, 412 168" fill="none" stroke="#0A0A0B" stroke-width="1.5"/>
+  <path d="M 286 264 C 350 264, 355 304, 412 304" fill="none" stroke="#FF3B00" stroke-width="1.8"/>
+  <circle cx="286" cy="210" r="3" fill="#0A0A0B"/>
+  <circle cx="286" cy="264" r="3.5" fill="#FF3B00"/>
+  <rect x="412" y="130" width="522" height="96" fill="none" stroke="#0A0A0B" stroke-width="1.2"/>
+  <text x="430" y="154" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="600" fill="#0A0A0B">POLE A · HIGH-LEGACY INCUMBENT REGIMES</text>
+  <text x="430" y="176" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#0A0A0B">Displacement Dread, Credential Defense &amp; Litigation</text>
+  <text x="430" y="198" font-family="Inter, sans-serif" font-size="11.5" fill="#52525B">Pew public anxiety, copyright dockets, classroom retreats, slow firm restructuring.</text>
+  <rect x="412" y="248" width="522" height="96" fill="none" stroke="#FF3B00" stroke-width="1.5"/>
+  <text x="430" y="272" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="600" fill="#FF3B00">POLE B · EMERGING-MARKET &amp; LEAPFROG REGIMES</text>
+  <text x="430" y="294" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#0A0A0B">Scarcity Compression, Bilingual Tooling &amp; Asymmetric Optimism</text>
+  <text x="430" y="316" font-family="Inter, sans-serif" font-size="11.5" fill="#52525B">World Bank &amp; Rest of World field evidence: mobile-first access to scarce domain skill.</text>
+  <line x1="46" y1="368" x2="934" y2="368" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="46" y="402" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" fill="#71717A">SYNTHESIS SCHEMA · GROUNDED IN VAULT/2026-12 WORLD BANK, PEW, REST OF WORLD, NBER &amp; CHINAI RECEIPTS.</text>
+</svg>
