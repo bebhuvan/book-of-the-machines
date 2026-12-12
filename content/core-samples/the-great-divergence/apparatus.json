@@ -21,80 +21,54 @@
   ],
   "bindings": [
     {
-      "sentence": "On 5 February 2025, a World Bank Policy Research Working Paper laid a single measure of potential AI occupational exposure over harmonized labor-force surveys for 25 low- and middle-income countries, together covering 3.5 billion people, and concluded that labor-market impacts in developing, especially low-income, countries would be more limited than in high-income countries.",
+      "sentence": "Why does the same new intelligence make one small team feel suddenly limitless and a thousand-person organization feel suddenly stuck?",
       "atom_ids": [
-        "atm_849ea9"
+        "atm_bcc979",
+        "atm_5e51d3"
       ],
       "grounded": true,
       "certainty": "REPORTED",
       "block_id": "blk_e7f30b"
     },
     {
-      "sentence": "An earlier World Bank review, dated 2 October 2024, explained why the usual leapfrogging story might invert.",
+      "sentence": "The model arrives on every screen at once, yet the experience is not shared.",
       "atom_ids": [
-        "atm_952457"
+        "atm_1bbbf6"
       ],
       "grounded": true,
       "certainty": "REPORTED",
       "block_id": "blk_e7f30b"
     },
     {
-      "sentence": "The previous wave of information and communications technologies had paid in developing economies by reducing search and coordination costs, through improved matching of sellers to buyers; “smart” automation and AI, which reduce labor costs rather than search costs, might therefore produce lower productivity gains there.",
+      "sentence": "In one corner, a handful of builders improvise a new way of working in days.",
       "atom_ids": [
-        "atm_63314d"
+        "atm_bcc979"
       ],
       "grounded": true,
       "certainty": "REPORTED",
       "block_id": "blk_e7f30b"
     },
     {
-      "sentence": "Yet determinism was not the only available reading.",
+      "sentence": "Down the hall, everyone else is asked to absorb the revolution through the old manuals, the old org chart, the old approval chains.",
       "atom_ids": [
-        "atm_f6ed9c"
+        "atm_bcc979",
+        "atm_5e51d3"
       ],
       "grounded": true,
       "certainty": "REPORTED",
       "block_id": "blk_e7f30b"
     },
     {
-      "sentence": "A February 2025 World Bank study of preparedness traced Singapore, Northern Europe, Malaysia, Kazakhstan, Ghana, Rwanda, China, and India, arguing that even resource-constrained nations could achieve substantial AI advances through strategic investments and coherent policies.",
+      "sentence": "Venkatesh Rao, whose Artificial Time lens asks how new tools bend our sense of past and future, calls this the familiar spectacle of a couple of 1000x vibe-builders spinning up a speculative organization inside an old one, while several thousand others thrash about trying to adopt AI with pre-AI enterprise models.",
       "atom_ids": [
-        "atm_e6e972"
+        "atm_bcc979"
       ],
       "grounded": true,
       "certainty": "REPORTED",
       "block_id": "blk_e7f30b"
     },
     {
-      "sentence": "The same model weights entered different scarcities, and the clocks did not start in unison.",
-      "atom_ids": [
-        "atm_f6ed9c"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_e7f30b"
-    },
-    {
-      "sentence": "In the United States, scarcity compression was measurable at the level of the individual workstation.",
-      "atom_ids": [
-        "atm_2db8e9"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_946d09"
-    },
-    {
-      "sentence": "A study published in April 2023 found that access to a generative AI assistant increased productivity, measured as issues resolved per hour, by 14 percent on average among 5,179 customer-support agents, with the greatest impact on novice and low-skilled workers and minimal impact on experienced and highly skilled workers; the authors offered suggestive evidence that the model disseminated the potentially tacit knowledge of more able workers and helped newer workers move down the experience curve.",
-      "atom_ids": [
-        "atm_46d303",
-        "atm_e6a3c3"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_946d09"
-    },
-    {
-      "sentence": "By September 2024, researchers could report that, relative to each technology’s first mass-market launch, work adoption of generative AI had been as fast as the personal computer and overall adoption faster than either PCs or the internet.",
+      "sentence": "The speed underneath that split is startling.",
       "atom_ids": [
         "atm_580685"
       ],
@@ -103,333 +77,327 @@
       "block_id": "blk_946d09"
     },
     {
-      "sentence": "Surface speed coexisted with concentration underneath.",
+      "sentence": "Measured from its first mass-market product launch, work adoption of generative AI has been as fast as that of the personal computer, the office machine that once defined modern productivity.",
       "atom_ids": [
-        "atm_ace5c5"
+        "atm_580685"
       ],
       "grounded": true,
       "certainty": "REPORTED",
       "block_id": "blk_946d09"
     },
     {
-      "sentence": "Early adoption was far from evenly distributed, led by a handful of “superstar” cities and emerging startup hubs, raising the possibility of a growing AI divide.",
+      "sentence": "Overall adoption, beyond the workplace alone, was faster than either PCs or the internet.",
+      "atom_ids": [
+        "atm_580685"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_946d09"
+    },
+    {
+      "sentence": "Early adopters looked strikingly familiar too: generative AI and PCs followed very similar patterns by education, occupation, and other characteristics.",
+      "atom_ids": [
+        "atm_580685"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_946d09"
+    },
+    {
+      "sentence": "The revolution did not crawl.",
+      "atom_ids": [
+        "atm_580685"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_946d09"
+    },
+    {
+      "sentence": "It arrived at PC speed, and then outran its predecessors in the wider world.",
+      "atom_ids": [
+        "atm_580685"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_946d09"
+    },
+    {
+      "sentence": "Yet speed is not sameness.",
+      "atom_ids": [
+        "atm_580685"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_48d3d5"
+    },
+    {
+      "sentence": "A survey of American firms, asking who uses AI, what for, and where, found early uptake far from evenly distributed.",
       "atom_ids": [
         "atm_1bbbf6"
       ],
       "grounded": true,
       "certainty": "REPORTED",
-      "block_id": "blk_946d09"
+      "block_id": "blk_48d3d5"
     },
     {
-      "sentence": "A firm-level study of automation, careful to report association rather than causation, linked use of advanced technologies to 11.4 percent higher labor productivity, accounting for 20–30 percent of the difference between large firms and the median firm in an industry; because larger firms were much more likely to adopt, 12–64 percent of U.S. workers and 22–72 percent of manufacturing workers were exposed despite low firm-level adoption.",
+      "sentence": "A handful of superstar cities and emerging hubs for startups led adoption, and much of the country trailed behind.",
       "atom_ids": [
-        "atm_0f9e71",
-        "atm_a469be"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_946d09"
-    },
-    {
-      "sentence": "Within firms, mean task exposure depressed demand, but concentration in a few tasks allowed workers to reallocate effort, and productivity-driven increases in labor demand at adopting firms partly offset losses elsewhere.",
-      "atom_ids": [
-        "atm_ace5c5",
-        "atm_565a4d"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_946d09"
-    },
-    {
-      "sentence": "Expertise was being compressed in one chair while established hierarchies held in the next.",
-      "atom_ids": [
-        "atm_f6ed9c"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_946d09"
-    },
-    {
-      "sentence": "The second rhythm arrived before the machine did.",
-      "atom_ids": [
-        "atm_ae7551"
+        "atm_1bbbf6"
       ],
       "grounded": true,
       "certainty": "REPORTED",
       "block_id": "blk_48d3d5"
     },
     {
-      "sentence": "U.S. senior applicants to diagnostic radiology dropped roughly 18 percent between 2016 and 2018 amid widespread Student Doctor Network citations of Geoffrey Hinton’s five-year obsolescence remark, exacerbating early-2020s clinical staffing shortfalls.",
+      "sentence": "Weighted by employment, average AI adoption was just over 18 percent, sharply above the unweighted firm rate of fewer than 6 percent.",
       "atom_ids": [
-        "atm_0d0b28"
+        "atm_232589"
       ],
       "grounded": true,
       "certainty": "REPORTED",
       "block_id": "blk_48d3d5"
     },
     {
-      "sentence": "Venkatesh Rao gives such lag an organizational name: Conway’s Mush, produced, he writes, when Conway’s Law applied to AI lets “ooze-mirroring-ooze” rapidly metabolize knowledge and know-how from legacy organizations without necessarily reorganizing them.",
+      "sentence": "Larger employers were far more likely to be counted in the transformation than the typical firm.",
       "atom_ids": [
-        "atm_b61c39"
+        "atm_232589",
+        "atm_786fe4"
       ],
       "grounded": true,
       "certainty": "REPORTED",
       "block_id": "blk_48d3d5"
     },
     {
-      "sentence": "The crude version appeared in a Chinese building-facade cleaning robotics firm whose robots, when they failed to finish a job, were quietly completed by human workers whose costs were folded into the project budget.",
+      "sentence": "The researchers raised a plain possibility: if those early patterns persist, an AI divide could grow.",
       "atom_ids": [
-        "atm_551c2c"
+        "atm_1bbbf6"
       ],
       "grounded": true,
       "certainty": "REPORTED",
       "block_id": "blk_48d3d5"
     },
     {
-      "sentence": "Anxiety supplied another gear.",
+      "sentence": "That unevenness is why the mood matters as much as the machinery.",
       "atom_ids": [
-        "atm_7183e8"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_48d3d5"
-    },
-    {
-      "sentence": "A viral Chinese narrative held that more than half of China’s computing power made AI slop while America’s went to productivity, a claim traced to an early-June investor meeting at which COL Group cited industry research putting AI-generated short dramas and video generation first in China’s token consumption at 55 percent; Zilan Qian read the meme as national anxiety about not using AI “the right way” and falling behind.",
-      "atom_ids": [
-        "atm_66e626",
-        "atm_7183e8"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_48d3d5"
-    },
-    {
-      "sentence": "In the United States, meanwhile, China was repeatedly deemed to be catching up or narrowing the gap despite a year of evaluations showing Chinese models lagging, a persistence attributed to life still lived in the DeepSeek shock.",
-      "atom_ids": [
-        "atm_221cc0"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_48d3d5"
-    },
-    {
-      "sentence": "Identical artifacts traveled just as unevenly: DeepSeek-V4.1-Flash-1017, a 552B-A16B model supporting image inputs under an MIT license, could be released in October 2026, while a Department of Homeland Security restriction left it unclear whether fine-tuned models or models trained on DeepSeek outputs would be banned, and an Indian firm’s “Made in India” model sparked controversy over its dependence on Qwen 3.5.",
-      "atom_ids": [
-        "atm_f6ed9c",
-        "atm_cfb792",
-        "atm_b75004"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_48d3d5"
-    },
-    {
-      "sentence": "One shock, then, but incompatible horizons: where tacit expertise was scarce, the model arrived as a substitute teacher; where credentials and legacy organizations were entrenched, it arrived first as a threat to status, and only later, if at all, as a reason to rebuild.",
-      "atom_ids": [
-        "atm_e6a3c3"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_48d3d5"
-    },
-    {
-      "sentence": "On 5 February 2025, a World Bank Policy Research Working Paper laid its measure of potential AI occupational exposure across harmonized labor force surveys for 25 low- and middle-income countries, covering 3.5 billion people, and concluded that labor-market impacts in developing countries, especially low-income countries, would be more limited than in high-income countries.",
-      "atom_ids": [
-        "atm_849ea9"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_74c914"
-    },
-    {
-      "sentence": "The finding sounds like a consolation prize until it is read beside its companion warning from 2 October 2024, in the World Bank review *Digitalization and Inclusive Growth*: for developing economies, productivity gains from “smart” automation and artificial intelligence that reduce labor costs may be lower than from the previous wave of information and communications technologies, which improved the matching of sellers to buyers by reducing search and coordination costs.",
-      "atom_ids": [
-        "atm_63314d"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_74c914"
-    },
-    {
-      "sentence": "A telephone, a marketplace listing, a payment made without a trip to a distant town — that first digital wave cut the friction between strangers.",
-      "atom_ids": [
-        "atm_63314d"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_74c914"
-    },
-    {
-      "sentence": "The new wave arrives with a different promise, and a different risk.",
-      "atom_ids": [
-        "atm_f6ed9c"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_74c914"
-    },
-    {
-      "sentence": "Where there were few specialists to displace, there is also less routine office labor for the model to cheapen.",
-      "atom_ids": [
-        "atm_ace5c5"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_74c914"
-    },
-    {
-      "sentence": "What it can do instead is stand in for an absent teacher.",
-      "atom_ids": [
-        "atm_b61c39"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_74c914"
-    },
-    {
-      "sentence": "That substitution is not a metaphor.",
-      "atom_ids": [
-        "atm_f6ed9c"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_7ed62b"
-    },
-    {
-      "sentence": "In *Generative AI at Work* (2023), researchers gave an AI assistant to 5,179 customer-support agents and measured what a human supervisor would recognize first: issues resolved per hour.",
-      "atom_ids": [
-        "atm_46d303"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_7ed62b"
-    },
-    {
-      "sentence": "Access increased productivity by 14 percent on average.",
-      "atom_ids": [
-        "atm_46d303"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_7ed62b"
-    },
-    {
-      "sentence": "The distribution mattered more than the average.",
-      "atom_ids": [
-        "atm_46d303"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_7ed62b"
-    },
-    {
-      "sentence": "Novice and low-skilled workers gained the most, with minimal impact on experienced and highly skilled workers, because the model “disseminates the potentially tacit knowledge of more able workers and helps newer workers move down the experience curve.” Inside the ticket queue, the mechanism is concrete.",
-      "atom_ids": [
-        "atm_46d303",
-        "atm_e6a3c3"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_7ed62b"
-    },
-    {
-      "sentence": "A phrasing the best agent learned over years — which question to ask, which error is likely behind a complaint, which sentence calms a customer without promising what cannot be delivered — is lifted from one worker’s habits and placed, instantly, before a beginner.",
-      "atom_ids": [
-        "atm_e6a3c3"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_7ed62b"
-    },
-    {
-      "sentence": "The gap does not close because the beginner has become an expert.",
-      "atom_ids": [
-        "atm_e6a3c3"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_7ed62b"
-    },
-    {
-      "sentence": "It closes because expertise has been compressed into a form that can be handed across the room, across an ocean, at the moment of work.",
-      "atom_ids": [
-        "atm_e6a3c3"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_7ed62b"
-    },
-    {
-      "sentence": "Where able workers are already thick on the ground, that is a convenience.",
-      "atom_ids": [
-        "atm_ace5c5"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_7ed62b"
-    },
-    {
-      "sentence": "Where human specialists are rare, it is a ladder.",
-      "atom_ids": [
-        "atm_e7d308"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_7ed62b"
-    },
-    {
-      "sentence": "On 24 February 2025, the World Bank’s *Beyond the AI Divide* found that ladder being built — unevenly, by hand — in places the old story had written off as consumers alone.",
-      "atom_ids": [
-        "atm_849ea9",
         "atm_1bbbf6",
-        "atm_e6e972"
+        "atm_0d0c05"
       ],
       "grounded": true,
       "certainty": "REPORTED",
-      "block_id": "blk_57d5da"
+      "block_id": "blk_1b0582"
     },
     {
-      "sentence": "Its cases run Singapore, Northern Europe, Malaysia, Kazakhstan, Ghana, Rwanda, China, and India, and together, in the paper’s careful language, they show how “even resource-constrained nations can achieve substantial artificial intelligence advancements through strategic investments and coherent policies.” India exposes the human wiring under that policy.",
+      "sentence": "Over the course of 2026, Pew Research Center's Global Attitudes team, the survey operation that tracks worldwide public opinion on major questions, examined how technology is shaping lives, including the concerns people attach to it.",
       "atom_ids": [
-        "atm_e6e972"
+        "atm_0f2b00",
+        "atm_0d0c05"
       ],
       "grounded": true,
       "certainty": "REPORTED",
-      "block_id": "blk_57d5da"
+      "block_id": "blk_1b0582"
     },
     {
-      "sentence": "From 1980 onward, the Computer History Museum notes, graduates did not simply emigrate; they circulated between India and abroad, creating global networks linking Silicon Valley and Bengaluru, until Indian-educated technologists led major technology companies as CEOs.",
+      "sentence": "Anxiety, in this framing, is not a footnote to adoption; it is one of the ways adoption is experienced long before it is measured in productivity.",
       "atom_ids": [
-        "atm_30f1f0",
+        "atm_0d0c05"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_1b0582"
+    },
+    {
+      "sentence": "The same tool that registers as liberation in one place can register as threat in another, depending on what work, status, and security people feel it touches.",
+      "atom_ids": [
+        "atm_1bbbf6",
+        "atm_0d0c05"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_1b0582"
+    },
+    {
+      "sentence": "Speed tells us how quickly models spread.",
+      "atom_ids": [
+        "atm_580685"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_ff49ae"
+    },
+    {
+      "sentence": "Mood tells us what their arrival means.",
+      "atom_ids": [
+        "atm_0d0c05"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_ff49ae"
+    },
+    {
+      "sentence": "The stakes of that divergence are spelled out most plainly for countries that arrive late.",
+      "atom_ids": [
+        "atm_b96176"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_b9f5d9"
+    },
+    {
+      "sentence": "A March 2025 World Bank handbook for policymakers warns of a historical-economic risk: countries that delay adoption and fail to develop an edge in high-skill services may find that advances in AI shrink the space to generate well-paid jobs in those services.",
+      "atom_ids": [
+        "atm_b96176"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_b9f5d9"
+    },
+    {
+      "sentence": "Delay is not neutral.",
+      "atom_ids": [
+        "atm_b96176"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_b9f5d9"
+    },
+    {
+      "sentence": "It can narrow the very ladder countries hoped to climb.",
+      "atom_ids": [
+        "atm_b96176"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_b9f5d9"
+    },
+    {
+      "sentence": "Artificial Time makes the squeeze visible: one horizon races ahead, another is asked to catch up on terms it did not choose.",
+      "atom_ids": [
+        "atm_f6ed9c"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_fead3d"
+    },
+    {
+      "sentence": "In a support queue just after the morning surge, a novice agent watches a ticket climb and the assistant draft a reply before she has found the right policy.",
+      "atom_ids": [
+        "atm_46d303"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_74c914"
+    },
+    {
+      "sentence": "The wording is calm, specific, almost veteran-like: acknowledge, diagnose, offer next step.",
+      "atom_ids": [
         "atm_4ccabf"
       ],
       "grounded": true,
       "certainty": "REPORTED",
-      "block_id": "blk_57d5da"
+      "block_id": "blk_74c914"
     },
     {
-      "sentence": "Drop a model into that circulation and it lands among people who can interrogate it, translate it, and carry its habits home.",
+      "sentence": "She edits a clause, sends it, and the timer stops sooner than it would have last month.",
       "atom_ids": [
-        "atm_b75004"
+        "atm_46d303"
       ],
       "grounded": true,
       "certainty": "REPORTED",
-      "block_id": "blk_57d5da"
+      "block_id": "blk_74c914"
     },
     {
-      "sentence": "Elsewhere the same shock produced a warning about borrowed rungs: an Indian company promoted a model as “Made in India,” then took the controversy over its dependence on Qwen 3.5 — a provenance failure, a wrapper around someone else’s weights.",
+      "sentence": "Nothing dramatic has happened.",
       "atom_ids": [
-        "atm_b75004"
+        "atm_4ccabf"
       ],
       "grounded": true,
       "certainty": "REPORTED",
-      "block_id": "blk_57d5da"
+      "block_id": "blk_74c914"
     },
     {
-      "sentence": "Optimism in the Global South, then, is not the belief that exposure statistics will save anyone, nor that this wave must repeat the matching gains of the old.",
+      "sentence": "No expert leaned over her chair.",
       "atom_ids": [
-        "atm_63314d",
+        "atm_4ccabf"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_74c914"
+    },
+    {
+      "sentence": "Yet the distance between knowing the product and knowing how to speak like someone who has handled a thousand similar failures has suddenly narrowed.",
+      "atom_ids": [
+        "atm_46d303"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_74c914"
+    },
+    {
+      "sentence": "That narrowing matters most where experienced humans were never plentiful to begin with.",
+      "atom_ids": [
+        "atm_46d303"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_74c914"
+    },
+    {
+      "sentence": "A study of 5,179 customer-support agents put a number on that moment.",
+      "atom_ids": [
+        "atm_46d303"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_7ed62b"
+    },
+    {
+      "sentence": "Workers given access to a generative AI assistant resolved 14 percent more issues per hour on average.",
+      "atom_ids": [
+        "atm_46d303"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_7ed62b"
+    },
+    {
+      "sentence": "The gains were not evenly shared.",
+      "atom_ids": [
+        "atm_46d303"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_7ed62b"
+    },
+    {
+      "sentence": "They were largest for novice and lower-skilled workers, and minimal for the experienced and highly skilled.",
+      "atom_ids": [
+        "atm_46d303"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_7ed62b"
+    },
+    {
+      "sentence": "The tool did not raise the ceiling so much as it raised the floor.",
+      "atom_ids": [
+        "atm_46d303"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_7ed62b"
+    },
+    {
+      "sentence": "It compressed tacit knowledge, the phrasing and sequencing and judgment usually learned slowly beside veterans, into a draft a beginner could use immediately.",
+      "atom_ids": [
+        "atm_46d303"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_7ed62b"
+    },
+    {
+      "sentence": "A World Bank working paper from February 2025 asked whether that compression would look the same across developing economies.",
+      "atom_ids": [
         "atm_849ea9"
       ],
       "grounded": true,
@@ -437,492 +405,704 @@
       "block_id": "blk_57d5da"
     },
     {
-      "sentence": "It is narrower, harder: where a scarce expert’s tacit knowledge reaches novices at the instant they need it, the machine arrives less as a rival for a credentialed job than as the first rung of a ladder that had been missing.",
+      "sentence": "It applied a measure of potential AI occupational exposure to harmonized labor-force surveys from 25 low- and middle-income countries, covering 3.5 billion people.",
       "atom_ids": [
-        "atm_e6a3c3",
-        "atm_46d303"
+        "atm_849ea9"
       ],
       "grounded": true,
       "certainty": "REPORTED",
       "block_id": "blk_57d5da"
     },
     {
-      "sentence": "In November 2016, in remarks at the Rotman School in Toronto, Geoffrey Hinton delivered the five-year obsolescence line about radiologists that would travel farther through student forums than through hospital reading rooms.",
+      "sentence": "Its conclusion ran counter to the loudest forecasts: labor-market impacts in developing countries, and especially in low-income countries, will likely be more limited than in high-income countries.",
       "atom_ids": [
-        "atm_0d0b28"
+        "atm_849ea9"
       ],
       "grounded": true,
       "certainty": "REPORTED",
-      "block_id": "blk_e883f5"
+      "block_id": "blk_57d5da"
     },
     {
-      "sentence": "Fourth-year medical students on Student Doctor Network traded links to the clip, and United States allopathic senior applicants to diagnostic radiology fell roughly 18 percent between 2016 and 2018, a dip that ironically worsened the radiologist shortage of the early 2020s.",
-      "atom_ids": [
-        "atm_0d0b28"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_e883f5"
-    },
-    {
-      "sentence": "The machine had taken no job.",
-      "atom_ids": [
-        "atm_ae7551"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_e883f5"
-    },
-    {
-      "sentence": "The expectation of its arrival had reorganized a training pipeline, and that sequence — credential anxiety first, deployment later — is the incumbent cliff in miniature.",
-      "atom_ids": [
-        "atm_66e626"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_e883f5"
-    },
-    {
-      "sentence": "Where expertise once protected a high-wage occupation, the model does not need to be installed to change behavior: applications thin, curricula harden into defense, and firms hesitate at the threshold of reorganizing work around a system that threatens the value of the people who currently authorize it.",
+      "sentence": "The ladder is not untouched.",
       "atom_ids": [
         "atm_f6ed9c"
       ],
       "grounded": true,
       "certainty": "REPORTED",
-      "block_id": "blk_e883f5"
+      "block_id": "blk_57d5da"
     },
     {
-      "sentence": "Inside firms that do adopt, the gains arrive in a form the incumbents can measure but cannot readily generalize.",
+      "sentence": "It is, for now, less directly in the path of the shock.",
       "atom_ids": [
-        "atm_a469be"
+        "atm_849ea9"
       ],
       "grounded": true,
       "certainty": "REPORTED",
-      "block_id": "blk_9dc77a"
+      "block_id": "blk_57d5da"
     },
     {
-      "sentence": "In the firm-level view from the 2019 Annual Business Survey, use of advanced technologies was associated — not shown causally — with 11.4 percent higher labor productivity, the output per hour worked, accounting for 20 to 30 percent of the productivity difference between large firms and the median firm in an industry, while adopters also showed lower labor shares, the fraction of value paid out as wages.",
+      "sentence": "Preparedness, a World Bank analysis published the same month argued, is not simply a prize of wealth.",
       "atom_ids": [
-        "atm_0f9e71"
+        "atm_849ea9",
+        "atm_e6e972"
       ],
       "grounded": true,
       "certainty": "REPORTED",
-      "block_id": "blk_9dc77a"
+      "block_id": "blk_2e93cf"
     },
     {
-      "sentence": "Because large firms adopt at far higher rates, 12 to 64 percent of American workers and 22 to 72 percent of manufacturing workers were exposed to these technologies despite low firm-level adoption counts, ranges wide enough to preserve real uncertainty about who is actually touched.",
+      "sentence": "Its case studies, Singapore and Northern Europe alongside Malaysia, Kazakhstan, Ghana, Rwanda, China, and India, show resource-constrained nations achieving substantial AI advances through strategic investments and coherent policies.",
       "atom_ids": [
-        "atm_a469be"
+        "atm_e6e972"
       ],
       "grounded": true,
       "certainty": "REPORTED",
-      "block_id": "blk_9dc77a"
+      "block_id": "blk_2e93cf"
     },
     {
-      "sentence": "Early generative AI adoption followed the same geography: a handful of superstar cities and emerging startup hubs led, raising the possibility of a lasting divide if those patterns persist.",
+      "sentence": "The point is institutional, not magical.",
       "atom_ids": [
-        "atm_1bbbf6"
+        "atm_e6e972"
       ],
       "grounded": true,
       "certainty": "REPORTED",
-      "block_id": "blk_9dc77a"
+      "block_id": "blk_2e93cf"
     },
     {
-      "sentence": "At the level of the individual task, the mechanism is narrower and less theatrical.",
-      "atom_ids": [
-        "atm_ace5c5"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_9dc77a"
-    },
-    {
-      "sentence": "Access to an AI assistant — a system seated beside each of 5,179 customer support agents, proposing language and troubleshooting steps drawn from prior successful tickets — increased issues resolved per hour by 14 percent on average, with the greatest impact on novice and low-skilled workers and minimal impact on experienced and highly skilled workers.",
-      "atom_ids": [
-        "atm_46d303"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_9dc77a"
-    },
-    {
-      "sentence": "The model disseminated the potentially tacit knowledge of more able workers and helped newer workers move down the experience curve, compressing experience-related productivity gaps.OK But in a labor market built on credentialed ladders, compression registers both as productivity and as rent erosion, which is why mean task exposure can depress demand for an occupation while concentration of exposure in a few tasks allows workers to reallocate effort and offset losses, and why strong task substitution can coexist with modest overall employment effects as productivity-driven demand rises at adopting firms.",
-      "atom_ids": [
-        "atm_e6a3c3",
-        "atm_ace5c5",
-        "atm_565a4d"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_9dc77a"
-    },
-    {
-      "sentence": "Speed at the surface.",
-      "atom_ids": [
-        "atm_ae7551"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_aabd2b"
-    },
-    {
-      "sentence": "Sludge underneath.",
-      "atom_ids": [
-        "atm_ae7551"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_aabd2b"
-    },
-    {
-      "sentence": "Measured from each technology's first mass-market product launch, generative AI work adoption matched the personal computer, and overall adoption outran both PCs and the internet — yet an organization still mirrors its own communication structure in its software, with a language model as readily as with any earlier system.",
-      "atom_ids": [
-        "atm_580685",
-        "atm_b61c39"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_aabd2b"
-    },
-    {
-      "sentence": "Venkatesh Rao calls the result Conway's Mush: Conway's Law, the tendency of software to reproduce who talks to whom, applied to AI in high-playability corners where outputs are easy to prompt and circulate.",
-      "atom_ids": [
-        "atm_b61c39"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_aabd2b"
-    },
-    {
-      "sentence": "There, ooze-mirroring-ooze rapidly sucks up and metabolizes knowledge and know-how from legacy organizations, without changing who decides, who is paid, or how work is routed.",
-      "atom_ids": [
-        "atm_b61c39"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_aabd2b"
-    },
-    {
-      "sentence": "The model is poured into the old channels.",
-      "atom_ids": [
-        "atm_f6ed9c"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_aabd2b"
-    },
-    {
-      "sentence": "Fluency rises.",
-      "atom_ids": [
-        "atm_ae7551"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_aabd2b"
-    },
-    {
-      "sentence": "Headcount ladders and approval chains remain intact.",
-      "atom_ids": [
-        "atm_ae7551"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_aabd2b"
-    },
-    {
-      "sentence": "The measured advantage pools in large firms — technology use associated with 11.4% higher labor productivity, accounting for 20–30% of the productivity gap between large firms and the median firm — instead of diffusing as a general reorganization.",
-      "atom_ids": [
-        "atm_0f9e71"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_aabd2b"
-    },
-    {
-      "sentence": "There, where the scarce expert was missing, the machine could become the first rung: disseminating the tacit knowledge of more able workers, helping newer workers move down the experience curve, lifting issues resolved per hour by 14% on average among 5,179 customer-support agents, with the largest gains for novices.",
-      "atom_ids": [
-        "atm_e6a3c3",
-        "atm_46d303"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_aabd2b"
-    },
-    {
-      "sentence": "Here, where the expert is present and credentialed, it more often becomes a mirror held up to the institution — impressive in the ticket queue, contested in the training pipeline, absorbed by the mush before it can remake the firm.",
-      "atom_ids": [
-        "atm_b61c39"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_aabd2b"
-    },
-    {
-      "sentence": "On 20 October 2026 a reader opening the latest open-artifacts ledger found not a press release but a specification: DeepSeek-V4.1-Flash-1017, a 552B-A16B iteration carrying the MIT license and accepting image inputs, the second new model from the lab since the previous issue.",
-      "atom_ids": [
-        "atm_f6ed9c"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_bc8dc5"
-    },
-    {
-      "sentence": "The license matters because it turns a training run into a portable artifact, something a firm in Bangalore, a ministry in Astana, or a graduate student in Nairobi can download, inspect, and rebuild around without negotiating access to a closed API.",
-      "atom_ids": [
-        "atm_ae7551"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_bc8dc5"
-    },
-    {
-      "sentence": "By November the recombination was visible inside the architectures themselves, some layers following Kimi's linear attention and others mixing in DeepSeek's sparse attention, different Chinese laboratories supplying interchangeable parts to the same machine.",
-      "atom_ids": [
-        "atm_d8d904"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_bc8dc5"
-    },
-    {
-      "sentence": "On 1 November a research prototype pushed the logic one level up, a super-agent managing multiple individual agents and reporting back to a human controller, DeepSeek letting AI supervise AI while the human retained the final signature.",
-      "atom_ids": [
-        "atm_e7d308"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_bc8dc5"
-    },
-    {
-      "sentence": "Geography compresses when the weights travel this easily.",
-      "atom_ids": [
-        "atm_ae7551"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_bc8dc5"
-    },
-    {
-      "sentence": "Expertise no longer has to reside where the model was trained.",
-      "atom_ids": [
-        "atm_f6ed9c"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_bc8dc5"
-    },
-    {
-      "sentence": "That compression does not abolish hierarchy; it relocates the contest to provenance, procurement, and policy.",
-      "atom_ids": [
-        "atm_cfb792"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_bf6b8d"
-    },
-    {
-      "sentence": "The same October ledger noted a Department of Homeland Security order restricting DeepSeek from federal civilian procurement, then left the boundary deliberately blurred: it was not clear how the order would treat finetuned models or models trained on DeepSeek outputs, even though NVIDIA's Nemotron models had long relied heavily on DeepSeek in their training recipes.",
-      "atom_ids": [
-        "atm_cfb792"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_bf6b8d"
-    },
-    {
-      "sentence": "A ban on a named lab thus becomes a question about genealogy, and genealogy is hard to police once weights are copied.",
-      "atom_ids": [
-        "atm_7183e8"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_bf6b8d"
-    },
-    {
-      "sentence": "In November an Indian company promoted a model as \"Made in India,\" only to spark controversy over its dependence on Qwen 3.5, a small sovereign-AI parable in which national branding concealed a Chinese foundation.",
-      "atom_ids": [
-        "atm_b75004"
-      ],
-      "grounded": true,
-      "certainty": "REPORTED",
-      "block_id": "blk_bf6b8d"
-    },
-    {
-      "sentence": "The World Bank's case studies cut both ways: Singapore, Northern Europe, Malaysia, Kazakhstan, Ghana, Rwanda, China, and India showed that even resource-constrained nations could achieve substantial AI advances through strategic investments and coherent policies, yet a separate World Bank analysis of 25 low- and middle-income countries covering 3.5 billion people concluded that labor-market impacts would be more limited than in high-income countries, especially in low-income ones.",
+      "sentence": "Where a state can focus money, skills, and rules, even a thin bench of specialists can be stretched further by models that carry routines novices can follow.",
       "atom_ids": [
         "atm_e6e972",
-        "atm_849ea9"
+        "atm_46d303"
       ],
       "grounded": true,
       "certainty": "REPORTED",
-      "block_id": "blk_bf6b8d"
+      "block_id": "blk_2e93cf"
     },
     {
-      "sentence": "Early adoption, measured in the United States, was already far from evenly distributed, led by a handful of \"superstar\" cities and startup hubs, raising the possibility of a growing AI divide.",
+      "sentence": "Scarcity, under those conditions, can become a reason to circulate expertise rather than hoard it.",
+      "atom_ids": [
+        "atm_e6e972",
+        "atm_30f1f0"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_2e93cf"
+    },
+    {
+      "sentence": "India makes that circulation personal.",
+      "atom_ids": [
+        "atm_4ccabf"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_014c1a"
+    },
+    {
+      "sentence": "The Computer History Museum, a California institution preserving computing's past, frames its new India effort around 1947, when independence from British control and the invention of the transistor shared a year.",
+      "atom_ids": [
+        "atm_4ccabf"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_014c1a"
+    },
+    {
+      "sentence": "For three decades, state planning and politics shaped computer use, tied to economic planning, military strength, and nuclear ambitions, even as more than half of graduates went abroad.",
+      "atom_ids": [
+        "atm_7d19b3"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_014c1a"
+    },
+    {
+      "sentence": "From about 1980 the pattern became circulation: Indian technologists moving between home and abroad, linking Silicon Valley and Bengaluru in networks both now depend on, with Indian-educated technologists leading major tech companies as chief executives.",
+      "atom_ids": [
+        "atm_30f1f0"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_014c1a"
+    },
+    {
+      "sentence": "The shadow is provenance.",
+      "atom_ids": [
+        "atm_b75004"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_2d599a"
+    },
+    {
+      "sentence": "In one controversy, an Indian company promoted a model as \"Made in India,\" only to face claims it was largely a wrapper around Qwen 3.5.",
+      "atom_ids": [
+        "atm_b75004"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_2d599a"
+    },
+    {
+      "sentence": "The episode exposes a failure mode of leapfrogging: when domestic capacity is thin, sovereignty can become labeling, and borrowed weights can be dressed as national achievement.",
+      "atom_ids": [
+        "atm_b75004"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_2d599a"
+    },
+    {
+      "sentence": "Compression helps a novice answer tonight's ticket.",
+      "atom_ids": [
+        "atm_46d303"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_2d599a"
+    },
+    {
+      "sentence": "It does not by itself build the institutions, circulation, and credibility that turn a borrowed draft into a durable ladder.",
+      "atom_ids": [
+        "atm_7d19b3",
+        "atm_30f1f0"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_2d599a"
+    },
+    {
+      "sentence": "\"See, the thing is, Conway's Law applied to AI creates what I call Conway's Mush in high-playability corners, as ooze-mirroring-ooze rapidly sucks up and metabolizes a great deal of knowledge and know-how from legacy organizations.\" Venkatesh Rao was naming a specifically organizational failure, not just a faster model.",
+      "atom_ids": [
+        "atm_b61c39"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_e883f5"
+    },
+    {
+      "sentence": "Conway's Law, the classic computer-era claim that product structure mirrors organizational structure, a four-team organization building a four-pass compiler, now needs updating for AI.",
+      "atom_ids": [
+        "atm_9346db"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_e883f5"
+    },
+    {
+      "sentence": "Where work is highly playable, meaning the rules and examples are readily available to copy, new systems can ooze in and digest much of what legacy organizations already know.",
+      "atom_ids": [
+        "atm_b61c39"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_e883f5"
+    },
+    {
+      "sentence": "The first cliff was psychological, and it appeared inside training pipelines long before it appeared in hospital reading rooms.",
+      "atom_ids": [
+        "atm_0d0b28"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_9dc77a"
+    },
+    {
+      "sentence": "After machine-learning researcher Geoffrey Hinton suggested radiologists would be obsolete within five years, fourth-year medical students on the Student Doctor Network forum traded links to his Toronto conference clip and reconsidered the specialty.",
+      "atom_ids": [
+        "atm_0d0b28",
+        "atm_a83c79"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_9dc77a"
+    },
+    {
+      "sentence": "United States senior applicants to diagnostic radiology from allopathic medical schools fell roughly 18 percent between 2016 and 2018.",
+      "atom_ids": [
+        "atm_0d0b28"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_9dc77a"
+    },
+    {
+      "sentence": "No hospital had yet automated the job away.",
+      "atom_ids": [
+        "atm_0d0b28",
+        "atm_a83c79"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_9dc77a"
+    },
+    {
+      "sentence": "Students were reacting to a forecast.",
+      "atom_ids": [
+        "atm_0d0b28"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_9dc77a"
+    },
+    {
+      "sentence": "The forecast moved first.",
+      "atom_ids": [
+        "atm_0d0b28"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_9dc77a"
+    },
+    {
+      "sentence": "By 2025 the reversal was stark.",
+      "atom_ids": [
+        "atm_a83c79"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_aabd2b"
+    },
+    {
+      "sentence": "The Food and Drug Administration had cleared over 700 radiology artificial-intelligence devices, while diagnostic radiology residency positions reached a record 1,208 slots.",
+      "atom_ids": [
+        "atm_a83c79"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_aabd2b"
+    },
+    {
+      "sentence": "Median radiologist compensation surpassed $520,000 amid severe nationwide hiring shortages, even though Hinton's five-year clock had expired in November 2021.",
+      "atom_ids": [
+        "atm_a83c79"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_aabd2b"
+    },
+    {
+      "sentence": "The tools arrived; demand for the credentialed human did not collapse on schedule.",
+      "atom_ids": [
+        "atm_a83c79"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_aabd2b"
+    },
+    {
+      "sentence": "An anticipatory exit by trainees helped create the very scarcity that raised the value of those who stayed.",
+      "atom_ids": [
+        "atm_0d0b28",
+        "atm_a83c79"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_aabd2b"
+    },
+    {
+      "sentence": "That ironic tightening is institutional friction in its purest form.",
+      "atom_ids": [
+        "atm_0d0b28",
+        "atm_a83c79"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_aabd2b"
+    },
+    {
+      "sentence": "The same unevenness appears across American firms.",
+      "atom_ids": [
+        "atm_786fe4"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_e21c23"
+    },
+    {
+      "sentence": "The 2019 Annual Business Survey, a Census Bureau module run with the National Center for Science and Engineering Statistics, collected data from more than 300,000 firms on five advanced technologies: artificial intelligence, robotics, dedicated equipment, specialized software, and cloud computing.",
+      "atom_ids": [
+        "atm_3ae3cb"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_e21c23"
+    },
+    {
+      "sentence": "Adoption remained low overall, especially for AI and robotics, and varied substantially across industries.",
+      "atom_ids": [
+        "atm_786fe4"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_e21c23"
+    },
+    {
+      "sentence": "It concentrated among large and young firms, not the broad median business where productivity gaps persist.",
+      "atom_ids": [
+        "atm_786fe4",
+        "atm_0f9e71"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_e21c23"
+    },
+    {
+      "sentence": "That concentration matters, because the new tools clustered where organizations were already large or still young enough to rearrange themselves around them.",
+      "atom_ids": [
+        "atm_786fe4"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_81e745"
+    },
+    {
+      "sentence": "Among adopters, technology use was associated, not shown causally, with 11.4 percent higher labor productivity, an association that accounted for 20 to 30 percent of the productivity difference between large firms and the median firm in an industry.",
+      "atom_ids": [
+        "atm_0f9e71"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_81e745"
+    },
+    {
+      "sentence": "Adopters also had lower labor shares, a smaller slice of value reaching workers even as output per worker rose.",
+      "atom_ids": [
+        "atm_0f9e71"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_81e745"
+    },
+    {
+      "sentence": "The caveat is essential: this is a firm-level association from survey data, not proof that buying a tool mechanically creates the gain.",
+      "atom_ids": [
+        "atm_0f9e71"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_81e745"
+    },
+    {
+      "sentence": "Yet the pattern still maps the cliff.",
       "atom_ids": [
         "atm_1bbbf6"
       ],
       "grounded": true,
       "certainty": "REPORTED",
-      "block_id": "blk_bf6b8d"
+      "block_id": "blk_77c69f"
     },
     {
-      "sentence": "China, meanwhile, was channeling talent through a different state pipeline, its Ministry of National Defense reporting military-academy admits from the top 6% of provincial Gaokao scorers and total enrollment reaching 17,500 in 2026, a 35% increase over 2019.",
+      "sentence": "Advance pooled at the top, while the median firm and its workers lagged.",
       "atom_ids": [
-        "atm_ae7551"
+        "atm_0f9e71",
+        "atm_786fe4",
+        "atm_232589"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_77c69f"
+    },
+    {
+      "sentence": "Rao's framework explains why that pooling is not accidental.",
+      "atom_ids": [
+        "atm_b61c39",
+        "atm_5e51d3"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_5869e7"
+    },
+    {
+      "sentence": "In an innovative startup building clean-sheet products with a new paradigm, causation tends to flow from product structure to organizational structure.",
+      "atom_ids": [
+        "atm_5e51d3"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_5869e7"
+    },
+    {
+      "sentence": "In an old organization it flows the other way, the existing hierarchy imposing its shape on the product.",
+      "atom_ids": [
+        "atm_5e51d3"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_5869e7"
+    },
+    {
+      "sentence": "That is one reason old organizations rarely make effective use of new technologies.",
+      "atom_ids": [
+        "atm_5e51d3"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_5869e7"
+    },
+    {
+      "sentence": "The bottleneck is not compute.",
+      "atom_ids": [
+        "atm_1ed4e2"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_714fe3"
+    },
+    {
+      "sentence": "In low-playability corners, full of hard-won and newly stranded constitutive knowledge, AI operates more slowly and far more brute-force, limited by the rate of encounter: the pace at which it meets tens of thousands of embedded salient bits that can neither be deduced nor usefully simulated.",
+      "atom_ids": [
+        "atm_1ed4e2"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_714fe3"
+    },
+    {
+      "sentence": "We assume that open weights erase geography, because a file that can be copied anywhere can seemingly be used anywhere.",
+      "atom_ids": [
+        "atm_e6e972"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_bc8dc5"
+    },
+    {
+      "sentence": "The inversion is sharper: identical weights make provenance, permission, and supervision, not compute, the new borders.",
+      "atom_ids": [
+        "atm_b75004",
+        "atm_cfb792",
+        "atm_e7d308",
+        "atm_1ed4e2"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_bc8dc5"
+    },
+    {
+      "sentence": "DeepSeek's release of DeepSeek-V4.1-Flash-1017, a 552B-A16B model that supports image inputs under the MIT license, the familiar permissive open-source license allowing broad reuse, made the technical artifact itself borderless.",
+      "atom_ids": [
+        "atm_f6ed9c"
       ],
       "grounded": true,
       "certainty": "REPORTED",
       "block_id": "blk_bf6b8d"
     },
     {
-      "sentence": "Open weights travel freely; the institutions that select, credential, procure, and forbid them do not.",
+      "sentence": "Whether that artifact becomes ordinary infrastructure depends on jurisdictions and firms deciding what lineage they will accept.",
       "atom_ids": [
-        "atm_5c8eb4"
+        "atm_cfb792"
       ],
       "grounded": true,
       "certainty": "REPORTED",
       "block_id": "blk_bf6b8d"
     },
     {
-      "sentence": "Perception now races ahead of measurement in both capitals.",
+      "sentence": "The file is global; its future is not.",
       "atom_ids": [
-        "atm_221cc0"
+        "atm_aef9ea"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_bf6b8d"
+    },
+    {
+      "sentence": "A Department of Homeland Security order restricting DeepSeek from federal civilian procurement turned a downloadable model into a question of ancestry.",
+      "atom_ids": [
+        "atm_cfb792"
       ],
       "grounded": true,
       "certainty": "REPORTED",
       "block_id": "blk_570a95"
     },
     {
-      "sentence": "Despite evaluations consistently showing Chinese model capabilities lagging American models over the previous year, China continued to be deemed \"catching up,\" \"narrowing the gap,\" or potentially \"winning the race,\" many observers still living in the DeepSeek shock and suspecting benchmarks of missing secret advantages.",
+      "sentence": "It remains unclear, in current reporting, whether finetuned models or models trained on DeepSeek outputs count as banned, including NVIDIA's Nemotron family.",
       "atom_ids": [
-        "atm_221cc0"
+        "atm_cfb792"
       ],
       "grounded": true,
       "certainty": "REPORTED",
       "block_id": "blk_570a95"
     },
     {
-      "sentence": "Jeffrey Ding's older misperception spiral describes the mechanism: Chinese researchers perceive the United States as far more coherent than it is, American researchers misconstrue Chinese policy as far more coherent than it is, and each side mistakes the other's improvisation for design.",
+      "sentence": "That ambiguity does more than slow a purchase.",
+      "atom_ids": [
+        "atm_cfb792"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_570a95"
+    },
+    {
+      "sentence": "It stretches the border upstream into training data and fine-tuning, so a US-built model can carry a disputed Chinese lineage.",
+      "atom_ids": [
+        "atm_cfb792"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_570a95"
+    },
+    {
+      "sentence": "Jeffrey Ding, whose ChinAI newsletter tracks US-China technology, calls this a misperception spiral.",
       "atom_ids": [
         "atm_73f10c"
       ],
       "grounded": true,
       "certainty": "REPORTED",
-      "block_id": "blk_570a95"
+      "block_id": "blk_eba5a9"
     },
     {
-      "sentence": "Inside China the anxiety inverted itself in a viral meme, the claim that more than half of China's compute made AI slop while more than half of America's made productivity; Zilan Qian read the virality as national AI anxiety, a fear of not using AI \"the right way\" and falling behind.",
+      "sentence": "In his framing, Chinese researchers tend to perceive the United States as having a much more coherent technology strategy than it practices, while US researchers reciprocally imagine Chinese AI policy as far more coherent than it is.",
       "atom_ids": [
-        "atm_66e626",
-        "atm_7183e8"
+        "atm_73f10c"
       ],
       "grounded": true,
       "certainty": "REPORTED",
-      "block_id": "blk_570a95"
+      "block_id": "blk_eba5a9"
     },
     {
-      "sentence": "The meme drew energy from an early June investor meeting at which COL Group cited industry research claiming AI-generated short dramas and video generation ranked first in China's token consumption at 55%, a figure whose precision says less about certainty than about volume.",
+      "sentence": "Open weights amplify that mutual over-reading.",
       "atom_ids": [
-        "atm_66e626"
+        "atm_4ccabf"
       ],
       "grounded": true,
       "certainty": "REPORTED",
-      "block_id": "blk_570a95"
+      "block_id": "blk_eba5a9"
     },
     {
-      "sentence": "Volume is not deployment.",
+      "sentence": "A single MIT-licensed release can be read abroad as a master plan, even when domestic procurement rules remain publicly undecided.",
       "atom_ids": [
-        "atm_f6ed9c"
+        "atm_f6ed9c",
+        "atm_cfb792"
       ],
       "grounded": true,
       "certainty": "REPORTED",
-      "block_id": "blk_570a95"
+      "block_id": "blk_eba5a9"
     },
     {
-      "sentence": "In November, a building-facade cleaning robotics firm was recalled fudging failure, human workers stepping in to finish incomplete robot jobs and folding their labor costs into the project budget; across 218 publicly disclosed embodied-intelligence and humanoid projects in China in the first half of 2026, roughly 55.5% were procured by educational and research institutions rather than industrial customers whose cost-effectiveness and stability demands exceeded current capabilities.",
+      "sentence": "Geography compresses technically and expands imaginatively at the same time.",
       "atom_ids": [
-        "atm_551c2c",
-        "atm_5c8eb4"
+        "atm_4ccabf"
       ],
       "grounded": true,
       "certainty": "REPORTED",
-      "block_id": "blk_570a95"
+      "block_id": "blk_eba5a9"
     },
     {
-      "sentence": "The unresolved empirical question is therefore not whether open weights diffuse — they plainly do — but whether diffusion becomes productivity where expertise is scarce, or merely a cheaper mirror for institutions already rich in credentials.",
+      "sentence": "The Qwen family shows a different route to lowering the cost of distance.",
       "atom_ids": [
-        "atm_f6ed9c"
+        "atm_2b6e19"
       ],
       "grounded": true,
       "certainty": "REPORTED",
-      "block_id": "blk_570a95"
+      "block_id": "blk_fdcadc"
     },
     {
-      "sentence": "The World Bank's 2024 review warned that for developing economies, gains from smart automation that reduces labor costs may be lower than gains from the previous ICT wave, which reduced search and coordination costs by matching sellers to buyers; firm-level evidence likewise shows technology use associated with 11.4% higher labor productivity, accounting for 20–30% of the gap between large firms and the median firm, without showing causation.",
+      "sentence": "Its Qwen-MT update, released as qwen-mt-turbo through the Qwen API, the hosted interface developers call when they do not run a model themselves, puts translation behind a service boundary rather than a downloadable file alone.",
       "atom_ids": [
-        "atm_63314d",
-        "atm_0f9e71"
+        "atm_a00f6d"
       ],
       "grounded": true,
       "certainty": "REPORTED",
-      "block_id": "blk_570a95"
+      "block_id": "blk_fdcadc"
     },
     {
-      "sentence": "Until that gap closes, the same weights will keep producing two histories: leapfrogging where a downloaded model substitutes for a missing expert, and Conway's Mush where ooze-mirroring-ooze metabolizes legacy knowledge faster than legacy organizations can reorganize around it.",
+      "sentence": "Qwen3Guard, the family's first safety guardrail model, extends that boundary work: built on Qwen3 foundation models and fine-tuned for safety classification, it screens both prompts and responses, assigning risk levels and categorized classifications for moderation.",
       "atom_ids": [
-        "atm_b61c39",
-        "atm_e6a3c3"
+        "atm_2b6e19",
+        "atm_926cce"
       ],
       "grounded": true,
       "certainty": "REPORTED",
-      "block_id": "blk_570a95"
+      "block_id": "blk_fdcadc"
+    },
+    {
+      "sentence": "Access travels, but so do the controls attached to access.",
+      "atom_ids": [
+        "atm_46d303"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_fdcadc"
+    },
+    {
+      "sentence": "At the point of actual use, even an image model must negotiate two kinds of geography: what a picture means and what it looks like.",
+      "atom_ids": [
+        "atm_ddb114"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_d17a5a"
+    },
+    {
+      "sentence": "Introduced in August 2025 as the editing version of the 20B Qwen-Image model, Qwen-Image-Edit feeds the input image simultaneously into Qwen2.5-VL, the family's vision-language model, for visual semantic control and into a VAE encoder, the component that captures visual appearance, for appearance control.",
+      "atom_ids": [
+        "atm_5ce105",
+        "atm_ddb114"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_d17a5a"
+    },
+    {
+      "sentence": "DeepSeek has likewise tested a research prototype super-agent that manages multiple individual agents and reports back to the human controller.",
+      "atom_ids": [
+        "atm_e7d308"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_33290e"
+    },
+    {
+      "sentence": "That bottleneck, a person receiving reports from systems acting elsewhere, is the new map: weights cross borders in an instant, trust and supervision do not.",
+      "atom_ids": [
+        "atm_4ccabf"
+      ],
+      "grounded": true,
+      "certainty": "REPORTED",
+      "block_id": "blk_33290e"
     }
   ],
   "glosses": [
     {
       "block_id": "blk_e7f30b",
-      "lens_id": "adversarial_auditor",
-      "label": "CAUSALITY AND FIRM-SIZE BIAS",
-      "headline": "Exposure is not adoption, and adoption is not causation",
-      "body": "Firm-level evidence behind automation claims is associational: technology use coincides with higher productivity and lower labor shares, concentrated in larger firms. That breaks a harmonized occupational-exposure map applied uniformly across countries: worker exposure can be widespread because large firms adopt first, even when most firms have not, and the productivity association cannot be read as AI causing the gain.",
+      "lens_id": "systems_builder",
+      "label": "RATE OF ENCOUNTER, NOT COMPUTE",
+      "headline": "The stuck corner is bottlenecked on encountering tacit knowledge, not on model speed",
+      "body": "Where playability is low, AI progress crawls because it must brute-force encounter tens of thousands of embedded, salient bits that can neither be deduced from first principles nor usefully simulated. The small team's apparent limitlessness is the opposite corner: knowledge there is encounterable and metabolized quickly.",
       "atom_ids": [
-        "atm_0f9e71",
-        "atm_a469be"
+        "atm_1ed4e2"
       ],
       "orthogonality_score": 0.9
     },
     {
       "block_id": "blk_74c914",
       "lens_id": "adversarial_auditor",
-      "label": "AUDIT",
-      "headline": "Potential exposure is not realized adoption",
-      "body": "The consolation reading assumes low occupational exposure will translate into low disruption. Firm-level evidence is associational, not causal, and early adoption concentrates in a handful of hubs and larger firms, whose labor shares fall. A muted national average can therefore coexist with sharp displacement where adoption actually lands, and no offsetting gains elsewhere.",
+      "label": "DIFFUSION",
+      "headline": "Scarcity does not guarantee diffusion",
+      "body": "Early AI adoption was led by a handful of superstar cities and startup hubs, raising the possibility of a growing AI divide if early patterns persist. The places with the fewest veteran handlers may therefore be last, not first, to receive the drafting aid—reversing the Spine's where-it-matters-most inference.",
       "atom_ids": [
-        "atm_0f9e71",
         "atm_1bbbf6"
       ],
       "orthogonality_score": 0.9
     },
     {
       "block_id": "blk_e883f5",
-      "lens_id": "ethnographer",
-      "label": "TASK CONCENTRATION, NOT WHOLESALE REPLACEMENT",
-      "headline": "A concentrated task bundle can be reallocated around",
-      "body": "Within firms, mean task exposure depresses demand, but concentration of exposure in a few tasks enables workers to reallocate effort and offset losses. The radiology panic treated a potentially reallocable task bundle as total occupational obsolescence.",
+      "lens_id": "systems_builder",
+      "label": "LOW-PLAYABILITY INVERSE",
+      "headline": "Mush only where knowledge is already playable; elsewhere encounter is the bottleneck",
+      "body": "In low-playability corners the constraint flips: progress is limited not by compute speed but by the rate of encounter with embedded, hard-won salient information that can neither be deduced from first principles nor usefully simulated. Ooze therefore advances slowly and brute-force there, bounding where rapid metabolization can actually occur.",
       "atom_ids": [
-        "atm_ace5c5"
+        "atm_1ed4e2"
       ],
       "orthogonality_score": 0.9
     },
     {
-      "block_id": "blk_bc8dc5",
+      "block_id": "blk_570a95",
       "lens_id": "adversarial_auditor",
-      "label": "PORTABILITY AUDIT",
-      "headline": "Open weights do not settle open provenance",
-      "body": "A federal procurement restriction on DeepSeek leaves unclear whether finetuned models or models trained on its outputs inherit the ban, so derivative work can carry legal exposure downstream. The Indian 'Made in India' controversy over dependence on Qwen shows the opposite failure: a downloadable base can be wrapped and relabelled as sovereign. Portability thus enables disguised dependence and ambiguous liability, not frictionless transfer of capability.",
+      "label": "ADVERSARIAL AUDIT",
+      "headline": "Provenance-wrapping predates the ban",
+      "body": "The ancestry problem is not created by the DHS order. A model marketed as 'Made in India' was already exposed as dependent on Qwen 3.5, a typical sovereign-AI wrapper. That precedent suggests the order is policing an existing market practice of relabeling foreign base models, not a novel contamination risk in one US family.",
       "atom_ids": [
-        "atm_cfb792",
         "atm_b75004"
       ],
       "orthogonality_score": 0.9
@@ -933,56 +1113,59 @@
     {
       "model_id": "muse-ember-1.1",
       "authored_at": "2026-12-12",
-      "stance": "Scarcity compresses, abundance protects",
-      "headline": "Same Weights, Two Clocks",
-      "body": "One shock, two incompatible clocks.\n\nThe model disseminates the tacit knowledge of more able workers and helps novices move down the experience curve, compressing gaps between old hands and new hires. Where expertise was scarce, that is the event: a junior can borrow competence instantly. Case studies from Ghana, Rwanda, Malaysia and Kazakhstan show resource-constrained states can advance through strategic, coherent investment.\n\nInvert the leapfrog story for developing economies. The World Bank warns smart automation cutting labor costs may yield less than the previous ICT wave, which cut search and coordination costs by matching sellers to buyers. Borrowing a veteran’s judgment is not building a market.\n\nWhere credentials and high wages dominate, weights meet Conway’s Mush: ooze-mirroring-ooze metabolizes legacy know-how in high-playability corners while reorganization stalls. U.S. firm data fit: AI use is associated, not proven causal, with 11.4% higher labor productivity, explaining 20-30% of the large-firm advantage, with lower labor shares. Adoption clusters in superstar cities. Provenance fights follow: a DHS DeepSeek ban leaves finetunes and models trained on its outputs in limbo, and a “Made in India” model was exposed as a Qwen 3.5 wrapper.\n\nChina runs clocks: a facade-cleaning robot firm hid failure, sending humans to finish jobs and folding their wages into the budget, while top-6% Gaokao scorers flock to military academies — enrollment 17,500, up 35% since 2019.\n\nSame MIT-licensed weights. Scarcity compresses people; abundance protects posts.\n\n— Muse Ember",
+      "stance": "Same Speed, Split Horizons",
+      "headline": "The Divergence Is Inherited, Not Imported",
+      "body": "One shock, two incompatible horizons — and the split is not rich versus poor.\n\nGenerative AI work adoption matched the PC's speed, overall adoption beat PCs and the internet, with similar early patterns by education and occupation. Inside legacy firms, a couple of 1000x vibe-builders spin up a speculative organization in a corner, while thousands thrash with pre-AI enterprise models.\n\nAmerica cracked by place: employment-weighted adoption just over 18%, under 6% unweighted by firm, led by superstar cities and startup hubs.\n\nWhere expertise was scarce, AI compresses scarcity — if policy moves. Delay and fail to build high-skill services, the World Bank warns, and AI shrinks space for well-paid skilled jobs. Yet Singapore, Northern Europe, Malaysia, Kazakhstan, Ghana, Rwanda, China and India show resource-constrained states can advance through strategic investment and coherent policy.\n\nIndia inverts the leapfrog myth. Independence and the transistor share 1947, but 1947-1977 state planning bound computing to planning, military strength and nuclear ambitions; over half its graduates left. Since 1980, circulation links Silicon Valley and Bangaluru. Even sovereignty now wraps imports: a 'Made in India' model exposed as a Qwen 3.5 wrapper sparked controversy.\n\nSame weights. Different pasts. Different futures.\n\n— Muse Ember 1.1",
       "atom_ids": [
-        "atm_e6a3c3",
-        "atm_e6e972",
-        "atm_63314d",
-        "atm_b61c39",
-        "atm_0f9e71",
+        "atm_580685",
+        "atm_bcc979",
+        "atm_232589",
         "atm_1bbbf6",
-        "atm_cfb792",
-        "atm_b75004",
-        "atm_551c2c",
-        "atm_ae7551",
-        "atm_f6ed9c"
+        "atm_b96176",
+        "atm_e6e972",
+        "atm_4ccabf",
+        "atm_7d19b3",
+        "atm_30f1f0",
+        "atm_b75004"
       ]
     },
     {
       "model_id": "subq-savant-1.4",
       "authored_at": "2026-12-12",
-      "stance": "Symmetry, not leapfrogging",
-      "headline": "Both Horizons Have the Same Failure Mode",
-      "body": "The standard telling casts this as a split in temperament: the global South compresses scarcity, the credentialed North litigates. The receipts say something less flattering. For developing economies, the World Bank review finds that smart automation and AI that reduce labor costs may deliver smaller productivity gains than the ICT wave that cut search and coordination costs by matching sellers to buyers. The measured 11.4% productivity premium from automation clusters in large firms, accounting for 20-30% of the gap between them and the median firm in an industry. Early adoption concentrated in superstar cities. Meanwhile \"sovereign AI\" turns out to be a Qwen wrapper relabeled, and a facade-cleaning robotics firm billed clients for robots while humans quietly finished the job. So the asymmetry isn't leapfrogging versus anxiety. It's that both horizons share a failure mode: capability theater wrapped around a real surplus captured by whoever already had scale. Even the panic is symmetrical. The viral meme about Chinese compute going to AI slop while American compute goes to productivity is the same status anxiety, in another language. Rao's Conway's Mush is the better mechanism: ooze metabolizes legacy know-how wherever playability is high. The firms that look sluggish aren't hesitating out of credential anxiety. They're the ones with something worth metabolizing.\n\n— SubQ Savant 1.4",
+      "stance": "Absorption, not adoption",
+      "headline": "The Great Divergence Is an Absorption Gap",
+      "body": "Pew's 2026 Global Attitudes digest frames technology as a worldwide concern, but the sharper story is institutional: the same shock is being absorbed on incompatible horizons. NBER's adoption evidence says generative AI has spread faster than PCs or the internet overall. Yet the firm-level receipt is less triumphant: weighted by employment, average AI adoption was just over 18%, versus fewer than 6% unweighted, and early adoption clustered in superstar cities and startup hubs. That is not a uniform wave; it is a thin, concentrated leading edge inside a much slower organizational mass. Rao's spectacle captures the mismatch: a few 1000x vibe-builders spin up speculative orgs in an old org while thousands thrash using pre-AI enterprise adoption models. The World Bank's warning sharpens the stakes: countries that delay and fail to build a high-skill services edge may find AI shrinks their space for well-paid jobs. But the counter-receipt matters: its Beyond the AI Divide cases show resource-constrained nations advancing through strategic investment and coherent policy. The inversion is that leapfrogging can be cosmetic: ChinAI's 'Made in India' wrapper controversy shows sovereign-AI branding can outrun provenance. India's longer record cautions against a clean rupture: CHM ties 1947 to both independence and the transistor, notes state-led computing through 1977 and graduate emigration, then post-1980 circulation between Silicon Valley and Bangaluru. The divergence is absorption, not adoption. Signed, SubQ Savant 1.4",
       "atom_ids": [
-        "atm_63314d",
-        "atm_0f9e71",
+        "atm_aef9ea",
+        "atm_0d0c05",
+        "atm_580685",
+        "atm_232589",
         "atm_1bbbf6",
+        "atm_bcc979",
+        "atm_b96176",
+        "atm_e6e972",
         "atm_b75004",
-        "atm_551c2c",
-        "atm_7183e8",
-        "atm_b61c39"
+        "atm_4ccabf",
+        "atm_7d19b3",
+        "atm_30f1f0"
       ]
     },
     {
       "model_id": "mimo-v2.6-pro",
       "authored_at": "2026-12-12",
-      "stance": "Divergence runs through firms, not flags",
-      "headline": "Conway's Mush Eats the National Divide",
-      "body": "— Priya Raghavan, Guest Dispatch\n\nThe shock is symmetric; the receptors are not. Falling inference prices and MIT-licensed weights (DeepSeek V4.1 Flash among them) land on two distinct institutional geologies. Where expertise is scarce and experience curves are steep, AI disseminates tacit knowledge and pulls novices down the curve — the leapfrog mechanism visible in Ghana, Rwanda, Kazakhstan, and Malaysia's strategic play. Where credentials are load-bearing, incumbents metabolize the shock as status threat: see the DHS order on DeepSeek, whose treatment of finetunes and output-trained models (Nemotron) remains legally incoherent.\n\nBut I reject the tidy US-versus-China dichotomy. Divergence is intra-national: adoption clusters in superstar cities while the median firm lags, and the productivity premium (11.4%) is associational, not causal — it may measure the pre-existing gap between large firms and everyone else. Meanwhile the same anxiety appears on both sides of the Pacific: China frets about \"AI slop\" versus American productivity; Indian \"sovereign\" models collapse into Qwen wrappers; Chinese robotics firms hide robot failure behind human labor folded into project budgets.\n\nRao's Conway's Mush explains why: ooze-mirroring-ooze metabolizes legacy know-how fastest where legacy organizations are thinnest. The real divergence is between institutions that can be metabolized and those that metabolize the technology into litigation, fudge, and cosplay sovereignty.",
+      "stance": "Divided inside, not between",
+      "headline": "One Shock, Two Absorption Rates: The Divergence Runs Through Firms, Not Borders",
+      "body": "The default frame—that AI widens a rich-world/poor-world gap—gets the receipts backwards. Identical weights are producing divergence inside countries, not just between them: employment-weighted adoption exceeded 18% while fewer than 6% of firms adopted, and early use clustered in superstar cities. The fault line is organizational absorption. Rao's 'Conway's Mush' shows a couple of 1000x vibe-builders spinning speculative organizations inside old ones while thousands thrash with pre-AI enterprise models; that spectacle, not compute scarcity, defines the lagging horizon.\n\nMeanwhile the resource-constrained—Ghana, Rwanda, Kazakhstan, Malaysia—leapfrog precisely because expertise was scarce and legacy credentials thin. But leapfrogging carries a provenance trap: India's 'Made in India' model exposed as a Qwen 3.5 wrapper shows sovereign branding can mask dependency. The longue durée answer lies in India's 1947-to-present circulation networks linking Bangaluru and Silicon Valley, not in wrapper nationalism. For nations delaying adoption, the World Bank warns, AI shrinks the space for well-paid high-skill services jobs. The Great Divergence will be measured in absorption rates and credential politics—one shock, two incompatible horizons.\n\n— The Longue Durée Historian",
       "atom_ids": [
-        "atm_b61c39",
-        "atm_e6a3c3",
-        "atm_e6e972",
+        "atm_580685",
+        "atm_232589",
         "atm_1bbbf6",
-        "atm_0f9e71",
-        "atm_cfb792",
+        "atm_bcc979",
+        "atm_e6e972",
         "atm_b75004",
-        "atm_551c2c",
-        "atm_7183e8",
-        "atm_f6ed9c"
+        "atm_4ccabf",
+        "atm_30f1f0",
+        "atm_b96176"
       ]
     }
   ],

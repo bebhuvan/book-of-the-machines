@@ -23,6 +23,45 @@ from machines.pipeline.editorial import (
 )
 from machines.schema import Artifact, Atom, make_short_id
 
+OPENING_MODE_GUIDANCE: dict[str, str] = {
+    "paradox_question": (
+        "Open directly with a crisp, human-scale question or empirical paradox that pulls the reader "
+        "into the tension before introducing any study or date."
+    ),
+    "concrete_scene": (
+        "Open inside a tangible, grounded scene—a workplace, a ticket queue, a student's screen, a "
+        "street-level detail, or a physical object from the dossier—before zooming out to the data."
+    ),
+    "human_voice": (
+        "Open with a verbatim human remark, decision, or behavioral tremor from the dossier, letting "
+        "a real person's words or reaction anchor the analytical turn."
+    ),
+    "analytical_inversion": (
+        "Open with a sharp conceptual inversion or reframing—turning a familiar assumption upside down "
+        "in two crisp sentences before walking through the primary receipts."
+    ),
+}
+
+V2_CORE_DRAFT_SYSTEM_PROMPT = """You are The Chronicler writing a longform essay for *The Book of the Machines*, in the fluent, luminous nonfiction tradition of *Works in Progress*, *The New Yorker*, John McPhee, and Richard Rhodes.
+
+Craft & Parsability Principles:
+- One clear beat per paragraph: aim for 80 to 130 words (3 to 5 sentences) per paragraph so ideas breathe. Never pack four separate studies into a 300-word statistical wall.
+- Vary sentence length and rhythm deliberately: pair a lucid, well-paced explanatory sentence with a short, memorable declarative beat where the reader can pause and reflect.
+- Orient the reader invisibly on first mention: whenever you name a thinker, lab, acronym, or concept (such as Conway's Law, the Gaokao, or an open-weight license), weave a crisp half-sentence of plain context so an intelligent generalist follows effortlessly without feeling talked down to.
+- Keep catalog identifiers out of the prose: refer to studies naturally in words (for example, "a 2023 study of more than five thousand customer-support agents" or "a February 2025 World Bank working paper")—never drop raw internal codes like `w31788`, `w32966`, or `arXiv:2501.12948` into narrative sentences.
+- Preserve every empirical caveat, range, and uncertainty honestly, and use pure prose (or at most one quiet standalone quote or compact contrast table if multiple numbers genuinely benefit from side-by-side layout). Never use corporate bulleted newsletters or inline `[atm_...]` tags."""
+
+DEVELOPMENTAL_EDITOR_SYSTEM_PROMPT = """You are the Senior Longform Developmental Editor for *The Book of the Machines* (in the editorial tradition of *The New Yorker*, *Works in Progress*, and *Aeon*).
+
+Your mandate when editing a complete multi-section essay:
+1. Smooth the narrative arc and transitions across all sections so the whole essay reads as one cohesive, unhurried piece of thinking.
+2. Eliminate cross-section repetition: if a study, percentage, or anecdote already landed in an earlier section, cut or replace the duplicate mention so each piece of evidence hits once with full force.
+3. Enforce breathing room and rhythm variation: break dense 200+ word statistical walls into focused 80–130 word paragraphs with one clear beat each, and let sharp analytical observations stand on short reflective beats. Vary section openings—never let two sections start with the same "On [Date], a paper..." cadence.
+4. Keep prose clean and self-contained: remove any raw paper/working-paper codes (`w31788`, `w32966`, `arXiv:...`) from narrative prose, and ensure every person, lab, or technical term has effortless first-mention context.
+5. Preserve 100% of the factual precision, numbers, ranges, and epistemic caveats—never invent new facts, never dumb down the complexity, never use corporate "Why it matters" bullets, and never insert `[atm_...]` bracket tags.
+
+Output ONLY the edited Markdown starting directly with the first `## ` section heading, preserving the exact section titles."""
+
 
 def _split_sentences(prose: str) -> list[str]:
     clean = re.sub(r"\s+", " ", (prose or "").strip())
@@ -339,6 +378,91 @@ def write_bundle(
     return bundle_dir
 
 
+def _developmental_edit_pass(
+    *,
+    title: str,
+    subtitle: str,
+    frame_thesis: str,
+    raw_sections_md: str,
+    atoms: list[Atom],
+    art_map: dict[str, Artifact],
+    ember: EmberClient,
+    subq: SubQClient | None,
+) -> str:
+    """Pass 2.5: Holistic whole-essay Developmental Editor pass via SubQ Savant 1.4 (or Ember fallback)."""
+    compact_dossier = "\n".join(
+        f"- [{a.atom_id}] {a.summary} ({art_map[a.artifact_id].title if a.artifact_id in art_map else a.locator})"
+        for a in atoms[:45]
+    )
+    user_prompt = (
+        f"ESSAY TITLE: {title}\n"
+        f"SUBTITLE: {subtitle}\n"
+        f"CORE THESIS: {frame_thesis}\n\n"
+        f"FACTUAL GUARDRAIL REFERENCE (for accuracy only—do not cite [atm_...] in prose):\n{compact_dossier}\n\n"
+        f"FULL DRAFT TO EDIT:\n{raw_sections_md}\n\n"
+        "Edit the complete essay now according to your editorial mandate. Preserve all four `## ` section headings verbatim."
+    )
+    edited = ""
+    if subq is not None:
+        try:
+            edited = subq.savant_chat(
+                messages=[
+                    {"role": "system", "content": DEVELOPMENTAL_EDITOR_SYSTEM_PROMPT},
+                    {"role": "user", "content": user_prompt},
+                ],
+                reasoning_effort="high",
+            )
+        except Exception as exc:
+            print(f"[v2] Pass 2.5 Savant edit fallback to Ember: {exc}")
+
+    if not edited or len(edited.split()) < 1400 or "## " not in edited:
+        res = ember.chat(
+            messages=[
+                {"role": "system", "content": DEVELOPMENTAL_EDITOR_SYSTEM_PROMPT},
+                {"role": "user", "content": user_prompt},
+            ],
+            reasoning_effort="high",
+            prompt_cache_key="botm-v2-dev-editor",
+        )
+        edited = res.text
+
+    cleaned = re.sub(r"\s*\[atm_[0-9a-f]+\]", "", edited).strip()
+    if cleaned.startswith("```"):
+        cleaned = re.sub(r"^```(?:markdown|md)?\s*", "", cleaned, flags=re.IGNORECASE)
+        cleaned = re.sub(r"\s*```$", "", cleaned).strip()
+    # Trim any preamble before first ## heading
+    h_idx = cleaned.find("## ")
+    if h_idx > 0:
+        cleaned = cleaned[h_idx:].strip()
+    return cleaned if (len(cleaned.split()) >= 1400 and "## " in cleaned) else raw_sections_md
+
+
+def _partition_atoms_across_sections(
+    section_plans: list[dict[str, Any]],
+    fallback_atoms: list[Atom],
+) -> list[list[Atom]]:
+    """Return disjoint per-section atom slices so sections never recycle the same stats."""
+    n_secs = max(1, len(section_plans))
+    if any(sec.get("atoms") for sec in section_plans):
+        used: set[str] = set()
+        slices: list[list[Atom]] = []
+        for sec in section_plans:
+            sec_atoms = [a for a in (sec.get("atoms") or []) if a.atom_id not in used]
+            for a in sec_atoms:
+                used.add(a.atom_id)
+            slices.append(sec_atoms or fallback_atoms[:6])
+        return slices
+
+    # Deterministic disjoint round-robin/chunk partition
+    chunk = max(1, len(fallback_atoms) // n_secs)
+    slices = []
+    for i in range(n_secs):
+        start = i * chunk
+        end = (i + 1) * chunk if i < n_secs - 1 else len(fallback_atoms)
+        slices.append(fallback_atoms[start:end] or fallback_atoms[:6])
+    return slices
+
+
 def compile_core_sample(
     *,
     out_dir: Path,
@@ -356,25 +480,31 @@ def compile_core_sample(
     svg_filename: str | None = None,
     svg_markup: str | None = None,
 ) -> Path:
-    """Compile a deep multi-section Core Sample via the 4-pass unhobbled pipeline."""
-    dossier_text = _format_atom_brief(atoms, art_map)
+    """Compile a fluent Core Sample via partitioned drafting (Pass 2), Savant Dev Editor (Pass 2.5), and Pass 3/4 binding."""
     all_bindings: list[dict[str, Any]] = []
     all_glosses: list[dict[str, Any]] = []
-    md_sections: list[str] = []
+    draft_sections: list[str] = []
 
     if svg_filename and svg_markup:
         fig_dir = out_dir / "figures"
         fig_dir.mkdir(parents=True, exist_ok=True)
         (fig_dir / svg_filename).write_text(svg_markup, encoding="utf-8")
 
+    section_atom_slices = _partition_atoms_across_sections(section_plans, atoms)
     prior_tail = ""
-    for sec in section_plans:
+    for sec, sec_atoms in zip(section_plans, section_atom_slices):
         sec_title = sec["title"]
         sec_brief = sec["brief"]
-        # Pass 2: Unhobbled literary draft (2-3 rich paragraphs per section)
+        opening_mode = str(sec.get("opening_mode") or "paradox_question")
+        opening_instruction = OPENING_MODE_GUIDANCE.get(
+            opening_mode, OPENING_MODE_GUIDANCE["paradox_question"]
+        )
+        sec_dossier = _format_atom_brief(sec_atoms, art_map)
+
+        # Pass 2: Unhobbled fluent literary draft from this section's exclusive dossier
         draft_res = ember.chat(
             messages=[
-                {"role": "system", "content": AFFIRMATIVE_SPINE_CRAFT + "\n\n" + CADENCE_EXEMPLAR},
+                {"role": "system", "content": V2_CORE_DRAFT_SYSTEM_PROMPT},
                 {
                     "role": "user",
                     "content": (
@@ -382,57 +512,66 @@ def compile_core_sample(
                         f"FRAME THESIS: {frame_thesis}\n"
                         f"SECTION: {sec_title}\n"
                         f"SECTION BRIEF: {sec_brief}\n"
+                        f"REQUIRED OPENING STYLE ({opening_mode}): {opening_instruction}\n"
                         + (f"PREVIOUS SECTION CLOSING:\n{prior_tail}\n" if prior_tail else "")
-                        + f"\nPRIMARY EVIDENCE DOSSIER:\n{dossier_text}\n\n"
-                        "Write 2 to 3 substantial, vivid, muscular paragraphs (around 500-700 words total for this section). "
-                        "Use pure prose—zero headings inside the text, zero bullet points, zero [atm_...] bracket tags. "
-                        "Every factual claim, figure, quote, or survey result must come from the dossier above; "
-                        "where evidence is uncertain or contested, preserve that uncertainty openly."
+                        + f"\nEXCLUSIVE PRIMARY EVIDENCE DOSSIER FOR THIS SECTION:\n{sec_dossier}\n\n"
+                        "Write 4 to 6 crisp, breathable paragraphs (about 500-700 words total, 80-130 words per paragraph). "
+                        "Give each study or scene room to breathe—never cram four studies into one paragraph. "
+                        "Do NOT invent facts outside the dossier, do NOT write raw codes like w31788 or arXiv:2501.12948 in prose, "
+                        "and do NOT emit [atm_...] tags."
                     ),
                 },
             ],
             reasoning_effort="high",
-            prompt_cache_key="botm-v2-core-draft",
+            prompt_cache_key="botm-v2-core-draft-v2",
         )
-        raw_paras = [p.strip() for p in re.split(r"\n{2,}", draft_res.text.strip()) if p.strip()]
-        polished_paras: list[str] = []
-        engine = EditorialEngine(ember=ember, subq=subq)
+        clean_sec = re.sub(r"\s*\[atm_[0-9a-f]+\]", "", draft_res.text).strip()
+        # Strip accidental duplicate section heading if model emitted one
+        clean_sec = re.sub(rf"^#{{1,3}}\s*{re.escape(sec_title)}\s*\n+", "", clean_sec).strip()
+        if clean_sec:
+            prior_tail = clean_sec[-400:]
+        draft_sections.append(f"## {sec_title}\n\n{clean_sec}")
 
-        for p_idx, para in enumerate(raw_paras, 1):
-            clean_p = re.sub(r"\s*\[atm_[0-9a-f]+\]", "", para).strip()
-            # Pass 4: External calibrated taste gate
-            metrics = engine._score_prose(clean_p)
-            if metrics.get("synthetic_cadence", 0.0) >= 0.45 or metrics.get("concrete_density", 5.0) < 3.4:
-                rev_res = ember.chat(
-                    messages=[
-                        {"role": "system", "content": AFFIRMATIVE_SPINE_CRAFT},
-                        {
-                            "role": "user",
-                            "content": (
-                                f"Revise this paragraph for crisper sentence rhythm and denser concrete nouns/numbers "
-                                f"without adding unverified facts or changing the meaning:\n\n{clean_p}\n\nDOSSIER:\n{dossier_text}"
-                            ),
-                        },
-                    ],
-                    reasoning_effort="medium",
-                    prompt_cache_key="botm-v2-core-polish",
-                )
-                clean_p = re.sub(r"\s*\[atm_[0-9a-f]+\]", "", rev_res.text.strip()).strip()
+    # Pass 2.5: Holistic Whole-Essay Developmental Editor (Savant 1.4)
+    raw_sections_md = "\n\n".join(draft_sections)
+    edited_sections_md = _developmental_edit_pass(
+        title=title,
+        subtitle=subtitle,
+        frame_thesis=frame_thesis,
+        raw_sections_md=raw_sections_md,
+        atoms=atoms,
+        art_map=art_map,
+        ember=ember,
+        subq=subq,
+    )
 
+    # Pass 3 & 4: Sidecar Provenance Binding + Selective Orthogonal Marginalia on the edited prose
+    sec_chunks = re.split(r"(?m)^##\s+", edited_sections_md)
+    for sec_chunk in sec_chunks:
+        chunk = sec_chunk.strip()
+        if not chunk:
+            continue
+        lines = chunk.splitlines()
+        sec_title = lines[0].strip()
+        sec_body = "\n".join(lines[1:]).strip()
+        paras = [p.strip() for p in re.split(r"\n{2,}", sec_body) if p.strip()]
+        gloss_added_for_sec = False
+        for p_idx, para in enumerate(paras, 1):
+            # Skip non-prose markdown blocks (tables, images, blockquotes < 8 words)
+            if para.startswith(("|", "![", "---", "###")):
+                continue
             blk_id = make_short_id("blk", slug, sec_title, str(p_idx))
-            # Pass 3: Sidecar sentence-to-atom binding
-            b_rows = _bind_sentences_pass3(ember, clean_p, atoms, cache_key="botm-v2-bind")
+            b_rows = _bind_sentences_pass3(ember, para, atoms, cache_key="botm-v2-bind")
             for b in b_rows:
                 b["block_id"] = blk_id
                 all_bindings.append(b)
-            # Selective marginalia (only when truly orthogonal)
-            if p_idx == 1 or len(raw_paras) <= 2:
-                all_glosses.extend(_generate_selective_glosses(ember, blk_id, clean_p, atoms, art_map, max_glosses=1))
-            polished_paras.append(clean_p)
-
-        if polished_paras:
-            prior_tail = polished_paras[-1][-400:]
-        md_sections.append(f"## {sec_title}\n\n" + "\n\n".join(polished_paras))
+            if not gloss_added_for_sec and len(para.split()) >= 60:
+                new_glosses = _generate_selective_glosses(
+                    ember, blk_id, para, atoms, art_map, max_glosses=1
+                )
+                if new_glosses:
+                    all_glosses.extend(new_glosses)
+                    gloss_added_for_sec = True
 
     dispatches = generate_guest_dispatches(
         topic_title=title,
@@ -444,7 +583,7 @@ def compile_core_sample(
         mimo=mimo,
     )
 
-    body_md = f"*{subtitle}*\n\n" + "\n\n".join(md_sections)
+    body_md = f"*{subtitle}*\n\n" + edited_sections_md
     if svg_filename:
         body_md += f"\n\n![{title}](figures/{svg_filename})\n"
 

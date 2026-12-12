@@ -41,7 +41,11 @@ To build a truly AI-first artifact rather than a glorified timeline or an unread
    - **The Molt Diff (Anti-Hindsight Time Machine):** Unlike Wikipedia, which silently overwrites prior consensus, every update preserves what the sharpest evidence and observers believed 6, 12, or 24 months earlier so readers can scrub backward through the diff.
 
 ### Quality & Craft Rules
-- **Unmistakable Human-Grade Prose:** Rich, vivid, concrete, zero fluff or filler—never sounding AI-written. Enforced via the 4-Pass Unhobbled Literary Pipeline: positive craft exemplars in the lineage of Richard Rhodes, John McPhee, and Tracy Kidder; zero negative-prompt word-ban checklists; and external `subq-snap-1.3` `synthetic_cadence` and `concrete_density` gating with surgical rhythm rewrites.
+- **Unmistakable Human-Grade Prose & Pass 2.5 Developmental Editor:** Rich, vivid, fluent, parsable prose—never sounding AI-written and never resorting to corporate Axios bullets. Enforced via:
+  1. Per-section exclusive atom partitioning (zero cross-section stat recycling).
+  2. Varied section opening modes (`paradox_question`, `concrete_scene`, `human_voice`, `analytical_inversion`)—never repeating a formulaic `"On [Date], a paper..."` cadence.
+  3. Clean prose/apparatus separation: zero raw catalog codes (`arXiv:...`, `w31788`) inside narrative prose, and natural first-mention orientation for every non-obvious term, lab, or thinker.
+  4. **Pass 2.5 Whole-Essay Developmental Editor (`subq-savant-1.4`):** Edits the full assembled essay holistically for 80–130 word breathable paragraphs, reflective beats, smooth transitions, and 100% preserved empirical caveats before Pass 3 binds citations.
 - **Selective Marginalia Only:** Drop forced 12-gloss quotas. Emit a margin note only when a lens genuinely undercuts, reframes, or adds orthogonal primary evidence; otherwise leave Swiss whitespace.
 - **True 3-Class Visual Mix:** Pair Class B deterministic Swiss SVGs and curated Class C conceptual plates (`muse-image-1.0`, Gemini Nano Banana, or free image models) with **Class A authentic primary crops** (real paper figures, NBER/Pew/World Bank/Epoch charts, archived UI screenshots).
 - **Real Documentary Radio:** Replace 3.8s sine-wave placeholders with 5–8 minute dispatches voiced via **Xiaomi MiMo** (`MIMO_API_KEY`) interleaved with `ffmpeg`-sliced 10–15s primary podcast/interview audio clips.

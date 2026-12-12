@@ -28,6 +28,19 @@ spine:
     Concrete, accessible without dumbing down, epistemically honest, and zero-fluff—in the
     lineage of Richard Rhodes and John McPhee.
 
+developmental_editor:
+  id: senior_longform_editor
+  name: "The Developmental Editor"
+  mandate: >-
+    Reviews the complete multi-section essay holistically (in the editorial tradition of
+    The New Yorker, Works in Progress, and Aeon): varies section openings, keeps paragraphs
+    to 80-130 words (one clear beat per paragraph) with reflective pauses, eliminates
+    cross-section fact repetition, strips dry catalog codes (arXiv IDs, NBER paper codes)
+    from narrative prose into the sidecar apparatus, orients non-obvious terms naturally on
+    first mention without talking down to the reader, uses clean pull-quotes or compact
+    contrast tables only when empirical contrast earns them, and preserves 100% of nuance
+    and epistemic caveats.
+
 lenses:
   - id: systems_builder
     label: "SYSTEMS"
